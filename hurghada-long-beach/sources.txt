@@ -1,0 +1,30 @@
+SOURCES DES PHOTOS — Hurghada Long Beach Resort
+
+Source : galerie de la fiche Hotels.com / Expedia Group (images.trvl-media.com), résolution d'origine (≈ 2500 à 3840 px).
+Page : https://au.hotels.com/ho3508624704/
+Identifiant hôtel Expedia : 109613272
+Vérification du bon hôtel : Adresse lue sur la fiche Hotels.com : « Sahl Hashish Rd, Hurghada, Red Sea Governorate » (route de Sahl Hasheesh). Ce n'est PAS la fiche « Long Beach Resort » (Hilton, ho220701, Village Road), qui n'a pas été utilisée.
+Aucun filigrane ni logo d'un autre site sur les photos retenues (relues une à une).
+Photos retouchées : couleurs et luminosité légèrement augmentées ; rien n'est ajouté ni inventé.
+Utilisation : photos utilisées sur instruction de Lorenzo (il travaille avec ces hôtels).
+Sites tentés et passés : Booking (défi anti-robot, non contourné), easyJet Holidays (403, non contourné).
+
+Carrousel (dans l'ordre) :
+  01.jpg  <- 15172152.jpg
+  02.jpg  <- 237c2cf8.jpg
+  03.jpg  <- 4aaec9f6.jpg
+  04.jpg  <- a057e2cb.jpg
+  05.jpg  <- 0782fafc.jpg
+  06.jpg  <- 62f09a74.jpg
+  07.jpg  <- 13cc21a3.jpg
+  08.jpg  <- fc6ab94d.jpg
+
+Reel (dans l'ordre) :
+  237c2cf8.jpg
+  4aaec9f6.jpg
+  a057e2cb.jpg
+  0782fafc.jpg
+  62f09a74.jpg
+  fc6ab94d.jpg
+
+URL d'une photo : https://images.trvl-media.com/lodging/<…>/109613272/<nom>.jpg
