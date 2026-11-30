@@ -1,0 +1,29 @@
+VÉRIFICATION DES TEXTES — Ella Álkyna
+
+Offre (Lorenzo) : all inclusive, chambre sans précision ; hôtel réservé aux adultes
+Aucun prix dans la vidéo.
+
+Accroche : « Corfou… Île grecque et eaux turquoise 🌊 »
+    source : angle donné par Lorenzo (« île grecque, eaux turquoise ») ; photo aérienne de l'hôtel (galerie Hotels.com) ; https://www.ellaresorts.com/corfu/alkyna-resort/ : « Corfu’s southwest coast »
+Légende plan 1 : « Piscines panoramiques »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « one of the panoramic pools overlooking the Ionian Sea »
+Légende plan 2 : « Face à la mer Ionienne »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « panoramic pools overlooking the Ionian Sea » ; photo officielle de la galerie « The Resort »
+Légende plan 3 : « Buffet et à la carte »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « cuisine is served across buffet and à la carte restaurants » ; photo officielle de la galerie « The Resort »
+Légende plan 4 : « Plage dorée »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « Relax on the golden beach » ; photo officielle de la galerie « The Resort »
+Légende plan 5 : « Côte sud-ouest de Corfou »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « the reimagined adults-only retreat on Corfu’s southwest coast »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.ellaresorts.com/corfu/alkyna-resort/ : « Ultra All-Inclusive experience »
+Carte de fin, nom : « Ella Álkyna »
+    source : offre Lorenzo
+Carte de fin, lieu : « Agios Gordios · Corfou »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « AGIOS GORDIOS, CORFU, GREECE 49084 »
+Carte de fin : « Hôtel réservé aux adultes »
+    source : https://www.ellaresorts.com/corfu/alkyna-resort/ : « Ella Álkyna is the reimagined adults-only retreat »
+Carte de fin : « Infos et prix : Commente CORFOU »
+    source : offre Lorenzo (mot CORFOU)
+
+Aucun plan de chambre (offre sans précision). Supprimés : « Balcon face à la mer », « Chambre vue mer », « Salon ouvert sur la mer », « Suite lumineuse », « Mer Ionienne », « Terrasse sur la falaise ». Trois photos de la galerie officielle ne font que 850 px : agrandies par super-résolution locale (rendu un peu plus doux).

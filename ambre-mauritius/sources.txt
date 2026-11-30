@@ -5,9 +5,9 @@ Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité raviv�
 accroche  967cddb6.jpg  <- https://www.yoursunlife.com/media/ba5hy0qs/ambre-beach.jpg
 plan 1    99acdcc7.jpg  <- https://www.yoursunlife.com/media/wj3pmmsq/ambre_beach_5.jpg
 plan 2    4a1d4df6.jpg  <- https://www.yoursunlife.com/media/4wqbjfmn/ambre_pool_9.jpg
-plan 3    5f4a7af9.jpg  <- https://www.yoursunlife.com/media/bm2pxude/ambre_pool_20.jpg
-plan 4    86271e93.jpg  <- https://www.yoursunlife.com/media/ejvp30em/ambre_sun_beach_cocoon_1.jpg
-plan 5    c8f536f3.jpg  <- https://www.yoursunlife.com/media/zppafe3j/am-superior-sea-facing-1-2100x1400-f5394b7d-8cc8-40b7-b9b4-abba91cec43f.jpg
+plan 3    86271e93.jpg  <- https://www.yoursunlife.com/media/ejvp30em/ambre_sun_beach_cocoon_1.jpg
+plan 4    4d11c1ff.jpg  <- https://www.yoursunlife.com/media/zfwng2h0/ambre_restaurant_dolce_vita.jpg
+plan 5    5f4a7af9.jpg  <- https://www.yoursunlife.com/media/bm2pxude/ambre_pool_20.jpg
 plan 6    c90d8983.jpg  <- https://www.yoursunlife.com/media/defp2a13/ambre-pool-kiosk.jpg
 
 Page(s) source :
