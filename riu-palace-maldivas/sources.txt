@@ -13,10 +13,11 @@ plan 6    26e997b9.jpg  <- https://images.trvl-media.com/lodging/36000000/350100
 Page(s) source :
   https://uk.hotels.com/ho1121087168/ (galerie Hotels.com / Expedia Group)
 
-CARROUSEL TIKTOK (2/12/2026) — riu-palace-maldivas/tiktok/01.jpg à 08.jpg (1080×1920)
+CARROUSEL TIKTOK (2/12/2026) — riu-palace-maldivas/tiktok/01b.jpg (couverture) puis 02.jpg à 08.jpg (1080×1920)
+(01.jpg = ancienne couverture avec logo, remplacée le 2/12 par 01b.jpg sans logo ; ne plus l'utiliser.)
 Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
 
-01  bd74db81.jpg  <- https://images.trvl-media.com/lodging/36000000/35010000/35002800/35002724/4dd05f52.jpg
+01b bd74db81.jpg  <- https://images.trvl-media.com/lodging/36000000/35010000/35002800/35002724/4dd05f52.jpg
 02  eb22abfd.jpg  <- https://images.trvl-media.com/lodging/36000000/35010000/35002800/35002724/7846dc5f.jpg
 03  61952c05.jpg  <- https://images.trvl-media.com/lodging/36000000/35010000/35002800/35002724/0d078d85.jpg
 04  26e997b9.jpg  <- https://images.trvl-media.com/lodging/36000000/35010000/35002800/35002724/98a6357c.jpg

@@ -14,10 +14,11 @@ Page(s) source :
   https://corendon.be/griekenland/kreta/sissi/enorme-santana-island
   https://enormehotels.com/en/enorme-santanna-island.php (site officiel)
 
-CARROUSEL TIKTOK (2/12/2026) — enorme-santanna-island/tiktok/01.jpg à 09.jpg (1080×1920)
+CARROUSEL TIKTOK (2/12/2026) — enorme-santanna-island/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+(01.jpg = ancienne couverture avec logo, remplacée le 2/12 par 01b.jpg sans logo ; ne plus l'utiliser.)
 Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
 
-01  9b755653.jpg  <- https://enormehotels.com/pics/hotels/enorme-santanna-island/b/enorme-santanna-island-2025-main-island-pool-04.jpg   (SR)
+01b 9b755653.jpg  <- https://enormehotels.com/pics/hotels/enorme-santanna-island/b/enorme-santanna-island-2025-main-island-pool-04.jpg   (SR)
 02  65d176e9.jpg  <- https://enormehotels.com/pics/hotels/enorme-santanna-island/b/enorme-santanna-island-02.jpg   (SR)
 03  329ff9b0.jpg  <- https://enormehotels.com/pics/hotels/enorme-santanna-island/b/enorme-santanna-island-2025-double-swim-up-06.jpg   (SR)
 04  67a356b8.jpg  <- https://enormehotels.com/pics/hotels/enorme-santanna-island/b/enorme-santanna-island-01.jpg   (SR)

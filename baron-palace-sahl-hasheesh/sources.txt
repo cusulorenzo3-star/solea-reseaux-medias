@@ -13,10 +13,11 @@ plan 6    75201866.jpg  <- https://images.trvl-media.com/lodging/9000000/8380000
 Page(s) source :
   https://uk.hotels.com/ho484763/ (galerie Hotels.com / Expedia Group)
 
-CARROUSEL TIKTOK (2/12/2026) — baron-palace-sahl-hasheesh/tiktok/01.jpg à 09.jpg (1080×1920)
+CARROUSEL TIKTOK (2/12/2026) — baron-palace-sahl-hasheesh/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+(01.jpg = ancienne couverture avec logo, remplacée le 2/12 par 01b.jpg sans logo ; ne plus l'utiliser.)
 Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
 
-01  8ef3ed04.jpg  <- https://images.trvl-media.com/lodging/9000000/8380000/8370200/8370165/5147df2a.jpg   (SR)
+01b 8ef3ed04.jpg  <- https://images.trvl-media.com/lodging/9000000/8380000/8370200/8370165/5147df2a.jpg   (SR)
 02  75201866.jpg  <- https://images.trvl-media.com/lodging/9000000/8380000/8370200/8370165/w3840h2448x0y3-7fa48d61.jpg
 03  e0797dfa.jpg  <- https://images.trvl-media.com/lodging/9000000/8380000/8370200/8370165/w3840h2303x0y3-d0c43a81.jpg
 04  9a6f05eb.jpg  <- https://images.trvl-media.com/lodging/9000000/8380000/8370200/8370165/1ac8e2c5.jpg   (SR)

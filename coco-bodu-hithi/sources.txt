@@ -13,10 +13,11 @@ plan 6    0ce0aa84.jpg  <- https://www.cococollection.com/images/uploads/galleri
 Page(s) source :
   https://www.cococollection.com/en/bodu-hithi (site officiel Coco Collection)
 
-CARROUSEL TIKTOK (2/12/2026) — coco-bodu-hithi/tiktok/01.jpg à 09.jpg (1080×1920)
+CARROUSEL TIKTOK (2/12/2026) — coco-bodu-hithi/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+(01.jpg = ancienne couverture avec logo, remplacée le 2/12 par 01b.jpg sans logo ; ne plus l'utiliser.)
 Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
 
-01  e73dfa35.jpg  <- https://www.cococollection.com/images/uploads/galleries/730/dji_20250822172931_0078_d__large.jpg   (SR)
+01b e73dfa35.jpg  <- https://www.cococollection.com/images/uploads/galleries/730/dji_20250822172931_0078_d__large.jpg   (SR)
 02  dab0f35c.jpg  <- https://www.cococollection.com/images/uploads/galleries/726/_dsc4366__large.jpg   (SR)
 03  24e5e1af.jpg  <- https://www.cococollection.com/images/uploads/galleries/726/dji_20250823105348_0161_d__large.jpg   (SR)
 04  2878d209.jpg  <- https://www.cococollection.com/images/uploads/galleries/730/img_0797__large.jpg   (SR)

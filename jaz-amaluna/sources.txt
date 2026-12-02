@@ -14,10 +14,11 @@ Page(s) source :
   https://uk.hotels.com/ho3278883040/ (galerie Hotels.com / Expedia Group)
   https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna (site officiel)
 
-CARROUSEL TIKTOK (2/12/2026) — jaz-amaluna/tiktok/01.jpg à 09.jpg (1080×1920)
+CARROUSEL TIKTOK (2/12/2026) — jaz-amaluna/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+(01.jpg = ancienne couverture avec logo, remplacée le 2/12 par 01b.jpg sans logo ; ne plus l'utiliser.)
 Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
 
-01  4c963c34.jpg  <- https://storage.googleapis.com/jaz-prod/strapi/8161_JAZ_Amaluna_Image_5_AMALUNA_1_fc964b9380/8161_JAZ_Amaluna_Image_5_AMALUNA_1_fc964b9380.jpg   (SR)
+01b 4c963c34.jpg  <- https://storage.googleapis.com/jaz-prod/strapi/8161_JAZ_Amaluna_Image_5_AMALUNA_1_fc964b9380/8161_JAZ_Amaluna_Image_5_AMALUNA_1_fc964b9380.jpg   (SR)
 02  7388f367.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/86ee8481.jpg
 03  c72d54c8.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/c8e01836.jpg   (SR)
 04  e56ccb8e.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/0b4e11f6.jpg   (SR)

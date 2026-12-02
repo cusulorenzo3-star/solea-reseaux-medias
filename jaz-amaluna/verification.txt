@@ -29,9 +29,10 @@ Carte de fin : « Infos et prix : Commente AMALUNA »
 Reel validé tel quel par Lorenzo le 2026-11-30. Le site officiel n'affiche presque pas de texte de présentation (seulement la réservation).
 
 CARROUSEL TIKTOK (2/12/2026)
-Photo 01 seulement : titre « PÉPITE À ZANZIBAR 💎 », sous-titre « Réservé aux adultes, face au lagon » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Couverture 01b.jpg seulement : titre « PÉPITE À ZANZIBAR 💎 », sous-titre « Un 5★ réservé aux adultes » (textes exacts de Lorenzo), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 09 : aucun texte.
+L'ancienne couverture 01.jpg (avec logo) reste dans le dépôt pour éviter le cache, mais ne doit plus servir : utiliser 01b.jpg.
 Titre — lieu « Zanzibar » — https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna
-Sous-titre — « Réservé aux adultes » — https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna : « JAZ Elite Amaluna- Adults Only » ; « face au lagon » — photo officielle « JAZ_Elite_Amaluna_Overview_Beach » — À SIGNALER : « lagon » n'est pas écrit sur le site (déjà signalé pour le Reel, validé par Lorenzo le 2026-11-30)
+Sous-titre — « Un 5★ » — https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna : fiche de l'hôtel dans la page (données structurées) « "name":"JAZ Elite Amaluna- Adults Only" … "description":"5 stars, Zanzibar" » (relevé le 2/12) ; « réservé aux adultes » — même page : « JAZ Elite Amaluna- Adults Only ». Sous-titre changé par Lorenzo le 2/12 (ancien « Réservé aux adultes, face au lagon », signalé : « lagon » non écrit sur le site) — signalement levé.
 « PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
 « GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
 Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.

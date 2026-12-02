@@ -14,10 +14,11 @@ Page(s) source :
   https://uk.hotels.com/ho309160/ (galerie Hotels.com / Expedia Group)
   https://www.ellaresorts.com/corfu/alkyna-resort/gallery/ (site officiel, galerie « The Resort »)
 
-CARROUSEL TIKTOK (2/12/2026) — ella-alkyna/tiktok/01.jpg à 08.jpg (1080×1920)
+CARROUSEL TIKTOK (2/12/2026) — ella-alkyna/tiktok/01b.jpg (couverture) puis 02.jpg à 08.jpg (1080×1920)
+(01.jpg = ancienne couverture avec logo, remplacée le 2/12 par 01b.jpg sans logo ; ne plus l'utiliser.)
 Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
 
-01  09064fbc.jpg  <- https://images.trvl-media.com/lodging/3000000/2460000/2458500/2458471/45d797df.jpg   (SR)
+01b 09064fbc.jpg  <- https://images.trvl-media.com/lodging/3000000/2460000/2458500/2458471/45d797df.jpg   (SR)
 02  e8b1d7b7.jpg  <- https://images.trvl-media.com/lodging/3000000/2460000/2458500/2458471/f2d5a531.jpg
 03  df9b808a.jpg  <- https://mozcp.ellaresorts.com/wp-content/uploads/2025/06/untitled-design-2025-06-06t144834.418.png   (SR)
 04  a57c1933.jpg  <- https://mozcp.ellaresorts.com/wp-content/uploads/2025/01/untitled-design-2025-01-30t115627.659.png   (SR)
