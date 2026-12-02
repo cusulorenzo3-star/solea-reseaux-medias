@@ -27,3 +27,13 @@ Carte de fin : « Infos et prix : Commente CORFOU »
     source : offre Lorenzo (mot CORFOU)
 
 Aucun plan de chambre (offre sans précision). Supprimés : « Balcon face à la mer », « Chambre vue mer », « Salon ouvert sur la mer », « Suite lumineuse », « Mer Ionienne », « Terrasse sur la falaise ». Trois photos de la galerie officielle ne font que 850 px : agrandies par super-résolution locale (rendu un peu plus doux).
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « PÉPITE À CORFOU 💎 », sous-titre « Entre adultes, face à la mer Ionienne » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 08 : aucun texte.
+Titre — lieu « Corfou » — https://www.ellaresorts.com/corfu/alkyna-resort/
+Sous-titre — « Entre adultes » — https://www.ellaresorts.com/corfu/alkyna-resort/ : « the reimagined adults-only retreat on Corfu’s southwest coast » ; « face à la mer Ionienne » — même page : « panoramic pools overlooking the Ionian Sea »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 8 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Aucune photo de chambre (offre : chambre sans précision). Photos du site officiel (ellaresorts.com) et de la galerie Hotels.com de l'hôtel. Seulement 8 photos : toutes les autres photos disponibles sont des chambres. Photo 08 : terrasse du restaurant, verres sur les tables au loin, aucun verre mis en avant.
+Aucun verre d'alcool mis en avant.

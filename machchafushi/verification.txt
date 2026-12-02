@@ -25,3 +25,13 @@ Carte de fin : « Infos et prix : Commente MALDIVES »
     source : offre Lorenzo (mot MALDIVES)
 
 Photos officielles Centara (publication autorisée par Lorenzo le 2026-11-30). Supprimés : accroche « Ta villa sur le lagon », plans de villas sur pilotis et de villas avec piscine (autres catégories). Le site n'a qu'une photo de la Duplex Beach Villa : elle sert à l'accroche ; le reste montre plage, lagon et restaurants.
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « ALERTE PÉPITE AUX MALDIVES 💎 », sous-titre « Le lagon au pied de la plage » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Titre — lieu « Maldives » — https://www.centarahotelsresorts.com/the-centara-collection/cirm
+Sous-titre — « Le lagon au pied de la plage » — https://www.centarahotelsresorts.com/the-centara-collection/cirm : « pristine beaches … crystal-clear waters » — À SIGNALER : « lagon » n'est pas écrit mot pour mot (même justification que la légende « Le lagon depuis la plage » du Reel)
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Offre BEACH VILLA : la seule chambre montrée est la Duplex Beach Villa (photo officielle « 01-cirm-beach-suite-01 »). Aucune villa sur pilotis ni villa avec piscine (autres catégories, retirées du Reel le 2026-11-30) ; la couverture est une vue aérienne d'ensemble de l'île.
+Aucun verre d'alcool mis en avant.

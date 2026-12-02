@@ -25,3 +25,13 @@ Carte de fin : « Infos et prix : Commente KENYA »
     source : offre Lorenzo (mot KENYA)
 
 Texte modifié à la demande de Lorenzo : « Suite avec piscine » → « Chambre avec piscine privée ». Photos de l'accroche et du lit remplacées par des photos officielles de la catégorie de l'offre (Masai Deluxe room with private pool) : l'ancienne accroche montrait une Junior Suite et l'ancien lit une Diamonds Suite. Trois légendes restent à confirmer (marquées « À SIGNALER »).
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « PÉPITE AU KENYA 💎 », sous-titre « Des chambres avec piscine privée » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Titre — lieu « Kenya » — https://malindi.diamondsresorts.com : « a premier beachfront resort in Malindi »
+Sous-titre — « Des chambres avec piscine privée » — offre Lorenzo (chambre deluxe avec piscine privative) + https://malindi.diamondsresorts.com/rooms-suites/ : « Masai Deluxe room with private pool »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Chambres montrées : catégorie de l'offre uniquement (photos officielles « Maasai-deluxe-with-private-pool » et « MasaiRoomPrivatePool_… »). Écartées : photos du site nommées d'après d'autres hôtels du groupe (Tropical Village, Dream of Africa, Kudu Camp, Dream Garden).
+Aucun verre d'alcool mis en avant.

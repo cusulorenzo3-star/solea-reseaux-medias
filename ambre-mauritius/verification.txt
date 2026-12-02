@@ -27,3 +27,13 @@ Carte de fin : « Infos et prix : Commente MAURICE »
     source : offre Lorenzo (mot MAURICE)
 
 Aucun plan de chambre ; supprimée : « Chambre face à la mer » (photo de la catégorie « Superior Sea Facing ») ; « Coucher de soleil » retiré (Ambre est sur la côte du lever du soleil).
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « PÉPITE À L'ÎLE MAURICE 💎 », sous-titre « Lagon turquoise, entre adultes » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Titre — lieu « Île Maurice » — https://www.yoursunlife.com/resorts/ambre/
+Sous-titre — « Lagon turquoise » — angle de Lorenzo (même accroche que le Reel) ; https://www.yoursunlife.com/resorts/ambre/ : « uninterrupted (and unbeatable) views of the Indian Ocean » ; « entre adultes » — même page : « adults-only, all-inclusive resort »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Offre : chambre supérieure ; la chambre montrée est la photo officielle « am-superior-room-1 ». Photos 03 (« ambre_pool_16 ») et 09 ajoutées le 2/12 depuis https://www.yoursunlife.com/ambremauritius/ (site officiel).
+Aucun verre d'alcool mis en avant.

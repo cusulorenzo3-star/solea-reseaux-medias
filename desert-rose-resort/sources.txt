@@ -12,3 +12,19 @@ plan 6    4263d15a.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/5b08a487-7a
 
 Page(s) source :
   https://www.corendon.nl/egypte/rode-zee/hurghada/hurghada-stad/desert-rose-resort
+
+CARROUSEL TIKTOK (2/12/2026) — desert-rose-resort/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  3a1ba278.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/d64e400d-24ea-4b59-aec1-acddcc558c7e/a9b0929be3d9ba32a3e5e4300c55b195/025.jpg
+02  663621ab.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/06c1803f-8429-4f83-b0ce-faa979a9ee05/450e717ed4edf3f9ee2f91d9a146bb06/005.jpg
+03  73b9ee3b.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/18a6b86d-c27c-4c09-8c66-b7c724afbb79/bc314e8793d49bd5910a22c3fbee3d23/001.jpg
+04  74a50522.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/15fd8d64-8a07-4708-8231-320f8f06dce7/62c735e53971c3d02a92a972fd6ff551/022.jpg
+05  90274497.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/c7743034-92d8-4c5d-8832-da523af8f2a8/657f191b1c1c1ac01e3f1d59b6966925/023.jpg
+06  4263d15a.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/5b08a487-7a9d-4851-b48f-2b48eea98d0f/bd259b76fa756477b21c4896bd15608f/035.jpg
+07  46e840b5.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/a9fa1a2a-a628-4ae5-88d1-07426b8f80e6/5d06ada9b73cd3b8a381ab46ed49c9cc/006.jpg
+08  1118760b.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/c9d9e984-392b-4867-bad8-4444355fd07d/fe640c4531254150b994a441b0028ea5/002.jpg   (SR)
+09  12936cab.jpg  <- https://images.ctfassets.net/g8yn6gjj7q12/6d7804e4-2068-4f28-be24-c1f15e91e585/dd800de512e06d4f3cf4c0cc24348fa3/015.jpg
+
+Page(s) source :
+  https://www.corendon.nl/egypte/rode-zee/hurghada/hurghada-stad/desert-rose-resort

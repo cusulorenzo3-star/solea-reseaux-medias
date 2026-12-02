@@ -12,3 +12,19 @@ plan 6    e7663aab.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uplo
 
 Page(s) source :
   https://malindi.diamondsresorts.com/ (site officiel)
+
+CARROUSEL TIKTOK (2/12/2026) — ananea-diamonds-malindi/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  c655c3a9.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2025/10/22133751/Maasai-deluxe-with-private-pool.jpg   (SR)
+02  707eeebe.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2019/12/17085710/1Beach.jpg
+03  8fc10e01.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2019/12/17085754/6pool-1.jpg   (SR)
+04  448a64c5.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2026/04/13091238/MasaiRoomPrivatePool_allroom.jpg
+05  ef2c824b.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2026/04/13091107/MasaiRoomPrivatePool_patio.jpg
+06  4e80824c.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2019/12/17085809/8pool-1.jpg   (SR)
+07  65ffff03.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2017/03/28131949/gallery_exterior4.jpg   (SR)
+08  21545abb.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2017/03/28131941/gallery_exterior.jpg   (SR)
+09  608e7554.jpg  <- https://d1vp8nomjxwyf1.cloudfront.net/wp-content/uploads/sites/114/2019/12/17085826/10-pool.jpg   (SR)
+
+Page(s) source :
+  https://malindi.diamondsresorts.com/ (site officiel)

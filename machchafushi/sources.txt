@@ -12,3 +12,19 @@ plan 6    09563fed.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldiv
 
 Page(s) source :
   centarahotelsresorts.com — site officiel (photos récupérées le 2026-11-11 pour le projet vidéo Machchafushi)
+
+CARROUSEL TIKTOK (2/12/2026) — machchafushi/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  bab51cdc.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2020-10_cirm-drone-20.jpg
+02  78aa94ab.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2020-10_01-cirm-beach-suite-01.jpg
+03  5a042df1.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2025-04_cirm-water-sport-centre-03.jpg   (SR)
+04  49e5e66f.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2020-10_cirm-snorkelling-03.jpg
+05  b83ca64e.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2020-10_cirm-snorkelling-07.jpg
+06  4caf2487.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2025-07_cirm-drone-04.jpg   (SR)
+07  c19d4194.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2025-07_cirm-paddle-boarding-01.jpg   (SR)
+08  09563fed.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2026-01_cirm-reef-restaurant-02_Original.jpg   (SR)
+09  752b38a4.jpg  <- file:///Users/soleatravel/Desktop/solea-videos/maldives-machchafushi/1-photos-sources/centara-officiel/2025-09_cirm-azzuri-mare-08.jpg
+
+Page(s) source :
+  centarahotelsresorts.com — site officiel (photos récupérées le 2026-11-11 pour le projet vidéo Machchafushi)

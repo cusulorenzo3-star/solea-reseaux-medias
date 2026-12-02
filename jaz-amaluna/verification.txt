@@ -27,3 +27,13 @@ Carte de fin : « Infos et prix : Commente AMALUNA »
     source : offre Lorenzo (mot AMALUNA)
 
 Reel validé tel quel par Lorenzo le 2026-11-30. Le site officiel n'affiche presque pas de texte de présentation (seulement la réservation).
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « PÉPITE À ZANZIBAR 💎 », sous-titre « Réservé aux adultes, face au lagon » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Titre — lieu « Zanzibar » — https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna
+Sous-titre — « Réservé aux adultes » — https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna : « JAZ Elite Amaluna- Adults Only » ; « face au lagon » — photo officielle « JAZ_Elite_Amaluna_Overview_Beach » — À SIGNALER : « lagon » n'est pas écrit sur le site (déjà signalé pour le Reel, validé par Lorenzo le 2026-11-30)
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Une seule photo de chambre (déjà dans le Reel validé ; offre non détaillée). Photos officielles (jazhotels) et galerie Hotels.com de l'hôtel ; écartées : les images « New_Extension » du site, qui ressemblent à des images de synthèse.
+Aucun verre d'alcool mis en avant.

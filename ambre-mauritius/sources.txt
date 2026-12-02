@@ -12,3 +12,20 @@ plan 6    c90d8983.jpg  <- https://www.yoursunlife.com/media/defp2a13/ambre-pool
 
 Page(s) source :
   https://www.yoursunlife.com/resorts/ambre/ (site officiel Sun Resorts / Sunlife)
+
+CARROUSEL TIKTOK (2/12/2026) — ambre-mauritius/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  967cddb6.jpg  <- https://www.yoursunlife.com/media/ba5hy0qs/ambre-beach.jpg   (SR)
+02  4a1d4df6.jpg  <- https://www.yoursunlife.com/media/4wqbjfmn/ambre_pool_9.jpg   (SR)
+03  95229c79.jpg  <- https://www.yoursunlife.com/media/pqnov4yd/ambre_pool_16.jpg   (SR)
+04  99acdcc7.jpg  <- https://www.yoursunlife.com/media/wj3pmmsq/ambre_beach_5.jpg   (SR)
+05  5f4a7af9.jpg  <- https://www.yoursunlife.com/media/bm2pxude/ambre_pool_20.jpg   (SR)
+06  12d63917.jpg  <- https://www.yoursunlife.com/media/w4pc55cy/ambre_activities_kayak_1.jpg   (SR)
+07  c90d8983.jpg  <- https://www.yoursunlife.com/media/defp2a13/ambre-pool-kiosk.jpg   (SR)
+08  86271e93.jpg  <- https://www.yoursunlife.com/media/ejvp30em/ambre_sun_beach_cocoon_1.jpg   (SR)
+09  2a7f06e5.jpg  <- https://www.yoursunlife.com/media/z2fbe0pt/am-superior-room-1-2100x1380-69c13224-3708-4d4a-b8ba-4e1d8fa8dcff.jpg   (SR)
+
+Page(s) source :
+  https://www.yoursunlife.com/ambremauritius/ (site officiel Sun Resorts / Sunlife)
+  https://www.yoursunlife.com/resorts/ambre/ (site officiel Sun Resorts / Sunlife)

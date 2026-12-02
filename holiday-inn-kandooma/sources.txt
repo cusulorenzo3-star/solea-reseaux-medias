@@ -12,3 +12,18 @@ plan 6    987a6dc6.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000
 
 Page(s) source :
   https://uk.hotels.com/ho339448/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (2/12/2026) — holiday-inn-kandooma/tiktok/01.jpg à 08.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  987a6dc6.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/7db4a36f.jpg
+02  2c642b35.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/6d74f0f5.jpg
+03  954d54a3.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/0fec7fe5.jpg
+04  2bb7fedc.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/92c5fad2.jpg
+05  2574d7cd.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/eca26d6b.jpg   (SR)
+06  86892f89.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/96bb32fc.jpg
+07  4fbcf3c9.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/3f953473.jpg
+08  ab393cf8.jpg  <- https://images.trvl-media.com/lodging/3000000/2430000/2427400/2427339/b4346384.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho339448/ (galerie Hotels.com / Expedia Group)

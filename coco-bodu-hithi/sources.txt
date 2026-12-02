@@ -12,3 +12,19 @@ plan 6    0ce0aa84.jpg  <- https://www.cococollection.com/images/uploads/galleri
 
 Page(s) source :
   https://www.cococollection.com/en/bodu-hithi (site officiel Coco Collection)
+
+CARROUSEL TIKTOK (2/12/2026) — coco-bodu-hithi/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  e73dfa35.jpg  <- https://www.cococollection.com/images/uploads/galleries/730/dji_20250822172931_0078_d__large.jpg   (SR)
+02  dab0f35c.jpg  <- https://www.cococollection.com/images/uploads/galleries/726/_dsc4366__large.jpg   (SR)
+03  24e5e1af.jpg  <- https://www.cococollection.com/images/uploads/galleries/726/dji_20250823105348_0161_d__large.jpg   (SR)
+04  2878d209.jpg  <- https://www.cococollection.com/images/uploads/galleries/730/img_0797__large.jpg   (SR)
+05  0ce0aa84.jpg  <- https://www.cococollection.com/images/uploads/galleries/728/img_1000__large.jpg   (SR)
+06  e06f8fc1.jpg  <- https://www.cococollection.com/images/uploads/galleries/730/dji_20250823172304_0268_d__large.jpg   (SR)
+07  c8cb10c4.jpg  <- https://www.cococollection.com/images/uploads/galleries/74/hithi_escape_water_villa8517__large.jpg   (SR)
+08  879c90f0.jpg  <- https://www.cococollection.com/images/uploads/galleries/728/img_1008__large.jpg   (SR)
+09  1dbd042e.jpg  <- https://www.cococollection.com/images/uploads/galleries/81/hithi_aqua0305__large.jpg   (SR)
+
+Page(s) source :
+  https://www.cococollection.com/en/bodu-hithi (site officiel Coco Collection)

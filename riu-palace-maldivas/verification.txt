@@ -25,3 +25,13 @@ Carte de fin : « Infos et prix : Commente RIU »
     source : offre Lorenzo (mot RIU)
 
 Aucun plan de suite (offre : Junior Suite ; aucune photo de cette catégorie dans la galerie disponible). Supprimés : accroche « Ta piscine face à l'océan » (suite sur pilotis avec piscine), « Suites sur pilotis », « Terrasse face à la mer », « Villas sur le lagon », « Suite spacieuse », « Paddle sur le lagon ». Carte de fin : 2,77 s, affichée jusqu'à la dernière image (vérifié sur la planche).
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « ALERTE PÉPITE AUX MALDIVES 💎 », sous-titre « Une île, tout compris 24 h/24 » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 08 : aucun texte.
+Titre — lieu « Maldives » — https://www.riu.com/en/hotel/maldives/dhaalu-atoll/hotel-riu-palace-maldivas
+Sous-titre — « Une île » — même page : « On the beachfront on the private island of Kedhigandu » ; « tout compris 24 h/24 » — offre Lorenzo (all inclusive) + même page : « 24-hour all-inclusive »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 8 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Offre : Junior Suite ; aucune photo de chambre ni de villa sur pilotis (autres catégories). Écarté : le restaurant japonais du Reel (serveur dressant une table avec des verres au premier plan). Seulement 8 photos pour ces raisons.
+Aucun verre d'alcool mis en avant.

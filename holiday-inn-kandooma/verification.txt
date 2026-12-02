@@ -25,3 +25,13 @@ Carte de fin : « Infos et prix : Commente KANDOOMA »
     source : offre Lorenzo (mot KANDOOMA)
 
 À SIGNALER : site officiel non consultable — maldives.holidayinnresorts.com ne répond pas (nom de domaine introuvable) et la fiche ihg.com renvoie vers la page « Explore ». Légendes limitées à ce que montrent les photos de l'hôtel, sans équipement nommé. Supprimés : « Villa avec piscine », « Villas sur pilotis », « Chambre vue mer », « Catamaran sur le lagon ».
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « LE COUP DE CŒUR DES MALDIVES ? 😍 », sous-titre « Eau cristalline et sable blanc » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 08 : aucun texte.
+Titre — lieu « Maldives » — galerie Hotels.com de l'hôtel (site officiel inaccessible) ; texte en forme de question
+Sous-titre — « Eau cristalline et sable blanc » — photos de la galerie Hotels.com ; NON confirmé sur le site officiel (inaccessible) — À SIGNALER (même phrase que l'accroche du Reel)
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 8 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Offre « villa » sans précision : aucune photo de villa ni de chambre (pour ne pas montrer une autre catégorie). Seulement 8 photos pour cette raison.
+Aucun verre d'alcool mis en avant.

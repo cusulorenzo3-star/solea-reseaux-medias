@@ -12,3 +12,19 @@ plan 6    fc85bb3e.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000
 
 Page(s) source :
   https://uk.hotels.com/ho223512/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (2/12/2026) — paralos-irini-mare/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  36d67aea.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/ce369a7d.jpg
+02  46faf9ec.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/ee10aa0a.jpg
+03  b4fa2a57.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/b8f3fe5c.jpg
+04  03a2e9bd.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/95762964.jpg   (SR)
+05  fc85bb3e.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/c58146cd.jpg
+06  b4e51d38.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/w5757h3840x3y0-60e6f113.jpg
+07  2a40c30f.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/w5756h3837x0y3-768ae428.jpg
+08  53ddbca6.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/w5755h3840x5y0-8707c0df.jpg
+09  594ecfde.jpg  <- https://images.trvl-media.com/lodging/2000000/1100000/1092400/1092350/w6480h3834x6y6-827df48d.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho223512/ (galerie Hotels.com / Expedia Group)

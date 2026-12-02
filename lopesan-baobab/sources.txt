@@ -12,3 +12,19 @@ plan 6    30c15bde.jpg  <- https://www.lopesan.com/documents/49789/2174337/ENTRA
 
 Page(s) source :
   https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/baobab-resort/picture-gallery (site officiel)
+
+CARROUSEL TIKTOK (2/12/2026) — lopesan-baobab/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  011fe3f7.jpg  <- https://www.lopesan.com/documents/49789/2174337/VOLCAN+POOL+%282%29.jpg   (SR)
+02  bff28851.jpg  <- https://www.lopesan.com/documents/49789/2174337/RIO+%26+MUNGO+POOL+%285%29.jpg   (SR)
+03  4f53e8c6.jpg  <- https://www.lopesan.com/documents/49789/2174337/ANIMALS_LBA+%282%29.jpg   (SR)
+04  db9b951c.jpg  <- https://www.lopesan.com/documents/49789/2174337/RIO+%26+MUNGO+POOL+%2819%29.jpg   (SR)
+05  3da1a557.jpg  <- https://www.lopesan.com/documents/49789/2174337/LODGE+%2833%29.jpg   (SR)
+06  330c64d4.jpg  <- https://www.lopesan.com/documents/49789/2174337/POOLS_GENERAL+VIEW+%287%29.jpg
+07  ebeb7819.jpg  <- https://www.lopesan.com/documents/49789/2174337/POOLS_GENERAL+VIEW+%282%29.jpg
+08  30c15bde.jpg  <- https://www.lopesan.com/documents/49789/2174337/ENTRANCE+%282%29.jpg
+09  718cbe11.jpg  <- https://www.lopesan.com/documents/49789/2174337/LODGE+ZONE+%285%29.jpg   (SR)
+
+Page(s) source :
+  https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/baobab-resort/picture-gallery (site officiel)

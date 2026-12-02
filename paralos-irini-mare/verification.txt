@@ -25,3 +25,13 @@ Carte de fin : « Infos et prix : Commente CRETE »
     source : offre Lorenzo (mot CRETE)
 
 Aucun plan de chambre ni de piscine privée (offre : chambre supérieure ; le site compte « 16 private pools » réservées à d'autres catégories). Supprimés : « Piscine sur la terrasse », « Chambre vue mer », « Terrasse face à la mer », accroche « Piscine avec vue mer » (photo d'une piscine de suite) et « Spa et massages » (service payant).
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « PÉPITE EN CRÈTE 💎 », sous-titre « À 100 m de la plage » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Titre — lieu « Crète » — https://www.irinimare.com (Agia Galini, Crète)
+Sous-titre — « À 100 m de la plage » — https://www.irinimare.com/the-hotel/facilities-services : « Sandy and pebble beach just 100 meters awarded with the European Blue Flag »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Offre : chambre supérieure ; aucune photo de chambre (les photos de chambres de la galerie montrent d'autres catégories, dont des piscines privées). Écartées : la vue aérienne du village d'Agia Galini et les photos du port (autres lieux), une photo où une boisson est tenue en main.
+Aucun verre d'alcool mis en avant.

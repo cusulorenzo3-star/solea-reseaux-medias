@@ -25,3 +25,13 @@ Carte de fin : « Infos et prix : Commente SWIMUP »
     source : offre Lorenzo (mot SWIMUP)
 
 Photos désormais toutes issues du site officiel (enormehotels.com) ; chambre montrée = catégorie « double swim-up » ; supprimée : « Chambre vue mer » ; « Swim-up vue mer » devient « Chambre swim-up ».
+
+CARROUSEL TIKTOK (2/12/2026)
+Photo 01 seulement : titre « PÉPITE EN CRÈTE 💎 », sous-titre « Des chambres swim-up face à la mer » (textes exacts de Lorenzo, 2/12), logo Solea Travel d'origine, « GLISSE ▶ ». Photos 02 à 09 : aucun texte.
+Titre — lieu « Crète » — https://enormehotels.com/en/enorme-santanna-island.php : « unobstructed views of the Cretan Sea »
+Sous-titre — « chambres swim-up » — offre Lorenzo (chambre swim-up) + https://enormehotels.com/en/enorme-santanna-island.php : « swim-up pool rooms » ; « face à la mer » — même page : « unobstructed views of the Cretan Sea » — À SIGNALER : le site ne dit pas que les chambres swim-up sont face à la mer ; pour le Reel, « Swim-up vue mer » avait été remplacé par « Chambre swim-up » pour cette raison (la chambre de l'offre est la « double swim-up »). Texte de Lorenzo gardé tel quel ; aucune photo ne montre une chambre swim-up face à la mer.
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Chambres montrées : catégorie « double swim-up » de l'offre uniquement (fichiers officiels « 2025-double-swim-up »). Autres photos : piscines, extérieurs, toutes du site officiel.
+Aucun verre d'alcool mis en avant.

@@ -13,3 +13,20 @@ plan 6    563c73b6.jpg  <- https://images.trvl-media.com/lodging/103000000/10244
 Page(s) source :
   https://uk.hotels.com/ho3278883040/ (galerie Hotels.com / Expedia Group)
   https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna (site officiel)
+
+CARROUSEL TIKTOK (2/12/2026) — jaz-amaluna/tiktok/01.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01  4c963c34.jpg  <- https://storage.googleapis.com/jaz-prod/strapi/8161_JAZ_Amaluna_Image_5_AMALUNA_1_fc964b9380/8161_JAZ_Amaluna_Image_5_AMALUNA_1_fc964b9380.jpg   (SR)
+02  7388f367.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/86ee8481.jpg
+03  c72d54c8.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/c8e01836.jpg   (SR)
+04  e56ccb8e.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/0b4e11f6.jpg   (SR)
+05  ea0c1871.jpg  <- https://storage.googleapis.com/jaz-prod/strapi/14418_14194_JAZ_Elite_Amaluna_Overview_Beach_a96ffe404e/14418_14194_JAZ_Elite_Amaluna_Overview_Beach_a96ffe404e.jpg   (SR)
+06  8c61cacd.jpg  <- https://storage.googleapis.com/jaz-prod/strapi/beach_504421f099/beach_504421f099.jpg   (SR)
+07  19132107.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/c92697ee.jpg   (SR)
+08  43168f77.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/725f8793.jpg   (SR)
+09  563c73b6.jpg  <- https://images.trvl-media.com/lodging/103000000/102440000/102433900/102433845/9e1f0983.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho3278883040/ (galerie Hotels.com / Expedia Group)
+  https://www.jazhotels.com/hoteldetail/82-zanzibar-zanzibar-jaz-amaluna (site officiel)
