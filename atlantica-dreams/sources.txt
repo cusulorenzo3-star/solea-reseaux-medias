@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Atlantica Dreams Resort (Gennadi · Rhodes)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  03e953c2.jpg  <- https://assets.builderassets.com/site-media/651/c77c6752-c6e6-42c3-a5bd-a3eee14c6228.jpg
+plan 1    107cbe96.jpg  <- https://assets.builderassets.com/site-media/651/cdecc66d-9cef-4774-979b-48c1e9792a79.jpg
+plan 2    32b7aa12.jpg  <- https://assets.builderassets.com/site-media/651/6d54aa51-525e-435b-bf2f-fe514136a82d.jpg
+plan 3    f572b752.jpg  <- https://assets.builderassets.com/site-media/651/0379cd4b-f3d3-4cf0-9d81-1217d3c2d410.jpg
+plan 4    2f7cec8b.jpg  <- https://assets.builderassets.com/site-media/651/d5de907f-1522-47b5-b7c5-50e62466365c.jpg
+plan 5    b24cac2c.jpg  <- https://assets.builderassets.com/site-media/651/db1931fd-4220-4dcf-8209-9435fd9f5c62.jpg
+plan 6    93aa2242.jpg  <- https://assets.builderassets.com/site-media/651/3ba696f5-d50e-4bdf-9efc-4eef7db0547a.jpg
+
+Page(s) source :
+  https://www.atlanticahotels.com/atlantica-dreams-resort/gallery/
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — atlantica-dreams/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 03e953c2.jpg  <- https://assets.builderassets.com/site-media/651/c77c6752-c6e6-42c3-a5bd-a3eee14c6228.jpg
+02  107cbe96.jpg  <- https://assets.builderassets.com/site-media/651/cdecc66d-9cef-4774-979b-48c1e9792a79.jpg   (SR)
+03  32b7aa12.jpg  <- https://assets.builderassets.com/site-media/651/6d54aa51-525e-435b-bf2f-fe514136a82d.jpg
+04  f572b752.jpg  <- https://assets.builderassets.com/site-media/651/0379cd4b-f3d3-4cf0-9d81-1217d3c2d410.jpg   (SR)
+05  2f7cec8b.jpg  <- https://assets.builderassets.com/site-media/651/d5de907f-1522-47b5-b7c5-50e62466365c.jpg   (SR)
+06  b24cac2c.jpg  <- https://assets.builderassets.com/site-media/651/db1931fd-4220-4dcf-8209-9435fd9f5c62.jpg
+07  93aa2242.jpg  <- https://assets.builderassets.com/site-media/651/3ba696f5-d50e-4bdf-9efc-4eef7db0547a.jpg   (SR)
+
+Page(s) source :
+  https://www.atlanticahotels.com/atlantica-dreams-resort/gallery/

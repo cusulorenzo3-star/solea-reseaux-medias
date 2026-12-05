@@ -1,0 +1,29 @@
+SOURCES DES PHOTOS — Delphin Be Grand Resort (Lara · Antalya)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  2eb7fa5c.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/13e4694c.jpg
+plan 1    a2130367.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/ebda63dd.jpg
+plan 2    806dc0d4.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/4ff759f0.jpg
+plan 3    d18de754.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/e513cb2a.jpg
+plan 4    2be900b8.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/d57e6af1.jpg
+plan 5    fba6b590.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/6e8dba64.jpg
+plan 6    1eb7a1b9.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/374ca3cb.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho664593/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — delphin-be-grand/tiktok/01b.jpg (couverture) puis 02.jpg à 08.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 2eb7fa5c.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/13e4694c.jpg
+02  a2130367.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/ebda63dd.jpg
+03  806dc0d4.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/4ff759f0.jpg
+04  d18de754.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/e513cb2a.jpg
+05  2be900b8.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/d57e6af1.jpg
+06  fba6b590.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/6e8dba64.jpg   (SR)
+07  1eb7a1b9.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/374ca3cb.jpg
+08  7802ed19.jpg  <- https://images.trvl-media.com/lodging/18000000/17420000/17419700/17419620/0e1efd9d.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho664593/ (galerie Hotels.com / Expedia Group)

@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Hôtel Unda
+
+Offre (Lorenzo) : chambre supérieure, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Corfou… Bohème chic face à la mer 🌊 »
+    source : https://www.mayorhotels.com/hotels/unda : « Unda offers the perfect balance of luxury, relaxation and natural beauty » ; « boho-chic suites » ; « With its beachfront location »
+Légende plan 1 : « Directement sur la plage »
+    source : https://www.mayorhotels.com/hotels/unda : « With its beachfront location » ; photo de la plage de l'hôtel (galerie Hotels.com)
+Légende plan 2 : « Piscines face à la mer »
+    source : https://www.mayorhotels.com/hotels/unda : « Soak in serene outdoor pools » + « beachfront location » ; photo de la galerie Hotels.com
+Légende plan 3 : « Transats et parasols offerts »
+    source : https://www.mayorhotels.com/hotels/unda/facilities : « Free sunbeds and umbrellas by the pool and beach »
+Légende plan 4 : « 3 restaurants »
+    source : https://www.mayorhotels.com/hotels/unda/wine-dine : Phýō Restaurant (« Unda-Main Restaurant »), Pietra Restaurant et Nami Kai Restaurant (« À la carte Restaurant »)
+Légende plan 5 : « Ambiance bohème »
+    source : https://www.mayorhotels.com/hotels/unda : « boho-inspired designs » ; « Unda blends boho design with beachfront tranquility »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive)
+Carte de fin, nom : « Hôtel Unda »
+    source : offre Lorenzo (« Hôtel Unda Corfu »)
+Carte de fin, lieu : « Roda · Corfou »
+    source : https://www.mayorhotels.com/hotels/unda : « a serene retreat located in Roda, Corfu »
+Carte de fin : « Infos et prix : Commente UNDA »
+    source : offre Lorenzo (mot UNDA)
+
+Aucun plan de chambre (« supérieure » n'existe pas sur le site officiel : Deluxe, Grand Deluxe, Junior Suite…). Aucune chambre swim-up ni piscine privée montrée (catégories hors offre). Restaurants à la carte : nombre seulement, sans dire qu'ils sont inclus. Bar écarté (d952cd06 : bouteilles sur les étagères), remplacé le 5/12 par dd8150f9 (piscine et parasols bohèmes au coucher du soleil).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À CORFOU 💎 », sous-titre « Bohème chic, face à la mer » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.mayorhotels.com/hotels/unda : « a serene retreat located in Roda, Corfu »
+Sous-titre — « Bohème chic, face à la mer » — https://www.mayorhotels.com/hotels/unda : « Unda offers the perfect balance of luxury, relaxation and natural beauty » ; « boho-chic suites » ; « With its beachfront location »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification) + dd8150f9 (galerie de l'hôtel, parties communes). Aucun plan de chambre (« supérieure » n'existe pas sur le site officiel : Deluxe, Grand Deluxe, Junior Suite…). Aucune chambre swim-up ni piscine privée montrée (catégories hors offre). Restaurants à la carte : nombre seulement, sans dire qu'ils sont inclus. Écartées du carrousel : d952cd06 et 7e4c49f3 (bars, bouteilles sur les étagères).
+Aucun verre d'alcool mis en avant.

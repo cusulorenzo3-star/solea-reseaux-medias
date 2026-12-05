@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Grecotel LUXME White
+
+Offre (Lorenzo) : all inclusive, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Crète… Le resort tout blanc face à la mer 🤍 »
+    source : https://www.grecotel.com/luxme-whitepalace/ : « LUX®ME White embraces the sea with its signature white architecture » ; « A luxury beachfront resort »
+Légende plan 1 : « 1 km de plage Pavillon bleu »
+    source : https://www.grecotel.com/luxme-whitepalace/ : « A kilometre of Blue Flag-awarded coastline and 22 pools » ; https://www.grecotel.com/luxme-whitepalace/beach-pools/ : « Stretching along a kilometre of sand and pebbles »
+Légende plan 2 : « 22 piscines d'eau de mer »
+    source : https://www.grecotel.com/luxme-whitepalace/beach-pools/ : « Discover 22 seawater pools set against the beauty of the Cretan Sea »
+Légende plan 3 : « 7 restaurants »
+    source : https://www.grecotel.com/luxme-whitepalace/fine-dining/ : « Seven restaurants and a gourmet promenade beside the Cretan Sea »
+Légende plan 4 : « Palmiers face à la mer »
+    source : https://www.grecotel.com/luxme-whitepalace/ : « sweeping views of the blue horizon » ; photo de la galerie Hotels.com (d5d27500)
+Légende plan 5 : « Couchers de soleil »
+    source : https://www.grecotel.com/luxme-whitepalace/fine-dining/ : « Sunset Lounge Bar … Cocktails are accompanied by views of the Cretan sunset » (le bar n'est pas montré, seulement le coucher de soleil sur la piscine, photo Hotels.com)
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.grecotel.com/luxme-whitepalace/luxury-all-inclusive/ : « the finest all-inclusive holiday experience in Greece »
+Carte de fin, nom : « Grecotel LUXME White »
+    source : offre Lorenzo
+Carte de fin, lieu : « Rethymnon · Crète »
+    source : https://www.grecotel.com/luxme-whitepalace/ : « RETHYMNON, CRETE GREECE » ; « just 8 km from Rethymno »
+Carte de fin : « Infos et prix : Commente WHITE »
+    source : offre Lorenzo (mot WHITE)
+
+Aucun plan de chambre (chambre sans précision) ; aucune piscine privée ni piscine partagée de chambre montrée (e7c96063, 08b33135, 9c8a97c1, 9a18784c écartées) ; pas de seau à champagne ni de verres (5e470c0e, 1131b77b, 594f363f écartées) ; l'accès à l'aquapark du Marine Palace n'est pas cité (avantage d'offre, pas garanti). Hôtel fermé l'hiver : réouverture le 16 avril 2027 (site officiel).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN CRÈTE 💎 », sous-titre « Le resort tout blanc face à la mer » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.grecotel.com/luxme-whitepalace/ : « RETHYMNON, CRETE GREECE » ; « just 8 km from Rethymno »
+Sous-titre — « Le resort tout blanc face à la mer » — https://www.grecotel.com/luxme-whitepalace/ : « LUX®ME White embraces the sea with its signature white architecture » ; « A luxury beachfront resort »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre (chambre sans précision) ; aucune piscine privée ni piscine partagée de chambre montrée (e7c96063, 08b33135, 9c8a97c1, 9a18784c écartées) ; pas de seau à champagne ni de verres (5e470c0e, 1131b77b, 594f363f écartées) ; l'accès à l'aquapark du Marine Palace n'est pas cité (avantage d'offre, pas garanti). Hôtel fermé l'hiver : réouverture le 16 avril 2027 (site officiel).
+Aucun verre d'alcool mis en avant.

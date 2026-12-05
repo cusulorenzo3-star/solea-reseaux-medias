@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Mangia's Pollina Resort
+
+Offre (Lorenzo) : demi-pension, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Sicile… Sur un promontoire face à la mer 🌅 »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « Mangia's Pollina Resort is a corner of paradise, nestled atop a promontory surrounded by the sea »
+Légende plan 1 : « Vue sur les îles Éoliennes »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « from which you can see the Aeolian Islands on the horizon »
+Légende plan 2 : « Piscine face à la mer »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « Swimming Pool » (rubrique Facilities) + « nestled atop a promontory surrounded by the sea » ; photo aérienne de la galerie Hotels.com
+Légende plan 3 : « Eaux cristallines »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « Enjoy stunning views, comfortable loungers and crystal clear waters at the beach »
+Légende plan 4 : « Terrasses panoramiques »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « seaside bars and restaurants with terraces and panoramic views »
+Légende plan 5 : « 40 hectares de nature »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « nestled in 40 hectares of natural parkland »
+Légende plan 6 : « Demi-pension »
+    source : offre Lorenzo (demi-pension)
+Carte de fin, nom : « Mangia's Pollina Resort »
+    source : offre Lorenzo
+Carte de fin, lieu : « Pollina · Sicile »
+    source : https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « Only 13 km separate Pollina from Cefalù »
+Carte de fin : « Infos et prix : Commente POLLINA »
+    source : offre Lorenzo (mot POLLINA)
+
+Aucun plan de chambre (offre sans précision de chambre).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN SICILE 💎 », sous-titre « Sur un promontoire face à la mer » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 09 : aucun texte.
+Titre — lieu https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « Only 13 km separate Pollina from Cefalù »
+Sous-titre — « Sur un promontoire face à la mer » — https://www.mangias.com/en/resorts/mangias-pollina-resort-sicily : « Mangia's Pollina Resort is a corner of paradise, nestled atop a promontory surrounded by the sea »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification) + 943ec5dc, 6d486334 (galerie de l'hôtel, parties communes). Aucun plan de chambre (offre sans précision de chambre).
+Aucun verre d'alcool mis en avant.

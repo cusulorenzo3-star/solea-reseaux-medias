@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Hôtel Unda (Roda · Corfou)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  578f3581.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/528b38bb.jpg
+plan 1    4ba1a8ac.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/fc341b1f.jpg
+plan 2    c8adff22.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/dab49b25.jpg
+plan 3    31cf4d8c.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/7485956f.jpg
+plan 4    e5e93ea7.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/71b22ca6.jpg
+plan 5    dd8150f9.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/1999308e.jpg
+plan 6    436fe3d1.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/c993258d.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho3472469216/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — unda-corfu/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 578f3581.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/528b38bb.jpg   (SR)
+02  4ba1a8ac.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/fc341b1f.jpg   (SR)
+03  c8adff22.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/dab49b25.jpg   (SR)
+04  31cf4d8c.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/7485956f.jpg   (SR)
+05  e5e93ea7.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/71b22ca6.jpg   (SR)
+06  436fe3d1.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/c993258d.jpg   (SR)
+07  dd8150f9.jpg  <- https://images.trvl-media.com/lodging/109000000/108490000/108483500/108483413/1999308e.jpg   (SR)
+
+Page(s) source :
+  https://uk.hotels.com/ho3472469216/ (galerie Hotels.com / Expedia Group)

@@ -1,0 +1,39 @@
+VÉRIFICATION DES TEXTES — Iberostar Selection Coral Cancún
+
+Offre (Lorenzo) : Junior Suite vue mer, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Mexique… Entre adultes face aux Caraïbes 🌴 »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Adults-only hotel that’s perfect for couples » ; « while you take in the cobalt blue Caribbean »
+Légende plan 1 : « Face à la plage »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Located opposite one of Cancún’s best beaches »
+Légende plan 2 : « Piscine face à la mer »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « we offer you a private area with a private pool » (piscine de l'espace Coral, partagée entre ses clients : on ne parle pas de piscine privée) ; photo de la galerie Hotels.com (704a5331)
+Légende plan 3 : « Beach club entre adultes »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Adults-only pool and beach club » ; « direct beach access, where the beach club awaits, with its concierge services, Balinese beds and courtesy appetizers »
+Légende plan 4 : « 10 piscines dans le complexe »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Customers at Iberostar Selection Coral Cancún can also enjoy all of the facilities available at Iberostar Selection Cancún. Here you have 10 pools »
+Légende plan 5 : « Vue sur la mer des Caraïbes »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « while you take in the cobalt blue Caribbean »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Discover our All Inclusive »
+Carte de fin, nom : « Iberostar Selection Coral Cancún »
+    source : offre Lorenzo
+Carte de fin, lieu : « Cancún · Mexique »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Located opposite one of Cancún’s best beaches » ; Hotels.com (ho921418816) : Zona Hotelera, Cancún
+Carte de fin : « Hôtel réservé aux adultes »
+    source : https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Adults-only hotel that’s perfect for couples »
+Carte de fin : « Infos et prix : Commente CANCUN »
+    source : offre Lorenzo (mot CANCUN)
+
+Aucun plan de chambre (offre « Junior Suite vue mer » : la catégorie exacte des photos de chambres de la galerie n'est pas identifiable) ; terrasse avec bassin privé écartée (0fc6c0f2 : Junior Suite Roof Top, autre catégorie) ; cabanas de piscine écartées (37ce9c31, a9f55c1c : les Pool Cabanas sont payantes) ; spa et salon de beauté écartés (4197c3d7, f16f38e6) ; bar de piscine écarté (6c3f7ac0) ; golf non cité (club extérieur) ; aucun verre d'alcool montré. Photos de la galerie Hotels.com (le CDN du site officiel refuse les téléchargements directs).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE AU MEXIQUE 💎 », sous-titre « Entre adultes face aux Caraïbes » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Located opposite one of Cancún’s best beaches » ; Hotels.com (ho921418816) : Zona Hotelera, Cancún
+Sous-titre — « Entre adultes face aux Caraïbes » — https://www.iberostar.com/en/hotels/cancun/iberostar-selection-coral-cancun/ : « Adults-only hotel that’s perfect for couples » ; « while you take in the cobalt blue Caribbean »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre (offre « Junior Suite vue mer » : la catégorie exacte des photos de chambres de la galerie n'est pas identifiable) ; terrasse avec bassin privé écartée (0fc6c0f2 : Junior Suite Roof Top, autre catégorie) ; cabanas de piscine écartées (37ce9c31, a9f55c1c : les Pool Cabanas sont payantes) ; spa et salon de beauté écartés (4197c3d7, f16f38e6) ; bar de piscine écarté (6c3f7ac0) ; golf non cité (club extérieur) ; aucun verre d'alcool montré. Photos de la galerie Hotels.com (le CDN du site officiel refuse les téléchargements directs).
+Aucun verre d'alcool mis en avant.

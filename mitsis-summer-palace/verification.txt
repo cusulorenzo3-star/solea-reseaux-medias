@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Mitsis Summer Palace
+
+Offre (Lorenzo) : chambre supérieure vue mer, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Kos… Vue à 360° sur la mer Égée 🌅 »
+    source : https://www.mitsis.com/en/hotels/summer-palace : « stunning 360° panoramic views of the Aegean Sea, Nisyros Island »
+Légende plan 1 : « Plage Pavillon bleu »
+    source : https://www.mitsis.com/en/hotels/summer-palace : « Set alongside a Blue Flag-awarded beach » ; « Beach: 30 m »
+Légende plan 2 : « Piscine à débordement »
+    source : photo de la galerie Hotels.com (7a314504) : piscine commune à débordement, parasols, vue mer
+Légende plan 3 : « Perché au-dessus de la mer »
+    source : https://www.mitsis.com/en/hotels/summer-palace : « Perched above the Aegean Sea »
+Légende plan 4 : « Restaurant face à la mer »
+    source : photo de la galerie Hotels.com (fde4c42f) : terrasse de restaurant face à la mer (nombre de restaurants non cité)
+Légende plan 5 : « Face à la mer Égée »
+    source : https://www.mitsis.com/en/hotels/summer-palace : « 360° panoramic views of the Aegean Sea »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.mitsis.com/en/hotels/summer-palace : « a 5-star, adult-friendly, all-inclusive retreat »
+Carte de fin, nom : « Mitsis Summer Palace »
+    source : offre Lorenzo
+Carte de fin, lieu : « Kardamena · Kos »
+    source : https://www.mitsis.com/en/hotels/summer-palace : « Kardamena, 853 02 Kos, Greece »
+Carte de fin : « Infos et prix : Commente KOS »
+    source : offre Lorenzo (mot KOS)
+
+Aucun plan de chambre ; aucune chambre à piscine privée ou partagée montrée (d2caf3c0, c9e9f425, 948804ac, 50ca3359, 55b824e7, f6e0a1a3 écartées) : l'offre est une supérieure vue mer ; « adults-friendly » n'est pas « réservé aux adultes » : non cité ; parachute ascensionnel (e99fb0e3) et spa (payants) non cités ; couples attablés avec verres écartés (42963fcc, f4bcdd3b).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À KOS 💎 », sous-titre « Vue à 360° sur la mer Égée » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.mitsis.com/en/hotels/summer-palace : « Kardamena, 853 02 Kos, Greece »
+Sous-titre — « Vue à 360° sur la mer Égée » — https://www.mitsis.com/en/hotels/summer-palace : « stunning 360° panoramic views of the Aegean Sea, Nisyros Island »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre ; aucune chambre à piscine privée ou partagée montrée (d2caf3c0, c9e9f425, 948804ac, 50ca3359, 55b824e7, f6e0a1a3 écartées) : l'offre est une supérieure vue mer ; « adults-friendly » n'est pas « réservé aux adultes » : non cité ; parachute ascensionnel (e99fb0e3) et spa (payants) non cités ; couples attablés avec verres écartés (42963fcc, f4bcdd3b).
+Aucun verre d'alcool mis en avant.

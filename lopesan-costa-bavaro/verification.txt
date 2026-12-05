@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Lopesan Costa Bávaro Resort, Spa & Casino
+
+Offre (Lorenzo) : Junior Suite, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Punta Cana… Sur la plage de Bávaro 🌴 »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « This resort is right on Bávaro Beach »
+Légende plan 1 : « 7 piscines »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « Stunning spaces and gardens right on the beachfront with turquoise waters as well as 7 freshwater swimming pools »
+Légende plan 2 : « Piscines à débordement »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « the resort has infinity pools »
+Légende plan 3 : « Eaux turquoise »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « With its exceptional location on the white sand of Bavaro Beach, guests will enjoy its tranquil turquoise waters »
+Légende plan 4 : « 9 restaurants »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « 9 restaurants » — « 7 themed restaurants and 2 buffets »
+Légende plan 5 : « Clubs de plage »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « its bars and beach clubs »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « all-inclusive offering »
+Carte de fin, nom : « Lopesan Costa Bávaro Resort, Spa & Casino »
+    source : offre Lorenzo
+Carte de fin, lieu : « Playa Bávaro · Punta Cana »
+    source : https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « Playas de Bávaro, Punta Cana »
+Carte de fin : « Infos et prix : Commente PUNTACANA »
+    source : offre Lorenzo (mot PUNTACANA)
+
+Aucun plan de chambre (photos de Junior Suite non identifiables avec certitude dans la galerie). Ni parc aquatique ni casino montrés.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À PUNTA CANA 💎 », sous-titre « Sur la plage de Bávaro » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « Playas de Bávaro, Punta Cana »
+Sous-titre — « Sur la plage de Bávaro » — https://www.lopesan.com/en/hotels/dominican-republic/punta-cana/playa-bavaro/costa-bavaro : « This resort is right on Bávaro Beach »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification) + 1391545f (galerie de l'hôtel, parties communes). Aucun plan de chambre (photos de Junior Suite non identifiables avec certitude dans la galerie). Ni parc aquatique ni casino montrés. Écartées du carrousel : 904a0940 (restaurant, verres à vin sur la table au premier plan) et 8c1f49e0 (doublon de la photo 02).
+Aucun verre d'alcool mis en avant.

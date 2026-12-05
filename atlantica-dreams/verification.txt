@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Atlantica Dreams Resort
+
+Offre (Lorenzo) : all inclusive, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Rhodes… Les pieds dans la mer Égée 🌊 »
+    source : https://www.atlanticahotels.com/atlantica-dreams-resort/location/ : « Atlantica Dreams Resort sits on the beach, overlooking the Aegean Sea »
+Légende plan 1 : « Face à la mer Égée »
+    source : https://www.atlanticahotels.com/atlantica-dreams-resort/location/ : « overlooking the Aegean Sea »
+Légende plan 2 : « Piscines façon lagon »
+    source : https://www.atlanticahotels.com/atlantica-dreams-resort/ : « dive into lagoon-style pools » ; « Swim in pools framed by palm trees, sun loungers, and umbrellas »
+Légende plan 3 : « Splash World pour les enfants »
+    source : https://www.atlanticahotels.com/atlantica-dreams-resort/ : « Dive into Splash World, where kids play big and adults join the fun » ; « a splash park »
+Légende plan 4 : « Plage Pavillon bleu »
+    source : https://www.atlanticahotels.com/atlantica-dreams-resort/ : « Lounge in a blue-flag beach blending sand and pebbles, with crystal-clear waters »
+Légende plan 5 : « Magique à la nuit tombée »
+    source : ambiance, aucune promesse (photo de nuit de la galerie officielle, b24cac2c)
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.atlanticahotels.com/atlantica-dreams-resort/all-inclusive/ : « All our restaurants and bars are part of the all-inclusive, except Citrus Specialty Restaurant and Daphne Patisserie »
+Carte de fin, nom : « Atlantica Dreams Resort »
+    source : offre Lorenzo
+Carte de fin, lieu : « Gennadi · Rhodes »
+    source : https://www.atlanticahotels.com/atlantica-dreams-resort/location/ : « Set between Gennadi and Kiotari »
+Carte de fin : « Infos et prix : Commente RHODES »
+    source : offre Lorenzo (mot RHODES)
+
+Toutes les photos viennent du site officiel atlanticahotels.com (pages accueil, galerie, loisirs, situation, tout compris ; 2184 à 8144 px). Aucun plan de chambre (offre sans précision de chambre) : chambres et suites « swim-up » ou à piscine privée écartées (790f48e7, 4a1f5aee, f134fddb, 1499cc06, 526ad79e, d375126e, 206a77c6, 4ed91cbe, 9ed2a9b4) ; elles n'apparaissent qu'en bord de cadre sur 32b7aa12 (recadrée sur la piscine principale). Plage en contre-jour écartée (9c3aee8f : trop sombre). Photos de la région (Lindos, Rhodes, Prasonisi) écartées : pas l'hôtel. Restaurant Citrus et pâtisserie Daphne non cités (hors tout compris) ; spa non cité ; cabanes de plage non citées. Écartés pour verres de vin : 1ff10d5b, f32f9859, b11907c8, d77e6610. Aucun verre d'alcool dans les plans retenus.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À RHODES 💎 », sous-titre « Les pieds dans la mer Égée » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.atlanticahotels.com/atlantica-dreams-resort/location/ : « Set between Gennadi and Kiotari »
+Sous-titre — « Les pieds dans la mer Égée » — https://www.atlanticahotels.com/atlantica-dreams-resort/location/ : « Atlantica Dreams Resort sits on the beach, overlooking the Aegean Sea »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Toutes les photos viennent du site officiel atlanticahotels.com (pages accueil, galerie, loisirs, situation, tout compris ; 2184 à 8144 px). Aucun plan de chambre (offre sans précision de chambre) : chambres et suites « swim-up » ou à piscine privée écartées (790f48e7, 4a1f5aee, f134fddb, 1499cc06, 526ad79e, d375126e, 206a77c6, 4ed91cbe, 9ed2a9b4) ; elles n'apparaissent qu'en bord de cadre sur 32b7aa12 (recadrée sur la piscine principale). Plage en contre-jour écartée (9c3aee8f : trop sombre). Photos de la région (Lindos, Rhodes, Prasonisi) écartées : pas l'hôtel. Restaurant Citrus et pâtisserie Daphne non cités (hors tout compris) ; spa non cité ; cabanes de plage non citées. Écartés pour verres de vin : 1ff10d5b, f32f9859, b11907c8, d77e6610. Aucun verre d'alcool dans les plans retenus.
+Aucun verre d'alcool mis en avant.

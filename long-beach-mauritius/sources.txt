@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Long Beach Mauritius (Belle Mare · Île Maurice)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  4ca59fc4.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/992cbeb6.jpg
+plan 1    f89b5f62.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/cd97e5e5.jpg
+plan 2    4521c947.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/8ea67d74.jpg
+plan 3    22914dea.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/2c8f2d7c.jpg
+plan 4    02a0a340.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/45fe34be.jpg
+plan 5    427a7b6a.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/fbedfc67.jpg
+plan 6    d531f570.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/bfa8c157.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho128543/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — long-beach-mauritius/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 4ca59fc4.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/992cbeb6.jpg
+02  f89b5f62.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/cd97e5e5.jpg   (SR)
+03  4521c947.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/8ea67d74.jpg
+04  22914dea.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/2c8f2d7c.jpg
+05  02a0a340.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/45fe34be.jpg
+06  427a7b6a.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/fbedfc67.jpg
+07  d531f570.jpg  <- https://images.trvl-media.com/lodging/1000000/80000/78700/78675/bfa8c157.jpg   (SR)
+
+Page(s) source :
+  https://uk.hotels.com/ho128543/ (galerie Hotels.com / Expedia Group)

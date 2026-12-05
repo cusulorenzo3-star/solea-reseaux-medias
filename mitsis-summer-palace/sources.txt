@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Mitsis Summer Palace (Kardamena · Kos)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  7f2ec809.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/75b7041d.jpg
+plan 1    07e8e8ca.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/d2edb6c4.jpg
+plan 2    7a314504.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/45db66ef.jpg
+plan 3    b27628e1.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/51d6a8af.jpg
+plan 4    fde4c42f.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/ff992605.jpg
+plan 5    3af9a7d0.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/6460bfb0.jpg
+plan 6    a6615b87.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/78db9445.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho341093/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — mitsis-summer-palace/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 7f2ec809.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/75b7041d.jpg
+02  07e8e8ca.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/d2edb6c4.jpg
+03  7a314504.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/45db66ef.jpg
+04  b27628e1.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/51d6a8af.jpg
+05  fde4c42f.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/ff992605.jpg
+06  3af9a7d0.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/6460bfb0.jpg
+07  a6615b87.jpg  <- https://images.trvl-media.com/lodging/4000000/3450000/3444100/3444095/78db9445.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho341093/ (galerie Hotels.com / Expedia Group)

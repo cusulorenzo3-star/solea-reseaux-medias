@@ -1,0 +1,29 @@
+SOURCES DES PHOTOS — Meliá Zanzibar (Kiwengwa · Zanzibar)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  02869114.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/00d1bccf.jpg
+plan 1    e6e92a51.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/92fcc323.jpg
+plan 2    f09484a0.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/df0de376.jpg
+plan 3    a11962bb.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/7d4f2b36.jpg
+plan 4    2530e0f1.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/a0609871.jpg
+plan 5    0e3a7f44.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/159ae144.jpg
+plan 6    c147d6b8.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/f5c142a5.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho234568/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — melia-zanzibar/tiktok/01b.jpg (couverture) puis 02.jpg à 08.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 02869114.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/00d1bccf.jpg
+02  e6e92a51.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/92fcc323.jpg
+03  f09484a0.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/df0de376.jpg
+04  a11962bb.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/7d4f2b36.jpg
+05  2530e0f1.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/a0609871.jpg
+06  0e3a7f44.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/159ae144.jpg
+07  c147d6b8.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/f5c142a5.jpg
+08  020ac3e5.jpg  <- https://images.trvl-media.com/lodging/2000000/1410000/1407300/1407257/af855476.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho234568/ (galerie Hotels.com / Expedia Group)

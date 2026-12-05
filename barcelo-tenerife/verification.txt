@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Barceló Tenerife
+
+Offre (Lorenzo) : all inclusive, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Tenerife… Un 5 étoiles face à l'océan 🌊 »
+    source : https://www.barcelo.com/en-gb/barcelo-tenerife/ : « The 5-star Barceló Tenerife hotel » ; « Located on the seafront » ; « Right on the seafront »
+Légende plan 1 : « Face à l'océan Atlantique »
+    source : https://www.barcelo.com/en-gb/barcelo-tenerife/ : « Right on the seafront » ; « San Blas Beach 25 m »
+Légende plan 2 : « 7 piscines extérieures »
+    source : https://www.barcelo.com/en-gb/barcelo-tenerife/ : « Barceló Tenerife features 7 outdoor swimming pools, one of which is equipped for children, and another is heated »
+Légende plan 3 : « Entre paysages volcaniques »
+    source : https://www.barcelo.com/en-gb/barcelo-tenerife/ : « surrounded by volcanic landscapes in the south of the island »
+Légende plan 4 : « Le soleil toute l'année »
+    source : https://www.barcelo.com/en-gb/barcelo-tenerife/ : « where good weather is guaranteed » ; « the island of the eternal spring »
+Légende plan 5 : « Magique à la nuit tombée »
+    source : ambiance, aucune promesse (photo de nuit de la galerie Hotels.com, e20d7dd2)
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.barcelo.com/en-gb/barcelo-tenerife/ : « The hotel has an All Inclusive programme »
+Carte de fin, nom : « Barceló Tenerife »
+    source : offre Lorenzo
+Carte de fin, lieu : « San Miguel de Abona · Tenerife »
+    source : https://www.barcelo.com/en-gb/barcelo-tenerife/ : « Avenida de Grenamora 1, Urbanización San Blas, 38639, San Miguel de Abona, Spain »
+Carte de fin : « Infos et prix : Commente TENERIFE »
+    source : offre Lorenzo (mot TENERIFE)
+
+Photos : galerie Hotels.com de l'hôtel (https://uk.hotels.com/ho309304/), vraies photos HD 3840 px ; barcelo.com refuse les téléchargements automatiques (403), textes lus dans le navigateur. Aucun plan de chambre (offre sans précision de chambre). Piscines à débordement face à la mer écartées (14362d47, 0aa2ac39, 4da864d2, 832d96a9, a0ffda60) : le site officiel réserve une « Infinity pool » au Royal Level, non compris dans l'offre. Kayak sur le lac écarté (a0edb818, d0df072c : gratuité non confirmée). Restaurants à thème non cités (accès en tout compris non confirmé). Bars et restaurants avec bouteilles ou verres écartés (c06dfc25, 57ff79ca, 94151dc1, 03b030be, 11a9d776) ; aucun verre d'alcool dans les plans retenus ; le bar en cône des piscines n'apparaît que de loin, sans verre.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À TENERIFE 💎 », sous-titre « Un 5 étoiles face à l'océan » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.barcelo.com/en-gb/barcelo-tenerife/ : « Avenida de Grenamora 1, Urbanización San Blas, 38639, San Miguel de Abona, Spain »
+Sous-titre — « Un 5 étoiles face à l'océan » — https://www.barcelo.com/en-gb/barcelo-tenerife/ : « The 5-star Barceló Tenerife hotel » ; « Located on the seafront » ; « Right on the seafront »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Photos : galerie Hotels.com de l'hôtel (https://uk.hotels.com/ho309304/), vraies photos HD 3840 px ; barcelo.com refuse les téléchargements automatiques (403), textes lus dans le navigateur. Aucun plan de chambre (offre sans précision de chambre). Piscines à débordement face à la mer écartées (14362d47, 0aa2ac39, 4da864d2, 832d96a9, a0ffda60) : le site officiel réserve une « Infinity pool » au Royal Level, non compris dans l'offre. Kayak sur le lac écarté (a0edb818, d0df072c : gratuité non confirmée). Restaurants à thème non cités (accès en tout compris non confirmé). Bars et restaurants avec bouteilles ou verres écartés (c06dfc25, 57ff79ca, 94151dc1, 03b030be, 11a9d776) ; aucun verre d'alcool dans les plans retenus ; le bar en cône des piscines n'apparaît que de loin, sans verre.
+Aucun verre d'alcool mis en avant.

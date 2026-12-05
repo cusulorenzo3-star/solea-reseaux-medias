@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Meliá Zanzibar
+
+Offre (Lorenzo) : chambre Premium, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Zanzibar… Un bar au milieu de l'océan 🌊 »
+    source : https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « Walk along our idyllic oceanfront promenade to reach our iconic Jetty Bar & Restaurant, in the middle of the ocean »
+Légende plan 1 : « Face au récif corallien »
+    source : https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « Meliá Zanzibar is surrounded by a natural coral reef »
+Légende plan 2 : « Piscines à débordement »
+    source : https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « Take a dip in the different infinity pools available at the Meliá Zanzibar hotel »
+Légende plan 3 : « 300 m de sable blanc »
+    source : https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « built on 16 hectares of land next to a 300-meter-long white sand beach »
+Légende plan 4 : « Jetty Bar & Restaurant »
+    source : https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « our iconic Jetty Bar & Restaurant, in the middle of the ocean »
+Légende plan 5 : « 6 restaurants, 5 bars »
+    source : https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « It features six restaurants and five bars »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « Standard All-Inclusive Service »
+Carte de fin, nom : « Meliá Zanzibar »
+    source : offre Lorenzo
+Carte de fin, lieu : « Kiwengwa · Zanzibar »
+    source : https://uk.hotels.com/ho234568/ : « Kiwengwa beachfront hotel » ; https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « 17 km from Mnemba Island, 45 km from Stone Town »
+Carte de fin : « Infos et prix : Commente MELIA »
+    source : offre Lorenzo (mot MELIA)
+
+Aucun plan de chambre (offre « Premium » : Premium Room Terrace ou Premium Garden Room, non précisé). Aucune villa ni piscine privée (catégories The Level, hors offre). Le Jetty est montré comme lieu de l'hôtel, sans dire qu'il est inclus.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À ZANZIBAR 💎 », sous-titre « Un bar au milieu de l'océan » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 08 : aucun texte.
+Titre — lieu https://uk.hotels.com/ho234568/ : « Kiwengwa beachfront hotel » ; https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « 17 km from Mnemba Island, 45 km from Stone Town »
+Sous-titre — « Un bar au milieu de l'océan » — https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar : « Walk along our idyllic oceanfront promenade to reach our iconic Jetty Bar & Restaurant, in the middle of the ocean »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 8 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification) + 020ac3e5 (galerie de l'hôtel, parties communes). Aucun plan de chambre (offre « Premium » : Premium Room Terrace ou Premium Garden Room, non précisé). Aucune villa ni piscine privée (catégories The Level, hors offre). Le Jetty est montré comme lieu de l'hôtel, sans dire qu'il est inclus. Écartée du carrousel : 75c29a93 (bungalows sur la falaise : catégorie de chambre non identifiable).
+Aucun verre d'alcool mis en avant.

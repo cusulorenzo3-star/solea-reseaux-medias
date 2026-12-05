@@ -1,0 +1,30 @@
+SOURCES DES PHOTOS — Leodikya Kirman Premium (Okurcalar · Alanya)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  156ffcc2.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/36f6f75d.jpg
+plan 1    c44a3ed7.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/80d290cd.jpg
+plan 2    3623f876.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/ba48ef14.jpg
+plan 3    89e52cab.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/9711c424.jpg
+plan 4    457822a4.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/a445e7a4.jpg
+plan 5    650d4868.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/700d6643.jpg
+plan 6    753c08a6.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/403b7859.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho639742/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — kirman-leodikya/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 156ffcc2.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/36f6f75d.jpg
+02  753c08a6.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/403b7859.jpg
+03  c44a3ed7.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/80d290cd.jpg
+04  3623f876.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/ba48ef14.jpg
+05  89e52cab.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/9711c424.jpg   (SR)
+06  5fa1e405.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/38e864a9.jpg
+07  457822a4.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/a445e7a4.jpg
+08  650d4868.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/700d6643.jpg
+09  a384ce22.jpg  <- https://images.trvl-media.com/lodging/17000000/16500000/16498900/16498838/01b37b63.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho639742/ (galerie Hotels.com / Expedia Group)

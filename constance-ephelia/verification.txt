@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Constance Ephelia
+
+Offre (Lorenzo) : demi-pension, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Seychelles… Entre deux plages de rêve 🌴 »
+    source : https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « Nestled between two of Mahé's most beautiful beaches »
+Légende plan 1 : « Parc marin de Port Launay »
+    source : https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « overlooking the Port Launay Marine National Park »
+Légende plan 2 : « Plages de sable blanc »
+    source : https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « lush flora, vibrant fauna, pristine beaches » ; photo de la galerie Hotels.com (7c9061e6)
+Légende plan 3 : « Piscine face à la baie »
+    source : photo de la galerie Hotels.com (02278e61) : piscine commune avec transats, vue sur la baie
+Légende plan 4 : « 5 restaurants »
+    source : https://www.constancehotels.com/en/hotels-resorts/ephelia/ : rubrique « Restaurants & Bars » : Corossol, Helios, Adam & Eve Restaurant, Cyann Restaurant, Kabana (5 restaurants, plus 5 bars) ; FAQ : « Constance Ephelia has five restaurants and bars »
+Légende plan 5 : « 120 hectares de nature »
+    source : https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « Constance Ephelia spans 120 hectares of lush, rare vegetation »
+Légende plan 6 : « Demi-pension »
+    source : offre Lorenzo (demi-pension)
+Carte de fin, nom : « Constance Ephelia »
+    source : offre Lorenzo
+Carte de fin, lieu : « Port Launay · Mahé »
+    source : https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « overlooking the Port Launay Marine National Park » ; « A verdant cocoon of bliss in Mahé »
+Carte de fin : « Infos et prix : Commente SEYCHELLES »
+    source : offre Lorenzo (mot SEYCHELLES)
+
+Aucun plan de chambre (chambre sans précision) ; aucune villa ni piscine privée montrée (05a81957, 79277dbf, 3d465ca0, d8dda67b, 5c6bf86c, a3cf1c07 écartées) ; couple au champagne (8336ad7e) écarté ; photos d'origine déjà très saturées écartées (27a239ff, 486d353b, 6d8f1bb1, 1e3bba0a) ; tyrolienne, spa et transferts non cités (payants).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE AUX SEYCHELLES 💎 », sous-titre « Entre deux plages de rêve » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « overlooking the Port Launay Marine National Park » ; « A verdant cocoon of bliss in Mahé »
+Sous-titre — « Entre deux plages de rêve » — https://www.constancehotels.com/en/hotels-resorts/ephelia/ : « Nestled between two of Mahé's most beautiful beaches »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre (chambre sans précision) ; aucune villa ni piscine privée montrée (05a81957, 79277dbf, 3d465ca0, d8dda67b, 5c6bf86c, a3cf1c07 écartées) ; couple au champagne (8336ad7e) écarté ; photos d'origine déjà très saturées écartées (27a239ff, 486d353b, 6d8f1bb1, 1e3bba0a) ; tyrolienne, spa et transferts non cités (payants).
+Aucun verre d'alcool mis en avant.

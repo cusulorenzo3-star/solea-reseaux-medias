@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Delphin Be Grand Resort
+
+Offre (Lorenzo) : all inclusive, famille, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Turquie… Un palace et son aquapark 🎢 »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « Families can enjoy the aquapark and kids' club » ; « Aquapark and kids' club » ; photo de la galerie Hotels.com (2eb7fa5c) : le bâtiment et l'aquapark
+Légende plan 1 : « Accès direct à la plage »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « Highlights: Direct access to Lara Beach » ; « 0 m To Lara Beach »
+Légende plan 2 : « Aquapark avec toboggans »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « The aquapark has separate water slides for adults and children, along with splash-play areas for younger guests »
+Légende plan 3 : « Pour petits et grands »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « separate water slides for adults and children »
+Légende plan 4 : « Plusieurs piscines »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « A semi-Olympic pool, activity pools, an indoor pool and the quieter Relax Pool »
+Légende plan 5 : « Fête foraine pour les enfants »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « For families, there is a kids' club for ages 4-12, a funfair, Dinosaur Park, mini disco and children's cinema »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.delphinhotel.com/en/delphin-be-grand-resort : « its five-star Ultra All Inclusive concept »
+Carte de fin, nom : « Delphin Be Grand Resort »
+    source : offre Lorenzo
+Carte de fin, lieu : « Lara · Antalya »
+    source : https://www.delphinhotel.com/en/delphin-be-grand-resort : « Located on Lara Beach in Antalya »
+Carte de fin : « Infos et prix : Commente DELPHIN »
+    source : offre Lorenzo (mot DELPHIN)
+
+Aucun plan de chambre (offre sans précision de chambre) ; restaurants à la carte non cités (une fois par séjour sur réservation, Teppanyaki et Steak payants) ; soins du spa non cités (payants) ; auto-tamponneuses écartées (7db96d56 : gratuité non confirmée) ; intérieurs de bars et restaurants écartés (ca9d9d2a, 95d755b1, 7fe2521c, ba81b288, 49cb9e5d, a40e4f8a, d9d2b7f6, e755c8c3, 64bc0031) ; aucun verre d'alcool dans les plans retenus.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN TURQUIE 💎 », sous-titre « Un palace et son aquapark » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 08 : aucun texte.
+Titre — lieu https://www.delphinhotel.com/en/delphin-be-grand-resort : « Located on Lara Beach in Antalya »
+Sous-titre — « Un palace et son aquapark » — https://www.delphinhotel.com/en/delphin-be-grand-resort : « Families can enjoy the aquapark and kids' club » ; « Aquapark and kids' club » ; photo de la galerie Hotels.com (2eb7fa5c) : le bâtiment et l'aquapark
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 8 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification) + 7802ed19 (galerie de l'hôtel, parties communes). Aucun plan de chambre (offre sans précision de chambre) ; restaurants à la carte non cités (une fois par séjour sur réservation, Teppanyaki et Steak payants) ; soins du spa non cités (payants) ; auto-tamponneuses écartées (7db96d56 : gratuité non confirmée) ; intérieurs de bars et restaurants écartés (ca9d9d2a, 95d755b1, 7fe2521c, ba81b288, 49cb9e5d, a40e4f8a, d9d2b7f6, e755c8c3, 64bc0031) ; aucun verre d'alcool dans les plans retenus.
+Aucun verre d'alcool mis en avant.

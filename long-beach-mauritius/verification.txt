@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Long Beach Mauritius
+
+Offre (Lorenzo) : Junior Suite, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Île Maurice… Sur la célèbre plage de Belle Mare 🌴 »
+    source : https://www.yoursunlife.com/longbeachmauritius/ : « set on the famous Belle Mare beach »
+Légende plan 1 : « Face au récif corallien »
+    source : https://www.yoursunlife.com/longbeachmauritius/ : « overlooking an unspoilt coral reef »
+Légende plan 2 : « Piscine face à l'océan »
+    source : photo de la galerie Hotels.com (4521c947) : piscine commune avec parasols, vue sur l'océan (nombre de piscines non cité : il varie selon les sources)
+Légende plan 3 : « 5 restaurants »
+    source : https://www.yoursunlife.com/longbeachmauritius/ : « a culinary expedition across 2 bars and 5 restaurants »
+Légende plan 4 : « 2 bars »
+    source : https://www.yoursunlife.com/longbeachmauritius/ : « a culinary expedition across 2 bars and 5 restaurants »
+Légende plan 5 : « Jardins tropicaux »
+    source : https://www.yoursunlife.com/longbeachmauritius/ : « Set in our lush tropical gardens or right by the beach »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (Junior Suite, all inclusive)
+Carte de fin, nom : « Long Beach Mauritius »
+    source : offre Lorenzo
+Carte de fin, lieu : « Belle Mare · Île Maurice »
+    source : https://www.yoursunlife.com/longbeachmauritius/ : « Long Beach, 5-Star Beach Resort in Belle Mare, Mauritius »
+Carte de fin : « Infos et prix : Commente LONGBEACH »
+    source : offre Lorenzo (mot LONGBEACH)
+
+Aucun plan de chambre (la Junior Suite de l'offre n'est pas montrée, aucune autre chambre non plus) ; table avec cocktails (48c5d8a9) et couple attablé (3e042940) écartés ; kayak, spa et sports non cités (payants ou non garantis).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À L'ÎLE MAURICE 💎 », sous-titre « Sur la célèbre plage de Belle Mare » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.yoursunlife.com/longbeachmauritius/ : « Long Beach, 5-Star Beach Resort in Belle Mare, Mauritius »
+Sous-titre — « Sur la célèbre plage de Belle Mare » — https://www.yoursunlife.com/longbeachmauritius/ : « set on the famous Belle Mare beach »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre (la Junior Suite de l'offre n'est pas montrée, aucune autre chambre non plus) ; table avec cocktails (48c5d8a9) et couple attablé (3e042940) écartés ; kayak, spa et sports non cités (payants ou non garantis).
+Aucun verre d'alcool mis en avant.

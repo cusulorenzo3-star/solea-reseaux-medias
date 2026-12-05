@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Iberostar Selection Coral Cancún (Cancún · Mexique)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  90074f0b.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/38782363.jpg
+plan 1    03c65bed.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/25ccc2f8.jpg
+plan 2    704a5331.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/241f0d94.jpg
+plan 3    d5617055.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/735722ef.jpg
+plan 4    13413d90.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/ac1f4d95.jpg
+plan 5    9e93a125.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/fe6f4702.jpg
+plan 6    d8064b21.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/a4ba99c5.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho921418816/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — iberostar-coral-cancun/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 90074f0b.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/38782363.jpg
+02  03c65bed.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/25ccc2f8.jpg
+03  704a5331.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/241f0d94.jpg
+04  d5617055.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/735722ef.jpg
+05  13413d90.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/ac1f4d95.jpg
+06  9e93a125.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/fe6f4702.jpg
+07  d8064b21.jpg  <- https://images.trvl-media.com/lodging/29000000/28770000/28763100/28763088/a4ba99c5.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho921418816/ (galerie Hotels.com / Expedia Group)

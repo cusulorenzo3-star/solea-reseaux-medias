@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Majestic Elegance Punta Cana (Playa Bávaro · Punta Cana)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  b0910808.jpg  <- https://www.majestic-resorts.com/dam/jcr:69d7033d-ec2f-4935-b58f-4792a4d6f456/gallery24-majestic-elegance-punta-cana.jpg
+plan 1    1010f35d.jpg  <- https://www.majestic-resorts.com/dam/jcr:8ae77283-98ae-4087-b412-16c1434ef326/gallery17-majestic-elegance-punta-cana.jpg
+plan 2    67362f65.jpg  <- https://www.majestic-resorts.com/dam/jcr:c9f2fc39-05da-4a9b-bfd6-2709e273eb68/gallery10-majestic-elegance-punta-cana.jpg
+plan 3    a8a4048b.jpg  <- https://www.majestic-resorts.com/dam/jcr:b2d77532-11a9-4c32-a24a-697391cde7ff/gallery19-majestic-elegance-punta-cana.jpg
+plan 4    7e51344e.jpg  <- https://www.majestic-resorts.com/dam/jcr:e7184ba5-8806-46f1-b25b-dcd66856a760/gallery21-majestic-elegance-punta-cana.jpg
+plan 5    23cfa6c6.jpg  <- https://www.majestic-resorts.com/dam/jcr:a8b221ae-6afb-4360-8aa3-c1ee7766839d/gallery13-majestic-elegance-punta-cana.jpg
+plan 6    03c7c97d.jpg  <- https://www.majestic-resorts.com/dam/jcr:4c82367c-4854-49e1-b756-4ea852775536/gallery18-majestic-elegance-punta-cana.jpg
+
+Page(s) source :
+  https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/gallery (site officiel)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — majestic-elegance-punta-cana/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b b0910808.jpg  <- https://www.majestic-resorts.com/dam/jcr:69d7033d-ec2f-4935-b58f-4792a4d6f456/gallery24-majestic-elegance-punta-cana.jpg   (SR)
+02  1010f35d.jpg  <- https://www.majestic-resorts.com/dam/jcr:8ae77283-98ae-4087-b412-16c1434ef326/gallery17-majestic-elegance-punta-cana.jpg   (SR)
+03  67362f65.jpg  <- https://www.majestic-resorts.com/dam/jcr:c9f2fc39-05da-4a9b-bfd6-2709e273eb68/gallery10-majestic-elegance-punta-cana.jpg   (SR)
+04  a8a4048b.jpg  <- https://www.majestic-resorts.com/dam/jcr:b2d77532-11a9-4c32-a24a-697391cde7ff/gallery19-majestic-elegance-punta-cana.jpg   (SR)
+05  7e51344e.jpg  <- https://www.majestic-resorts.com/dam/jcr:e7184ba5-8806-46f1-b25b-dcd66856a760/gallery21-majestic-elegance-punta-cana.jpg   (SR)
+06  23cfa6c6.jpg  <- https://www.majestic-resorts.com/dam/jcr:a8b221ae-6afb-4360-8aa3-c1ee7766839d/gallery13-majestic-elegance-punta-cana.jpg   (SR)
+07  03c7c97d.jpg  <- https://www.majestic-resorts.com/dam/jcr:4c82367c-4854-49e1-b756-4ea852775536/gallery18-majestic-elegance-punta-cana.jpg   (SR)
+
+Page(s) source :
+  https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/gallery (site officiel)

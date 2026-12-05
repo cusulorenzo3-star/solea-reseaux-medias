@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Manava Beach Resort & Spa Moorea
+
+Offre (Lorenzo) : Duplex Vue Jardin avec Kitchenette (« Garden Duplex »), petit-déjeuner
+Aucun prix dans la vidéo.
+
+Accroche : « Polynésie… Moorea et son lagon turquoise 🌺 »
+    source : https://www.manavamoorearesort.com/restaurant-bars/restaurant-mahanai/ : « face au lagon turquoise de Moorea » ; https://www.manavamoorearesort.com/situation-geographique/ : « idéalement situé sur l'île de Moorea »
+Légende plan 1 : « Au bord de la plage »
+    source : https://www.manavamoorearesort.com/ : « 90 unités disséminées dans le jardin, au bord de la plage » ; https://www.manavamoorearesort.com/situation-geographique/ : « en bord de mer »
+Légende plan 2 : « Piscine sous les palmiers »
+    source : https://www.manavamoorearesort.com/faq/ : « vous pouvez profiter de la piscine » ; photo officielle « MBRM-Pool-HD » (galerie https://www.manavamoorearesort.com/galerie/)
+Légende plan 3 : « Duplex de 59 m² »
+    source : offre Lorenzo (Garden Duplex) + https://www.manavamoorearesort.com/hebergement/duplex-vue-jardin-avec-kitchenette/ : « Duplex Vue Jardin avec Kitchenette » ; « Superficie: 59m2 » ; photo de la galerie de cette chambre (23-06-MAN-04911)
+Légende plan 4 : « Chambre en mezzanine »
+    source : https://www.manavamoorearesort.com/hebergement/duplex-vue-jardin-avec-kitchenette/ : « le Duplex dispose d'une mezzanine » ; « Un grand lit « King size » » ; photo de la galerie de cette chambre (23-06-MAN-04867)
+Légende plan 5 : « Balcon vue jardin »
+    source : https://www.manavamoorearesort.com/hebergement/duplex-vue-jardin-avec-kitchenette/ : « un balcon avec vue sur le jardin » ; photo de la galerie de cette chambre (Garden-room-interior-HD-C.Veronese-5)
+Légende plan 6 : « Petit-déjeuner inclus »
+    source : offre Lorenzo (petit-déjeuner) + https://www.manavamoorearesort.com/restaurant-bars/restaurant-mahanai/ : « notre délicieux petit-déjeuner chaque matin » ; « servi de 6h30 à 10h00 face au lagon turquoise de Moorea » ; photo du restaurant Mahana'i (MBRM-restaurant-HD-Charles-Veronese-1, sur la page du restaurant)
+Carte de fin, nom : « Manava Beach Resort & Spa Moorea »
+    source : offre Lorenzo
+Carte de fin, lieu : « Maharepa · Moorea »
+    source : https://www.manavamoorearesort.com/situation-geographique/ : « à l'entrée du village de Maharepa » ; « Maharepa, Moorea, 98728, French Polynesia »
+Carte de fin : « Infos et prix : Commente MOOREA »
+    source : offre Lorenzo (mot MOOREA)
+
+Remplace Sandies Nungwi Beach puis Riu Touareg (riu.com ne publie ses photos qu'en 900×600, Hotels.com bloqué par l'anti-robot). Toutes les photos viennent du site officiel manavamoorearesort.com (2000×1200 à 2133×1200, agrandies par super-résolution locale). Chambre : uniquement des photos de la galerie de la page « Duplex Vue Jardin avec Kitchenette » (catégorie de l'offre). Bungalows sur pilotis, bungalows plage et bungalows jardin avec piscine privée écartés (catégories hors offre : a57361d4, a4b34030, a7b250d3, 4ab5bed7, dab41cef, 2f6c46dd, d2919a59, d26cbba5, c1fbc655, 564bedad, 8123896c, 9adaf094, 16d8e616, 4918b522, 96330e6c, e4938215, 48223c0a) ; ils n'apparaissent qu'au loin sur 7f76f00b et 30449e0f ; ff0fc16f écartée (bungalows plage au premier plan). Dîner (à la carte, payant) et spa non cités ; restaurant de nuit écarté (0ab791c7, 99b2b123) ; 30449e0f : tables du petit-déjeuner avec verres à eau seulement ; mariage écarté. Aucun verre d'alcool dans les plans retenus.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN POLYNÉSIE 💎 », sous-titre « Moorea et son lagon turquoise » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.manavamoorearesort.com/situation-geographique/ : « à l'entrée du village de Maharepa » ; « Maharepa, Moorea, 98728, French Polynesia »
+Sous-titre — « Moorea et son lagon turquoise » — https://www.manavamoorearesort.com/restaurant-bars/restaurant-mahanai/ : « face au lagon turquoise de Moorea » ; https://www.manavamoorearesort.com/situation-geographique/ : « idéalement situé sur l'île de Moorea »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Remplace Sandies Nungwi Beach puis Riu Touareg (riu.com ne publie ses photos qu'en 900×600, Hotels.com bloqué par l'anti-robot). Toutes les photos viennent du site officiel manavamoorearesort.com (2000×1200 à 2133×1200, agrandies par super-résolution locale). Chambre : uniquement des photos de la galerie de la page « Duplex Vue Jardin avec Kitchenette » (catégorie de l'offre). Bungalows sur pilotis, bungalows plage et bungalows jardin avec piscine privée écartés (catégories hors offre : a57361d4, a4b34030, a7b250d3, 4ab5bed7, dab41cef, 2f6c46dd, d2919a59, d26cbba5, c1fbc655, 564bedad, 8123896c, 9adaf094, 16d8e616, 4918b522, 96330e6c, e4938215, 48223c0a) ; ils n'apparaissent qu'au loin sur 7f76f00b et 30449e0f ; ff0fc16f écartée (bungalows plage au premier plan). Dîner (à la carte, payant) et spa non cités ; restaurant de nuit écarté (0ab791c7, 99b2b123) ; 30449e0f : tables du petit-déjeuner avec verres à eau seulement ; mariage écarté. Aucun verre d'alcool dans les plans retenus.
+Aucun verre d'alcool mis en avant.

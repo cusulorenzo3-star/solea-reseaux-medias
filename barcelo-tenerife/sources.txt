@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Barceló Tenerife (San Miguel de Abona · Tenerife)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  a146418f.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/37ef8f59.jpg
+plan 1    7601353b.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/f58e4d9f.jpg
+plan 2    e657f3d3.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/0202ccb4.jpg
+plan 3    2fb98a5e.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/7fc7a9a3.jpg
+plan 4    0f02e0b1.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/e40d2e15.jpg
+plan 5    e20d7dd2.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/w5359h5495x0y5-8d115471.jpg
+plan 6    667e929b.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/c5f92ee5.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho309304/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — barcelo-tenerife/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b a146418f.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/37ef8f59.jpg
+02  7601353b.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/f58e4d9f.jpg
+03  e657f3d3.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/0202ccb4.jpg
+04  2fb98a5e.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/7fc7a9a3.jpg
+05  0f02e0b1.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/e40d2e15.jpg
+06  e20d7dd2.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/w5359h5495x0y5-8d115471.jpg
+07  667e929b.jpg  <- https://images.trvl-media.com/lodging/3000000/2470000/2467000/2466992/c5f92ee5.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho309304/ (galerie Hotels.com / Expedia Group)

@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Majestic Elegance Punta Cana
+
+Offre (Lorenzo) : Junior Suite avec jacuzzi, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Punta Cana… Une piscine rivière de 300 m 🌴 »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/inclusions : « One 300m/985 ft length river style swimming pool with swim up bar »
+Légende plan 1 : « Sur la plage de Bávaro »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana : « Majestic Elegance Punta Cana, in Playa Bávaro, is an incredible with all-inclusive resort »
+Légende plan 2 : « 9 piscines »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/inclusions : « Total number of Pools through the resort (9) »
+Légende plan 3 : « Lits balinais face à la mer »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/inclusions : « our incredible pool and private beach areas equipped with sun-loungers and Bali beds »
+Légende plan 4 : « 7 restaurants »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/inclusions : « 7 restaurants, 5 of which are open for a la carte dinners only, unlimited visits allowed »
+Légende plan 5 : « Mer des Caraïbes »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana : « while on vacation in the Caribbean » ; « in the exuberant Dominican Caribbean »
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana : « all-inclusive resort »
+Carte de fin, nom : « Majestic Elegance Punta Cana »
+    source : offre Lorenzo
+Carte de fin, lieu : « Playa Bávaro · Punta Cana »
+    source : https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana : « Majestic Elegance Punta Cana, in Playa Bávaro »
+Carte de fin : « Infos et prix : Commente MAJESTIC »
+    source : offre Lorenzo (mot MAJESTIC)
+
+Toutes les photos viennent de la galerie du site officiel (majestic-resorts.com, photos de 1200×800 agrandies par super-résolution locale). Aucun plan de chambre : la seule photo officielle de la « Junior Suite with Jacuzzi » de l'offre montre un seau à champagne et une bouteille ; les autres photos de chambres sont des catégories Elegance Club (hors offre). Écartés : restaurants avec verres de vin (fc41c869, dfd53646, 9d317db3), bar (fa2a53e5, 276dc100), gazébos de plage et espace bien-être (14c91d2a, 8d693c97, 60fa6ffc : spa payant), mariage (a91cde6f, 6ab03aca). Doublons du site écartés (5c8384cd = 1010f35d, 839d8046 = 67362f65). Golf, casino et spa non cités.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À PUNTA CANA 💎 », sous-titre « Une piscine rivière de 300 m » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana : « Majestic Elegance Punta Cana, in Playa Bávaro »
+Sous-titre — « Une piscine rivière de 300 m » — https://www.majestic-resorts.com/punta-cana/resorts/majestic-elegance-punta-cana/inclusions : « One 300m/985 ft length river style swimming pool with swim up bar »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Toutes les photos viennent de la galerie du site officiel (majestic-resorts.com, photos de 1200×800 agrandies par super-résolution locale). Aucun plan de chambre : la seule photo officielle de la « Junior Suite with Jacuzzi » de l'offre montre un seau à champagne et une bouteille ; les autres photos de chambres sont des catégories Elegance Club (hors offre). Écartés : restaurants avec verres de vin (fc41c869, dfd53646, 9d317db3), bar (fa2a53e5, 276dc100), gazébos de plage et espace bien-être (14c91d2a, 8d693c97, 60fa6ffc : spa payant), mariage (a91cde6f, 6ab03aca). Doublons du site écartés (5c8384cd = 1010f35d, 839d8046 = 67362f65). Golf, casino et spa non cités.
+Aucun verre d'alcool mis en avant.

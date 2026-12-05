@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Eden Beach Khao Lak Resort & Spa
+
+Offre (Lorenzo) : chambre supérieure, demi-pension
+Aucun prix dans la vidéo.
+
+Accroche : « Thaïlande… Directement sur la mer d'Andaman 🌴 »
+    source : https://www.edenbeachkhaolak.com/ : « Direct beachfront access on the Andaman Sea »
+Légende plan 1 : « Accès direct à la plage »
+    source : https://www.edenbeachkhaolak.com/ : « Yes. Eden Beach Khao Lak has direct beachfront access on the Andaman Sea » (la plage est publique : on ne dit pas « privée »)
+Légende plan 2 : « Piscine et plage »
+    source : https://www.edenbeachkhaolak.com/ : « spending more time relaxing by the beach, unwinding by the pool » ; photo de la galerie Hotels.com
+Légende plan 3 : « 3 hectares de jardins »
+    source : https://www.edenbeachkhaolak.com/ : « set across 30,000 sqm of tropical gardens and swaying palms »
+Légende plan 4 : « Bar de la piscine »
+    source : https://www.edenbeachkhaolak.com/ : « 4 dining venues including beachfront Italian and one poolside bar »
+Légende plan 5 : « 4 espaces de restauration »
+    source : https://www.edenbeachkhaolak.com/ : « 4 dining venues including beachfront Italian and one poolside bar »
+Légende plan 6 : « Demi-pension »
+    source : offre Lorenzo (demi-pension) + https://www.edenbeachkhaolak.com/ : « our Half Board and Full Board packages »
+Carte de fin, nom : « Eden Beach Khao Lak Resort & Spa »
+    source : offre Lorenzo
+Carte de fin, lieu : « Khao Lak · Thaïlande »
+    source : https://www.edenbeachkhaolak.com/ : « a beachfront resort in Khao Lak, Phang Nga »
+Carte de fin : « Infos et prix : Commente THAILANDE »
+    source : offre Lorenzo (mot THAILANDE)
+
+Aucun plan de chambre ; aucune chambre avec accès direct au lagon ni villa à piscine privée (Grand Deluxe Lagoon Room, Pool Villa : hors offre « supérieure »).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN THAÏLANDE 💎 », sous-titre « Directement sur la mer d'Andaman » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 09 : aucun texte.
+Titre — lieu https://www.edenbeachkhaolak.com/ : « a beachfront resort in Khao Lak, Phang Nga »
+Sous-titre — « Directement sur la mer d'Andaman » — https://www.edenbeachkhaolak.com/ : « Direct beachfront access on the Andaman Sea »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 9 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification) + c87b461e, aab4cdab (galerie de l'hôtel, parties communes). Aucun plan de chambre ; aucune chambre avec accès direct au lagon ni villa à piscine privée (Grand Deluxe Lagoon Room, Pool Villa : hors offre « supérieure »).
+Aucun verre d'alcool mis en avant.

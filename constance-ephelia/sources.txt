@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Constance Ephelia (Port Launay · Mahé)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  219cca1f.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/c30bd811.jpg
+plan 1    e8b9204a.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/5f62be23.jpg
+plan 2    7c9061e6.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/fa1a0fd2.jpg
+plan 3    02278e61.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/b3cedc2c.jpg
+plan 4    f6724eab.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/50a061be.jpg
+plan 5    42512411.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/03af2d62.jpg
+plan 6    7710beeb.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/3aaeeceb.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho335741/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — constance-ephelia/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 219cca1f.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/c30bd811.jpg
+02  e8b9204a.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/5f62be23.jpg
+03  7c9061e6.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/fa1a0fd2.jpg
+04  02278e61.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/b3cedc2c.jpg
+05  f6724eab.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/50a061be.jpg
+06  42512411.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/03af2d62.jpg
+07  7710beeb.jpg  <- https://images.trvl-media.com/lodging/4000000/3120000/3111100/3111005/3aaeeceb.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho335741/ (galerie Hotels.com / Expedia Group)

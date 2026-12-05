@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Iberostar Selection Diar El Andalous
+
+Offre (Lorenzo) : all inclusive, chambre sans précision
+Aucun prix dans la vidéo.
+
+Accroche : « Tunisie… Face à la Méditerranée 🌊 »
+    source : https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « A 5-star seafront hotel » ; photo de la galerie Hotels.com (e8e9a92d)
+Légende plan 1 : « Accès direct à la plage »
+    source : https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « Direct beach access »
+Légende plan 2 : « Entouré de jardins »
+    source : https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « Surrounded by gardens »
+Légende plan 3 : « Piscine face à la mer »
+    source : photo de la galerie Hotels.com (b80321da) : piscine extérieure commune, vue mer (le nombre de piscines n'est pas cité : le site dit « 3 outdoor pools » puis « 2 outdoor pools »)
+Légende plan 4 : « Restaurant vue mer »
+    source : https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « Buffet restaurant with ocean views »
+Légende plan 5 : « Soleil sur la Méditerranée »
+    source : photo de la galerie Hotels.com (558a31e8) : piscine et mer au lever du soleil
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive)
+Carte de fin, nom : « Iberostar Selection Diar El Andalous »
+    source : offre Lorenzo
+Carte de fin, lieu : « Port El Kantaoui · Sousse »
+    source : https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « on the Tunisian beaches of Port Kantaoui, very close to the historical cities of Sousse and Monastir »
+Carte de fin : « Infos et prix : Commente TUNISIE »
+    source : offre Lorenzo (mot TUNISIE)
+
+Aucun plan de chambre (chambre sans précision) ; terrasses à jacuzzi écartées (768ecd17, 25342f52, e0ee19ce, d98640a2 : probablement la terrasse Star Prestige, réservée à certaines chambres) ; spa, golf et excursions non cités (payants) ; personnes avec un verre écartées (d031d35d, 80a02c52) ; 830d0e31 cadrée à gauche (cx 0.24) pour laisser hors champ les deux cocktails posés sur la table.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN TUNISIE 💎 », sous-titre « Face à la Méditerranée » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « on the Tunisian beaches of Port Kantaoui, very close to the historical cities of Sousse and Monastir »
+Sous-titre — « Face à la Méditerranée » — https://www.iberostar.com/en/hotels/sousse/iberostar-selection-diar-el-andalous/ : « A 5-star seafront hotel » ; photo de la galerie Hotels.com (e8e9a92d)
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre (chambre sans précision) ; terrasses à jacuzzi écartées (768ecd17, 25342f52, e0ee19ce, d98640a2 : probablement la terrasse Star Prestige, réservée à certaines chambres) ; spa, golf et excursions non cités (payants) ; personnes avec un verre écartées (d031d35d, 80a02c52) ; 830d0e31 cadrée à gauche (cx 0.24) pour laisser hors champ les deux cocktails posés sur la table.
+Aucun verre d'alcool mis en avant.

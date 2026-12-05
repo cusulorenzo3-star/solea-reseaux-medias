@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Manava Beach Resort & Spa Moorea (Maharepa · Moorea)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  7f76f00b.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2023/09/MBRM-Beach-®-TMK-5.jpg
+plan 1    1389efe5.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2023/09/MBRM-Beach-®-TMK-2.jpg
+plan 2    a05ecebc.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2021/09/29112020-MBRM-Pool-HD-®-Charles-Veronese-3.jpg
+plan 3    b3e32ce2.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2024/04/23-06-MAN-04911-edit-min.jpg
+plan 4    63f1a750.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2024/04/16062023-23-06-MAN-04867-edit-min.jpg
+plan 5    36c35f89.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2024/04/08102014-MBRM-Garden-room-interior-HD-®-C.Veronese-5.jpg
+plan 6    30449e0f.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2021/09/MBRM-restaurant-HD-®-Charles-Veronese-1-1.jpg
+
+Page(s) source :
+  https://www.manavamoorearesort.com/galerie/
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — manava-moorea/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 7f76f00b.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2023/09/MBRM-Beach-®-TMK-5.jpg   (SR)
+02  1389efe5.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2023/09/MBRM-Beach-®-TMK-2.jpg   (SR)
+03  a05ecebc.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2021/09/29112020-MBRM-Pool-HD-®-Charles-Veronese-3.jpg   (SR)
+04  b3e32ce2.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2024/04/23-06-MAN-04911-edit-min.jpg   (SR)
+05  63f1a750.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2024/04/16062023-23-06-MAN-04867-edit-min.jpg   (SR)
+06  36c35f89.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2024/04/08102014-MBRM-Garden-room-interior-HD-®-C.Veronese-5.jpg   (SR)
+07  30449e0f.jpg  <- https://www.manavamoorearesort.com/wp-content/uploads/sites/341/2021/09/MBRM-restaurant-HD-®-Charles-Veronese-1-1.jpg   (SR)
+
+Page(s) source :
+  https://www.manavamoorearesort.com/galerie/

@@ -1,0 +1,30 @@
+SOURCES DES PHOTOS — Eden Beach Khao Lak Resort & Spa (Khao Lak · Thaïlande)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  77f455fc.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/7f71f321.jpg
+plan 1    4321234a.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/5eb12703.jpg
+plan 2    eecf698e.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/29a7be51.jpg
+plan 3    362fc69a.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/ea25a928.jpg
+plan 4    83ad1f81.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/f293c50b.jpg
+plan 5    48b0b198.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/73e3b321.jpg
+plan 6    42254ec6.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/9dc417fd.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho964387968/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — eden-beach-khao-lak/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 77f455fc.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/7f71f321.jpg
+02  eecf698e.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/29a7be51.jpg
+03  4321234a.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/5eb12703.jpg
+04  83ad1f81.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/f293c50b.jpg
+05  362fc69a.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/ea25a928.jpg
+06  48b0b198.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/73e3b321.jpg
+07  c87b461e.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/dc13303c.jpg
+08  42254ec6.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/9dc417fd.jpg
+09  aab4cdab.jpg  <- https://images.trvl-media.com/lodging/31000000/30110000/30105900/30105874/6a5a29d5.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho964387968/ (galerie Hotels.com / Expedia Group)

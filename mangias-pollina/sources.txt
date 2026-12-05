@@ -1,0 +1,30 @@
+SOURCES DES PHOTOS — Mangia's Pollina Resort (Pollina · Sicile)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  cd305c18.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/07b8ae24.jpg
+plan 1    9d2347a9.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/5f70e0ed.jpg
+plan 2    9bd9f5cc.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/3f96f0a5.jpg
+plan 3    617cffa5.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/3877d20f.jpg
+plan 4    4364d653.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/8ef00153.jpg
+plan 5    ba9374ca.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/e7a6186a.jpg
+plan 6    49dcfff6.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/621740b9.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho655439296/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — mangias-pollina/tiktok/01b.jpg (couverture) puis 02.jpg à 09.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b cd305c18.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/07b8ae24.jpg
+02  9d2347a9.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/5f70e0ed.jpg
+03  9bd9f5cc.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/3f96f0a5.jpg
+04  617cffa5.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/3877d20f.jpg
+05  4364d653.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/8ef00153.jpg
+06  943ec5dc.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/5b331895.jpg
+07  ba9374ca.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/e7a6186a.jpg
+08  49dcfff6.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/621740b9.jpg
+09  6d486334.jpg  <- https://images.trvl-media.com/lodging/21000000/20460000/20451300/20451228/c7cd862e.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho655439296/ (galerie Hotels.com / Expedia Group)

@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — OBLU XPERIENCE Ailafushi
+
+Offre (Lorenzo) : vue mer, all inclusive
+Aucun prix dans la vidéo.
+
+Accroche : « Maldives… Une île privée tout compris 🌴 »
+    source : https://coloursofoblu.com/oblu-xperience-ailafushi/en : « our private island resort in the Maldives » ; « a vibrant all-inclusive Maldives getaway »
+Légende plan 1 : « À 15 min de Malé »
+    source : https://coloursofoblu.com/oblu-xperience-ailafushi/en : « Located just 15 minutes by speedboat from Malé » (le transfert n'est pas présenté comme inclus)
+Légende plan 2 : « Piscine à débordement »
+    source : https://coloursofoblu.com/oblu-xperience-ailafushi/en : « Infinity pool vibes, live music, and lively evenings at X360 with DJ sets, games, and lagoon views »
+Légende plan 3 : « Vue sur le lagon »
+    source : https://coloursofoblu.com/oblu-xperience-ailafushi/en : « lagoon views » ; photo de la galerie Hotels.com (c7af1db9)
+Légende plan 4 : « Club enfants avec piscine »
+    source : https://coloursofoblu.com/oblu-xperience-ailafushi/en : « A multilevel kids club with a pool, arcade and a buffet area for the little ones »
+Légende plan 5 : « Couchers de soleil »
+    source : photo de la galerie Hotels.com (ae3654f0) : ponton au coucher du soleil
+Légende plan 6 : « Formule tout compris »
+    source : offre Lorenzo (all inclusive) + https://coloursofoblu.com/oblu-xperience-ailafushi/en : « a vibrant all-inclusive Maldives getaway »
+Carte de fin, nom : « OBLU XPERIENCE Ailafushi »
+    source : offre Lorenzo
+Carte de fin, lieu : « Atoll de Malé Nord · Maldives »
+    source : Hotels.com (ho2334288480) : Ailafushi, atoll de Kaafu (Malé Nord) ; https://coloursofoblu.com/oblu-xperience-ailafushi/en : « 15 minutes by speedboat from Malé »
+Carte de fin : « Infos et prix : Commente OBLU »
+    source : offre Lorenzo (mot OBLU)
+
+Aucun plan de chambre ; villas sur pilotis écartées (d061c1ed, b15bfa62, f63092fd, 68dc1169, 69f79a4b : pas dans l'offre « vue mer ») ; restaurant sous-marin Only Blu non cité ni montré (payant en supplément) ; transferts et Fushi Plan non cités (dépendent de la formule) ; plats avec verres de vin écartés (a356fa49, 10168174).
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « ALERTE PÉPITE AUX MALDIVES 💎 », sous-titre « Une île privée tout compris » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu Hotels.com (ho2334288480) : Ailafushi, atoll de Kaafu (Malé Nord) ; https://coloursofoblu.com/oblu-xperience-ailafushi/en : « 15 minutes by speedboat from Malé »
+Sous-titre — « Une île privée tout compris » — https://coloursofoblu.com/oblu-xperience-ailafushi/en : « our private island resort in the Maldives » ; « a vibrant all-inclusive Maldives getaway »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Aucun plan de chambre ; villas sur pilotis écartées (d061c1ed, b15bfa62, f63092fd, 68dc1169, 69f79a4b : pas dans l'offre « vue mer ») ; restaurant sous-marin Only Blu non cité ni montré (payant en supplément) ; transferts et Fushi Plan non cités (dépendent de la formule) ; plats avec verres de vin écartés (a356fa49, 10168174).
+Aucun verre d'alcool mis en avant.

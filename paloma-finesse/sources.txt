@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Paloma Finesse Side (Titreyengöl · Side)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  a360b36e.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/ee128547.jpg
+plan 1    c904bc90.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/47c8894d.jpg
+plan 2    781212a1.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/a1d8fa9f.jpg
+plan 3    1b967279.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/f288b72a.jpg
+plan 4    3aa136c0.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/a68d046a.jpg
+plan 5    652d4879.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/w5755h3835x5y5-ee46e739.jpg
+plan 6    6505425b.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/6c491ebf.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho1037869664/
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — paloma-finesse/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b a360b36e.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/ee128547.jpg
+02  c904bc90.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/47c8894d.jpg
+03  781212a1.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/a1d8fa9f.jpg
+04  1b967279.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/f288b72a.jpg
+05  3aa136c0.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/a68d046a.jpg
+06  652d4879.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/w5755h3835x5y5-ee46e739.jpg
+07  6505425b.jpg  <- https://images.trvl-media.com/lodging/33000000/32410000/32402200/32402177/6c491ebf.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho1037869664/

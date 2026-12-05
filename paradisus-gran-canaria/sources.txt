@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Paradisus Gran Canaria (San Agustín · Gran Canaria)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  73e8ffeb.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/15d417f5.jpg
+plan 1    54ad53b8.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/f95d7f06.jpg
+plan 2    b19fda0f.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/d73d7bf2.jpg
+plan 3    5d067f39.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/4c4881ed.jpg
+plan 4    2752e0a0.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/cc670688.jpg
+plan 5    6da6577c.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/f74bd086.jpg
+plan 6    cf478900.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/b7ab7078.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho130273/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — paradisus-gran-canaria/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 73e8ffeb.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/15d417f5.jpg
+02  54ad53b8.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/f95d7f06.jpg
+03  b19fda0f.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/d73d7bf2.jpg
+04  5d067f39.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/4c4881ed.jpg
+05  2752e0a0.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/cc670688.jpg
+06  6da6577c.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/f74bd086.jpg
+07  cf478900.jpg  <- https://images.trvl-media.com/lodging/1000000/120000/112400/112368/b7ab7078.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho130273/ (galerie Hotels.com / Expedia Group)

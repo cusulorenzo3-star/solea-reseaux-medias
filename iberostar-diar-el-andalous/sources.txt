@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Iberostar Selection Diar El Andalous (Port El Kantaoui · Sousse)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  e8e9a92d.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/9a78fc60.jpg
+plan 1    c1898300.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/f2dca295.jpg
+plan 2    49846489.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/32e6cedd.jpg
+plan 3    b80321da.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/e85c91fc.jpg
+plan 4    830d0e31.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/ee4b6ce9.jpg
+plan 5    558a31e8.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/f2c62020.jpg
+plan 6    9ee42528.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/e7d9fbaa.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho233372/ (galerie Hotels.com / Expedia Group)
+
+CARROUSEL TIKTOK (semaine du 7/12/2026) — iberostar-diar-el-andalous/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b e8e9a92d.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/9a78fc60.jpg
+02  c1898300.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/f2dca295.jpg
+03  49846489.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/32e6cedd.jpg
+04  b80321da.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/e85c91fc.jpg
+05  830d0e31.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/ee4b6ce9.jpg
+06  558a31e8.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/f2c62020.jpg
+07  9ee42528.jpg  <- https://images.trvl-media.com/lodging/2000000/1220000/1217600/1217572/e7d9fbaa.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho233372/ (galerie Hotels.com / Expedia Group)

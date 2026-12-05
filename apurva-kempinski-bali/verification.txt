@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — The Apurva Kempinski Bali
+
+Offre (Lorenzo) : Deluxe, petit-déjeuner
+Aucun prix dans la vidéo.
+
+Accroche : « Bali… Un palace sur la falaise 🌺 »
+    source : https://www.kempinski.com/en/the-apurva-kempinski-bali : « Standing atop the majestic cliff of Nusa Dua » ; « this five-star hotel in Bali »
+Légende plan 1 : « Face à l'océan Indien »
+    source : https://www.kempinski.com/en/the-apurva-kempinski-bali : « with breathtaking views of the Indian Ocean and tropical garden »
+Légende plan 2 : « Plage de sable doré »
+    source : https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/reef-beach-club : « sunbathing spots on the golden–exclusive beachfront » ; https://www.kempinski.com/en/the-apurva-kempinski-bali/overview : « the epitome of Bali's beachfront luxury »
+Légende plan 3 : « Entre jardins tropicaux et plage »
+    source : https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/reef-beach-club : « Nestled in an expansive beachfront setting of Nusa Dua and surrounded by tropical gardens » ; https://www.kempinski.com/en/the-apurva-kempinski-bali : « views of the Indian Ocean and tropical garden »
+Légende plan 4 : « Luxe balinais »
+    source : https://www.kempinski.com/en/the-apurva-kempinski-bali/rooms-suites : « relax in spacious Balinese luxury » ; photo officielle du hall (e06773da)
+Légende plan 5 : « Magique à la nuit tombée »
+    source : ambiance, aucune promesse (photo de nuit de la galerie officielle, 2ecd2f5d)
+Légende plan 6 : « Petit-déjeuner inclus »
+    source : offre Lorenzo (petit-déjeuner) + https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/selasar-deli : « an all day breakfast selection »
+Carte de fin, nom : « The Apurva Kempinski Bali »
+    source : offre Lorenzo
+Carte de fin, lieu : « Nusa Dua · Bali »
+    source : https://www.kempinski.com/en/the-apurva-kempinski-bali : « Standing atop the majestic cliff of Nusa Dua »
+Carte de fin : « Infos et prix : Commente BALI »
+    source : offre Lorenzo (mot BALI)
+
+Remplace Rixos Premium Magawish Suites & Villas : sa page a disparu de rixos.com (404) ; l'hôtel y apparaît sous le nom « Rixos Premium Magawish Bay View », sans chambre « Deluxe » (offre invérifiable). Toutes les photos viennent de la galerie officielle kempinski.com (fichiers 4K, 2539 à 3840 px). Aucun plan de chambre : l'offre dit « Deluxe », le site ne liste que des « Grand Deluxe » (plusieurs vues), catégorie exacte non identifiable ; chambres à accès lagon écartées (0a65dc82). Toboggans (ced08e1f) non montrés : non décrits sur le site. Restaurants à la carte (Koral, Reef Beach Club : réservation, vins et cocktails), spa et chapelles non cités. Piscine à débordement du Reef Beach Club non citée (accès non précisé). Aucun verre d'alcool dans les plans retenus.
+
+CARROUSEL TIKTOK (semaine du 7/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À BALI 💎 », sous-titre « Un palace sur la falaise » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.kempinski.com/en/the-apurva-kempinski-bali : « Standing atop the majestic cliff of Nusa Dua »
+Sous-titre — « Un palace sur la falaise » — https://www.kempinski.com/en/the-apurva-kempinski-bali : « Standing atop the majestic cliff of Nusa Dua » ; « this five-star hotel in Bali »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel (même vérification). Remplace Rixos Premium Magawish Suites & Villas : sa page a disparu de rixos.com (404) ; l'hôtel y apparaît sous le nom « Rixos Premium Magawish Bay View », sans chambre « Deluxe » (offre invérifiable). Toutes les photos viennent de la galerie officielle kempinski.com (fichiers 4K, 2539 à 3840 px). Aucun plan de chambre : l'offre dit « Deluxe », le site ne liste que des « Grand Deluxe » (plusieurs vues), catégorie exacte non identifiable ; chambres à accès lagon écartées (0a65dc82). Toboggans (ced08e1f) non montrés : non décrits sur le site. Restaurants à la carte (Koral, Reef Beach Club : réservation, vins et cocktails), spa et chapelles non cités. Piscine à débordement du Reef Beach Club non citée (accès non précisé). Aucun verre d'alcool dans les plans retenus.
+Aucun verre d'alcool mis en avant.
