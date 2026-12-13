@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Kempinski Hotel Barbaros Bay (Bodrum · Turquie)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  e59eac10.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/1/7/9/1859714-1-eng-GB/d021509859cf-76882744_4K.jpg
+plan 1    4bc27548.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/4/1/6/1856144-1-eng-GB/6b7d354253fd-76882792_4K.jpg
+plan 2    058efe64.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/2/0/6/1856024-1-eng-GB/106b967d141f-76882784_4K.jpg
+plan 3    5a46c94c.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/1/1/6/1856114-1-eng-GB/6518fce3fb13-76882790_4K.jpg
+plan 4    ad91d3c3.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/8/2/4/9/1949428-1-eng-GB/aab099a911cb-76033867_4K.jpg
+plan 5    8897928c.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/3/2/4/1404230-1-eng-GB/39ecbaea54ec-75961775_4K.jpg
+plan 6    5bfce8ee.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/2/0/5/765022-1-eng-GB/7a76d18c37ef-74532366_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/hotel-barbaros-bay/overview
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — kempinski-barbaros-bay/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b e59eac10.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/1/7/9/1859714-1-eng-GB/d021509859cf-76882744_4K.jpg
+02  4bc27548.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/4/1/6/1856144-1-eng-GB/6b7d354253fd-76882792_4K.jpg
+03  058efe64.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/2/0/6/1856024-1-eng-GB/106b967d141f-76882784_4K.jpg
+04  5a46c94c.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/1/1/6/1856114-1-eng-GB/6518fce3fb13-76882790_4K.jpg
+05  8897928c.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/3/2/4/1404230-1-eng-GB/39ecbaea54ec-75961775_4K.jpg
+06  5bfce8ee.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/2/0/5/765022-1-eng-GB/7a76d18c37ef-74532366_4K.jpg
+07  a2348d25.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/4/9/9/5/1855994-1-eng-GB/572b481db81e-76882782_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/hotel-barbaros-bay/overview

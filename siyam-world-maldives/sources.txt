@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Siyam World Maldives (Atoll de Noonu · Maldives)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  0c77c0ed.jpg  <- https://www.sunsiyam.com/media/ttanfid2/sw-new-water-park-watersports-m.jpg
+plan 1    8087bb3f.jpg  <- https://www.sunsiyam.com/media/l3effc4g/siyam-world-maldives.jpg
+plan 2    cdecaf0c.jpg  <- https://www.sunsiyam.com/media/tz0n54t4/sw-26-4o8a0624.jpg
+plan 3    fec2af62.jpg  <- https://www.sunsiyam.com/media/lkcjoje4/2-bedroom-beach-residence_0567-min.jpg
+plan 4    5708d24f.jpg  <- https://www.sunsiyam.com/media/ralddfiu/seaplane-transfer-min.jpg
+plan 5    c4a83aee.jpg  <- https://www.sunsiyam.com/media/rnsdcmix/dji_0125-1.jpg
+plan 6    961cc6d9.jpg  <- https://www.sunsiyam.com/media/e4vabw0b/excursion-min.jpg
+
+Page(s) source :
+  https://www.sunsiyam.com/siyam-world/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — siyam-world-maldives/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 0c77c0ed.jpg  <- https://www.sunsiyam.com/media/ttanfid2/sw-new-water-park-watersports-m.jpg   (SR)
+02  8087bb3f.jpg  <- https://www.sunsiyam.com/media/l3effc4g/siyam-world-maldives.jpg   (SR)
+03  cdecaf0c.jpg  <- https://www.sunsiyam.com/media/tz0n54t4/sw-26-4o8a0624.jpg
+04  fec2af62.jpg  <- https://www.sunsiyam.com/media/lkcjoje4/2-bedroom-beach-residence_0567-min.jpg
+05  5708d24f.jpg  <- https://www.sunsiyam.com/media/ralddfiu/seaplane-transfer-min.jpg
+06  c4a83aee.jpg  <- https://www.sunsiyam.com/media/rnsdcmix/dji_0125-1.jpg
+07  961cc6d9.jpg  <- https://www.sunsiyam.com/media/e4vabw0b/excursion-min.jpg
+
+Page(s) source :
+  https://www.sunsiyam.com/siyam-world/

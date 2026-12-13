@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Kempinski Seychelles (Baie Lazare · Mahé)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  ed5957b9.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/6/6/3/5/1555366-1-eng-GB/c2d65193b251-75378391_4K.jpg
+plan 1    7cd60d87.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/4/7/1/101741-1-eng-GB/bf5ee45ce6cc-73656589_4K.jpg
+plan 2    245cdd9b.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/8/6/1/101681-1-eng-GB/c8ad8a4cae7b-73656585_4K.jpg
+plan 3    f45c6a81.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/3/8/1/101831-1-eng-GB/666e8b8bbbc3-73656595_4K.jpg
+plan 4    fc0331cd.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/5/9/1/101951-1-eng-GB/c51773e3ffed-73656593_4K.jpg
+plan 5    82fbad4f.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/7/7/1/101771-1-eng-GB/bb3f8790db1e-73656581_4K.jpg
+plan 6    8b6952a3.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/2/6/1/101621-1-eng-GB/8424f43651bb-73656571_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/seychelles-resort/overview
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — kempinski-seychelles/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b ed5957b9.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/6/6/3/5/1555366-1-eng-GB/c2d65193b251-75378391_4K.jpg
+02  7cd60d87.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/4/7/1/101741-1-eng-GB/bf5ee45ce6cc-73656589_4K.jpg
+03  b0492fbf.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/5/6/9/19309650-1-eng-GB/dd8e37ae1fc6-99503537_4K.jpg
+04  fc0331cd.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/5/9/1/101951-1-eng-GB/c51773e3ffed-73656593_4K.jpg
+05  82fbad4f.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/7/7/1/101771-1-eng-GB/bb3f8790db1e-73656581_4K.jpg
+06  1bd3db84.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/5/6/1/101651-1-eng-GB/aad818b6586d-73656573_4K.jpg
+07  8b6952a3.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/2/6/1/101621-1-eng-GB/8424f43651bb-73656571_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/seychelles-resort/overview

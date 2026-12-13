@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Ikos Dassia (Dassia · Corfou)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  2135c7b1.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia-Main-Aerial_2801x2100-1-scaled.jpg
+plan 1    804c817a.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia-Aerial-2_2880x1618-1.jpg
+plan 2    58b3ec1b.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/IkosDassiaC9300-S_2880x1920-1.jpg
+plan 3    4490f941.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia-Aerial-Beach-Panoramic-View_2880x1618-1.jpg
+plan 4    60aa6f7e.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia_Beach-Aerial_2880x1618-1.jpg
+plan 5    38df7967.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia_Aerial-Beach_2880x1797-1.jpg
+plan 6    6515e9da.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/10/DJI_0559_1680x2100.jpg
+
+Page(s) source :
+  https://www.ikosresorts.com/resorts/ikos-dassia/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — ikos-dassia/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 2135c7b1.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia-Main-Aerial_2801x2100-1-scaled.jpg   (SR)
+02  804c817a.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia-Aerial-2_2880x1618-1.jpg   (SR)
+03  58b3ec1b.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/IkosDassiaC9300-S_2880x1920-1.jpg
+04  4490f941.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia-Aerial-Beach-Panoramic-View_2880x1618-1.jpg   (SR)
+05  60aa6f7e.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia_Beach-Aerial_2880x1618-1.jpg   (SR)
+06  38df7967.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/09/Ikos-Dassia_Aerial-Beach_2880x1797-1.jpg   (SR)
+07  6515e9da.jpg  <- https://ikosresorts.com/wp-content/uploads/2022/10/DJI_0559_1680x2100.jpg
+
+Page(s) source :
+  https://www.ikosresorts.com/resorts/ikos-dassia/

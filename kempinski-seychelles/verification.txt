@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Kempinski Seychelles
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Seychelles… Entre la jungle et le lagon 🌺 »
+    source : https://www.kempinski.com/en/seychelles-resort/overview : « Discover the tropical flora » ; « A stunning tropical beach of soft white sand right on the doorstep » ; photo officielle (ed5957b9)
+Légende plan 1 : « Une piscine de 50 m »
+    source : https://www.kempinski.com/en/seychelles-resort/overview : « the resort's tropical themed Olympic sized 50m swimming pool »
+Légende plan 2 : « La baie Lazare vue du ciel »
+    source : https://www.kempinski.com/en/seychelles-resort/overview : « Located on the south coast of Mahé in Baie Lazare » ; photo officielle (245cdd9b)
+Légende plan 3 : « Du vert, du bleu »
+    source : photo officielle de la piscine (f45c6a81), aucune promesse
+Légende plan 4 : « Un panorama unique »
+    source : https://www.kempinski.com/en/seychelles-resort/overview : « marvel at the panoramic view of Baie Lazare » ; photo officielle (fc0331cd) ; la séance de yoga n'est pas promise
+Légende plan 5 : « Un miroir de verdure »
+    source : photo officielle (82fbad4f), aucune promesse
+Légende plan 6 : « Magique la nuit »
+    source : ambiance, aucune promesse (photo officielle 8b6952a3)
+Carte de fin, nom : « Kempinski Seychelles »
+    source : https://www.kempinski.com/en/seychelles-resort/overview : « Five-star beach and diving resort in Seychelles »
+Carte de fin, lieu : « Baie Lazare · Mahé »
+    source : https://www.kempinski.com/en/seychelles-resort/overview : « on the south coast of Mahé in Baie Lazare »
+Carte de fin : « Infos et prix : Commente MAHE »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Orbitz 8,8 ; Traveloka 8,6 (538 avis) ; Tripadvisor 4,5/5 ; Petit Futé 4,7/5 (183 avis). Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre ; spa, plongée et yoga non cités (payants).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE AUX SEYCHELLES 💎 », sous-titre « Entre la jungle et le lagon » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.kempinski.com/en/seychelles-resort/overview : « on the south coast of Mahé in Baie Lazare »
+Sous-titre — https://www.kempinski.com/en/seychelles-resort/overview : « A stunning tropical beach of soft white sand right on the doorstep »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Orbitz 8,8 ; Traveloka 8,6 (538 avis) ; Tripadvisor 4,5/5 ; Petit Futé 4,7/5 (183 avis). Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre ; spa, plongée et yoga non cités (payants).
+Aucun verre d'alcool mis en avant.

@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Seaside Palm Beach
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Maspalomas… Une oasis au bord des dunes 🏜️ »
+    source : https://www.seaside-collection.com/en/hotels/palm-beach/ : « on the beach and in the dunes of Maspalomas is located directly by the sea and a nature reserve » ; photo officielle (palm-beach-hotel, 2a24fd64)
+Légende plan 1 : « Un jardin de palmiers »
+    source : https://www.seaside-collection.com/en/hotels/palm-beach/ : « a forest full of palm trees » ; « The palm garden of the hotel is sure to fascinate the guests »
+Légende plan 2 : « Piscine sous les palmes »
+    source : https://www.seaside-collection.com/en/hotels/palm-beach/ : « a forest full of palm trees, and in front of you there is the pool »
+Légende plan 3 : « Un salon haut en couleur »
+    source : https://www.seaside-collection.com/en/hotels/palm-beach/ : « A signature of interior designer Alberto Pinto » ; photo officielle (palm-beach-lobby, d5f7700d)
+Légende plan 4 : « Échecs au jardin »
+    source : photo officielle (palm-beach-chess-board, 444652b7)
+Légende plan 5 : « Une table à l'ombre »
+    source : photo officielle (palm-beach-main-restaurant, b5cd3a11), aucun repas promis
+Légende plan 6 : « Parties de shuffleboard »
+    source : photo officielle (palm-beach-shuffleboard, bfe5a5f3)
+Carte de fin, nom : « Seaside Palm Beach »
+    source : https://www.seaside-collection.com/en/hotels/palm-beach/ : « Seaside Palm Beach ***** »
+Carte de fin, lieu : « Maspalomas · Gran Canaria »
+    source : https://www.seaside-collection.com/en/hotels/palm-beach/ : « PALM BEACH | MASPALOMAS, GRAN CANARIA »
+Carte de fin : « Infos et prix : Commente MASPALOMAS »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia 9,2 ; Kayak 9,0 (1 158 avis) ; Traveloka 9,2 (259 avis). Photos : site officiel seaside-collection.com, seulement les fichiers « palm-beach » (Finolhu, Sandy Beach et les hôtels allemands du groupe écartés). Aucun plan de chambre, bar, cocktail ni spa.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À MASPALOMAS 💎 », sous-titre « Une oasis au bord des dunes » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.seaside-collection.com/en/hotels/palm-beach/ : « PALM BEACH | MASPALOMAS, GRAN CANARIA »
+Sous-titre — https://www.seaside-collection.com/en/hotels/palm-beach/ : « in the dunes of Maspalomas (…) directly by the sea and a nature reserve »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia 9,2 ; Kayak 9,0 (1 158 avis) ; Traveloka 9,2 (259 avis). Photos : site officiel seaside-collection.com, seulement les fichiers « palm-beach » (Finolhu, Sandy Beach et les hôtels allemands du groupe écartés). Aucun plan de chambre, bar, cocktail ni spa.
+Aucun verre d'alcool mis en avant.

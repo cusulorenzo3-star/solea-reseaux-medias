@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Valle dell'Erica Resort
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Sardaigne… Des piscines nichées entre les rochers 💙 »
+    source : https://www.hotelvalledellerica.com/en/resort-en/hotel-erica/ : « The spacious seawater swimming pool with its granite rocks seems to merge into the blue of the sea » ; photo officielle (20b2f304)
+Légende plan 1 : « Criques et sable doré »
+    source : https://www.hotelvalledellerica.com/en/ : « An unspoilt coastline with fine sandy beaches, small hidden bays » ; « A long stretch of golden sand frames the sea, and many small coves »
+Légende plan 2 : « Piscine, maquis et mer »
+    source : https://www.hotelvalledellerica.com/en/ : « set in a Mediterranean park overlooking a spectacular sea » ; photo officielle (ad5f127a)
+Légende plan 3 : « Mille nuances de bleu »
+    source : https://www.hotelvalledellerica.com/en/nature/beaches/ : « A thousand shades of blue »
+Légende plan 4 : « Granit sculpté par le vent »
+    source : https://www.hotelvalledellerica.com/en/ : « granite boulders smoothed by the sea and the wind »
+Légende plan 5 : « Se laisser porter »
+    source : photo officielle (bb891861), aucune promesse
+Légende plan 6 : « Le soleil qui se couche »
+    source : ambiance, aucune promesse (photo officielle 332ce5c8)
+Carte de fin, nom : « Valle dell'Erica Resort »
+    source : https://www.hotelvalledellerica.com/en/ : « The Valle dell'Erica Thalasso & SPA is a five-star resort »
+Carte de fin, lieu : « Santa Teresa Gallura · Sardaigne »
+    source : https://www.hotelvalledellerica.com/en/how-to-get-here/ : Santa Teresa Gallura, nord de la Sardaigne
+Carte de fin : « Infos et prix : Commente ERICA »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia 9,0 (19 avis, échantillon réduit) ; Bookme 9,4 (817 avis). Photos : site officiel hotelvalledellerica.com. Écartée : 94bc4643 (piscine privée d'une suite). Aucun plan de chambre ; spa, bateaux et excursions non cités (payants). Parasols et transats gratuits à la plage : « free umbrellas and sun-loungers » (nature/beaches/).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN GALLURA 💎 », sous-titre « Des piscines nichées entre les rochers » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.hotelvalledellerica.com/en/how-to-get-here/ : Santa Teresa Gallura, nord de la Sardaigne
+Sous-titre — https://www.hotelvalledellerica.com/en/resort-en/hotel-erica/ : « seawater swimming pool with its granite rocks »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia 9,0 (19 avis, échantillon réduit) ; Bookme 9,4 (817 avis). Photos : site officiel hotelvalledellerica.com. Écartée : 94bc4643 (piscine privée d'une suite). Aucun plan de chambre ; spa, bateaux et excursions non cités (payants). Parasols et transats gratuits à la plage : « free umbrellas and sun-loungers » (nature/beaches/).
+Aucun verre d'alcool mis en avant.

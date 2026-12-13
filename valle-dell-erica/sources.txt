@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Valle dell'Erica Resort (Santa Teresa Gallura · Sardaigne)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  20b2f304.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2022/07/valle_erica_home_we_are_green_mobile.jpg
+plan 1    676c386b.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2022/07/valle_erica_natura_spiagge_blocco_02_mobile.jpg
+plan 2    ad5f127a.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2022/07/valle_erica_resort_blocco-wide_03.jpg
+plan 3    0968f8f6.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2023/04/valle_erica_home_blocco_spiagge_01.jpg
+plan 4    95a9488e.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2025/05/parco-resort-valle-dell-erica-1.jpg
+plan 5    bb891861.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2023/03/valle_erica_resort_blocco-wide_02_def.jpg
+plan 6    332ce5c8.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2023/03/valle_erica_resort_blocco-wide_01_def.jpg
+
+Page(s) source :
+  https://www.hotelvalledellerica.com/en/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — valle-dell-erica/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 20b2f304.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2022/07/valle_erica_home_we_are_green_mobile.jpg   (SR)
+02  676c386b.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2022/07/valle_erica_natura_spiagge_blocco_02_mobile.jpg   (SR)
+03  ad5f127a.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2022/07/valle_erica_resort_blocco-wide_03.jpg   (SR)
+04  0968f8f6.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2023/04/valle_erica_home_blocco_spiagge_01.jpg   (SR)
+05  95a9488e.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2025/05/parco-resort-valle-dell-erica-1.jpg   (SR)
+06  bb891861.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2023/03/valle_erica_resort_blocco-wide_02_def.jpg   (SR)
+07  332ce5c8.jpg  <- https://www.hotelvalledellerica.com/wp-content/uploads/2023/03/valle_erica_resort_blocco-wide_01_def.jpg   (SR)
+
+Page(s) source :
+  https://www.hotelvalledellerica.com/en/

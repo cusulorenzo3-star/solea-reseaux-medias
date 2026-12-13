@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Seaside Palm Beach (Maspalomas · Gran Canaria)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  2a24fd64.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-hotel.webp
+plan 1    a6574a41.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-palm-garden.webp
+plan 2    ab928360.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-african-bar-1.webp
+plan 3    d5f7700d.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-lobby.webp
+plan 4    444652b7.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-chess-board.webp
+plan 5    b5cd3a11.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-main-restaurant.webp
+plan 6    bfe5a5f3.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-shuffleboard.webp
+
+Page(s) source :
+  https://www.seaside-collection.com/en/hotels/palm-beach/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — seaside-palm-beach/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 2a24fd64.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-hotel.webp   (SR)
+02  a6574a41.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-palm-garden.webp   (SR)
+03  ab928360.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-african-bar-1.webp   (SR)
+04  d5f7700d.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-lobby.webp   (SR)
+05  444652b7.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-chess-board.webp
+06  bfe5a5f3.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-shuffleboard.webp
+07  b5cd3a11.jpg  <- https://www.seaside-collection.com/wp-content/uploads/2023/03/seaside-collection-palm-beach-main-restaurant.webp
+
+Page(s) source :
+  https://www.seaside-collection.com/en/hotels/palm-beach/

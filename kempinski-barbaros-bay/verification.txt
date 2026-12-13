@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Kempinski Hotel Barbaros Bay
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Bodrum… Une piscine à débordement sur la baie 💙 »
+    source : https://www.kempinski.com/en/hotel-barbaros-bay/overview : « relaxing by the infinity pool » ; « set on the cliffs of pristine Barbaros Bay » ; photo officielle (e59eac10)
+Légende plan 1 : « Plage privée Pavillon Bleu »
+    source : https://www.kempinski.com/en/hotel-barbaros-bay/overview : « Blue-Flagged Private Beach »
+Légende plan 2 : « Une baie préservée »
+    source : https://www.kempinski.com/en/hotel-barbaros-bay/overview : « the most untouched part of the Bodrum peninsula » ; « pristine Barbaros Bay »
+Légende plan 3 : « Accroché à la colline »
+    source : https://www.kempinski.com/en/hotel-barbaros-bay/overview : « set on the cliffs of pristine Barbaros Bay » ; photo officielle (5a46c94c)
+Légende plan 4 : « Un ponton sur la baie »
+    source : photo officielle (ad91d3c3), aucune sortie en bateau promise
+Légende plan 5 : « Un salon ouvert sur la mer »
+    source : photo officielle (8897928c), aucune promesse
+Légende plan 6 : « Quand le ciel devient rose »
+    source : ambiance, aucune promesse (photo officielle 5bfce8ee)
+Carte de fin, nom : « Kempinski Hotel Barbaros Bay »
+    source : https://www.kempinski.com/en/hotel-barbaros-bay/overview : « a luxury 5-star resort »
+Carte de fin, lieu : « Bodrum · Turquie »
+    source : https://www.kempinski.com/en/hotel-barbaros-bay/overview : « Kempinski Hotel Barbaros Bay Bodrum »
+Carte de fin : « Infos et prix : Commente BODRUM »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Trip.com 9,0 ; Kayak 8,5 (427 avis) ; Five Star Alliance 89/100 (262 avis). Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre ; spa, résidences, mariages et bateaux non cités.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À BODRUM 💎 », sous-titre « Une piscine à débordement sur la baie » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.kempinski.com/en/hotel-barbaros-bay/overview : « Kempinski Hotel Barbaros Bay Bodrum »
+Sous-titre — https://www.kempinski.com/en/hotel-barbaros-bay/overview : « the infinity pool » ; « on the cliffs of pristine Barbaros Bay »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Trip.com 9,0 ; Kayak 8,5 (427 avis) ; Five Star Alliance 89/100 (262 avis). Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre ; spa, résidences, mariages et bateaux non cités.
+Aucun verre d'alcool mis en avant.
