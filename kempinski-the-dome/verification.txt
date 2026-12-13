@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Kempinski Hotel The Dome
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Belek… Un palais face à la mer ✨ »
+    source : https://www.kempinski.com/en/hotel-the-dome : « Sitting directly on the beach of the Mediterranean » ; « Built in Seljuk style » ; photo officielle (9365d5fe)
+Légende plan 1 : « Directement sur la plage »
+    source : https://www.kempinski.com/en/hotel-the-dome : « Sitting directly on the beach of the Mediterranean »
+Légende plan 2 : « Piscine en damier »
+    source : https://www.kempinski.com/en/hotel-the-dome/overview : « our expansive outdoor swimming pool » ; photo officielle (66746b8b)
+Légende plan 3 : « Architecture seldjoukide »
+    source : https://www.kempinski.com/en/hotel-the-dome : « Built in Seljuk style »
+Légende plan 4 : « Sous la grande coupole »
+    source : photo officielle du hall (234f2790), aucune promesse
+Légende plan 5 : « Un ponton sur la mer »
+    source : https://www.kempinski.com/en/hotel-the-dome/overview : « Pier and Beach Cabanas » ; photo officielle (88f04ea5) ; les cabanas (louées) ne sont pas promises
+Légende plan 6 : « Magique à la nuit tombée »
+    source : ambiance, aucune promesse (photo officielle 21730756)
+Carte de fin, nom : « Kempinski Hotel The Dome »
+    source : https://www.kempinski.com/en/hotel-the-dome : « 5 Star Luxury Hotel - Turkiye | Kempinski Hotel The Dome Belek »
+Carte de fin, lieu : « Belek · Turquie »
+    source : https://www.kempinski.com/en/hotel-the-dome : « Book a stay at Kempinski Hotel The Dome Belek located in Antalya »
+Carte de fin : « Infos et prix : Commente BELEK »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Booking.com 8,8 ; Trip.com 9,0 ; Kayak 8,6. Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre ; golf, spa, piscine intérieure et cabanas non cités (payants ou selon la formule) ; villas avec piscine privée écartées.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À BELEK 💎 », sous-titre « Un palais face à la Méditerranée » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.kempinski.com/en/hotel-the-dome : « Book a stay at Kempinski Hotel The Dome Belek located in Antalya »
+Sous-titre — https://www.kempinski.com/en/hotel-the-dome : « Sitting directly on the beach of the Mediterranean » ; « Built in Seljuk style »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Booking.com 8,8 ; Trip.com 9,0 ; Kayak 8,6. Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre ; golf, spa, piscine intérieure et cabanas non cités (payants ou selon la formule) ; villas avec piscine privée écartées.
+Aucun verre d'alcool mis en avant.

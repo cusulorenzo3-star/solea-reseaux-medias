@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Sugar Beach Mauritius
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Île Maurice… Une piscine face à l'océan 🌊 »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/ : « 2 pools, 7 restaurants and bars (…) all overlooking a white sandy beach » ; « looking out over the Indian Ocean » ; photo officielle (sb_views_south-pool, 03d4504d)
+Légende plan 1 : « Une piscine immense »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/the-resort/ : « one of the largest hotel pools in Mauritius » ; photo officielle (sb_views_main-pool, 8e7b90c1)
+Légende plan 2 : « Flâner sous les palmiers »
+    source : photo officielle de la piscine principale (d46a2e9a), aucune promesse
+Légende plan 3 : « Kayak sur le lagon »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/experiences-activities/ : « Free Water Activities » : « Single & Double kayaks » ; « exploring the lagoon »
+Légende plan 4 : « Jardins et palmiers »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/ : « the immaculate Sugar Beach gardens »
+Légende plan 5 : « Déjeuner au bord du sable »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/ : « 7 restaurants and bars (…) overlooking a white sandy beach » ; photo officielle (sb_restaurants_bbb, 6d9b814e)
+Légende plan 6 : « Paddle au coucher du soleil »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/experiences-activities/ : « Free Water Activities » : « Giant stand-up paddle » ; photo officielle (sb_views_sunset-paddle, 927ff529)
+Carte de fin, nom : « Sugar Beach Mauritius »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/ : « Sugar Beach, 5-Star Resort in Flic en Flac, Mauritius »
+Carte de fin, lieu : « Flic en Flac · Île Maurice »
+    source : https://www.yoursunlife.com/sugarbeachmauritius/ : « in Flic en Flac, on the west coast of Mauritius »
+Carte de fin : « Infos et prix : Commente SUGAR »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia 9,0 ; Traveloka 9,0 (460 avis) ; Trip.com 8,8. Photos : site officiel yoursunlife.com. Écartées : e3d4ccfd (photo de banque d'images, pas l'hôtel), 98d8ae81 (vue aérienne trop terne). 1,5 km de sable blanc (texte de la publication) : « did we mention the 1.5 km of white sandy beach? » (the-resort/). Aucun plan de chambre, spa non cité, verres et bars non montrés.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À L'ÎLE MAURICE 💎 », sous-titre « Une piscine face à l'océan Indien » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.yoursunlife.com/sugarbeachmauritius/ : « in Flic en Flac, on the west coast of Mauritius »
+Sous-titre — https://www.yoursunlife.com/sugarbeachmauritius/ : « all overlooking a white sandy beach » ; « looking out over the Indian Ocean » ; photo officielle (03d4504d)
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia 9,0 ; Traveloka 9,0 (460 avis) ; Trip.com 8,8. Photos : site officiel yoursunlife.com. Écartées : e3d4ccfd (photo de banque d'images, pas l'hôtel), 98d8ae81 (vue aérienne trop terne). 1,5 km de sable blanc (texte de la publication) : « did we mention the 1.5 km of white sandy beach? » (the-resort/). Aucun plan de chambre, spa non cité, verres et bars non montrés.
+Aucun verre d'alcool mis en avant.

@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Kempinski Hotel Soma Bay
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Mer Rouge… Des piscines face à la mer ☀️ »
+    source : https://www.kempinski.com/en/hotel-soma-bay/overview : « 5,700 sqm pool landscape featuring a lazy river and a children's pool » ; https://www.kempinski.com/en/hotel-soma-bay/restaurants-bars : « overlooking the shimmering Red Sea » ; photo officielle (2546987a)
+Légende plan 1 : « 400 m de plage privée »
+    source : https://www.kempinski.com/en/hotel-soma-bay/overview : « a pristine 400-meter private sandy beach »
+Légende plan 2 : « Se laisser flotter »
+    source : https://www.kempinski.com/en/hotel-soma-bay/overview : « a lazy river that meanders around the family pool » ; photo officielle (8902fa09)
+Légende plan 3 : « 5 700 m² de piscines »
+    source : https://www.kempinski.com/en/hotel-soma-bay/overview : « 5,700 sqm pool landscape »
+Légende plan 4 : « Récifs et poissons colorés »
+    source : https://www.kempinski.com/en/hotel-soma-bay/overview : « between the coral reefs and rare Red Sea fishes » ; photo officielle (1492f52e)
+Légende plan 5 : « Jardins et petits ponts »
+    source : photo officielle (879c7cfb), aucune promesse
+Légende plan 6 : « Magique au crépuscule »
+    source : ambiance, aucune promesse (photo officielle a545646d)
+Carte de fin, nom : « Kempinski Hotel Soma Bay »
+    source : https://www.kempinski.com/en/hotel-soma-bay : « our 5-star hotel in Soma Bay »
+Carte de fin, lieu : « Soma Bay · Mer Rouge »
+    source : https://www.kempinski.com/en/hotel-soma-bay : « our 5-star hotel in Soma Bay » ; Soma Bay, Safaga Road, mer Rouge (Booking.com, Tripadvisor)
+Carte de fin : « Infos et prix : Commente SOMABAY »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Booking.com 9,2 ; Expedia 9,4 ; Kayak 9,3. Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre. Spa et Aquatonic, plongée et excursions non cités (payants). Images douteuses écartées (e422b9e3, 58e7de4b, 487a911d, d6304d43).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À SOMA BAY 💎 », sous-titre « Des piscines face à la mer Rouge » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.kempinski.com/en/hotel-soma-bay : « our 5-star hotel in Soma Bay » ; Soma Bay, Safaga Road, mer Rouge (Booking.com, Tripadvisor)
+Sous-titre — https://www.kempinski.com/en/hotel-soma-bay/overview : « 5,700 sqm pool landscape » ; https://www.kempinski.com/en/hotel-soma-bay/restaurants-bars : « overlooking the shimmering Red Sea »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Booking.com 9,2 ; Expedia 9,4 ; Kayak 9,3. Photos : galerie officielle kempinski.com (4K). Aucun plan de chambre. Spa et Aquatonic, plongée et excursions non cités (payants). Images douteuses écartées (e422b9e3, 58e7de4b, 487a911d, d6304d43).
+Aucun verre d'alcool mis en avant.

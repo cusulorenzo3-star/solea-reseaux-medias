@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Kempinski Hotel The Dome (Belek · Turquie)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  9365d5fe.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/4/6/5/19505642-1-eng-GB/0434cac73e47-93325381_4K.jpg
+plan 1    1eeff7eb.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/2/9/5/19505922-1-eng-GB/9dd0653b0086-93325327_4K.jpg
+plan 2    66746b8b.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/6/9/4/19504962-38-eng-GB/9ea76027d879-93325301_4K.jpg
+plan 3    b4435c81.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/0/6/5/19505602-1-eng-GB/63161e31d7a1-93325387_4K.jpg
+plan 4    234f2790.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/8/4/3/19503482-1-eng-GB/89c1b4deabd0-93325167_4K.jpg
+plan 5    88f04ea5.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/7/6/1/18401672-2-eng-GB/96a9300a3889-84160231_4K.jpg
+plan 6    21730756.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/6/9/5/19505962-1-eng-GB/435d453c533c-93325337_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/hotel-the-dome/overview
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — kempinski-the-dome/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 9365d5fe.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/4/6/5/19505642-1-eng-GB/0434cac73e47-93325381_4K.jpg
+02  66746b8b.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/6/9/4/19504962-38-eng-GB/9ea76027d879-93325301_4K.jpg
+03  1eeff7eb.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/2/9/5/19505922-1-eng-GB/9dd0653b0086-93325327_4K.jpg
+04  b4435c81.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/0/6/5/19505602-1-eng-GB/63161e31d7a1-93325387_4K.jpg
+05  234f2790.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/8/4/3/19503482-1-eng-GB/89c1b4deabd0-93325167_4K.jpg
+06  916dc5f8.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/5/3/6/0/18270635-1-eng-GB/0a076cd46369-83039871_4K.jpg
+07  21730756.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/2/6/9/5/19505962-1-eng-GB/435d453c533c-93325337_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/hotel-the-dome/overview

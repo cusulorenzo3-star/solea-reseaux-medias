@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Sugar Beach Mauritius (Flic en Flac · Île Maurice)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  03d4504d.jpg  <- https://www.yoursunlife.com/media/0gfhtpcq/sb_views_south-pool-5-1400x2100-27bf83e8-c440-4dcc-a649-654e4001c77d.jpg
+plan 1    8e7b90c1.jpg  <- https://www.yoursunlife.com/media/nethsiqp/sb_views_main-pool-3-1400x2100-9ddd5f6e-853c-444b-aef5-e91558eca515.jpg
+plan 2    d46a2e9a.jpg  <- https://www.yoursunlife.com/media/w0zawd3w/sb_views_main-pool-4-2100x1400-2e37ccaa-deb7-4d31-8bca-92d234a79cc7.jpg
+plan 3    984a1f8e.jpg  <- https://www.yoursunlife.com/media/r1jfy4xg/sb_watersports_kayak-1-2100x1400-356cf329-81f4-425e-8ba9-2f04517dcef6.jpg
+plan 4    c44efba0.jpg  <- https://www.yoursunlife.com/media/qzpiiq3n/sb-crazy-croquet-1400x2100-29c81310-f078-40ab-9797-7db36da38a5d.jpg
+plan 5    6d9b814e.jpg  <- https://www.yoursunlife.com/media/txtpysd3/sb_restaurants_bbb-1-1400x2100-027824c2-2b9a-4ffa-ac52-6212a79cf123.jpg
+plan 6    927ff529.jpg  <- https://www.yoursunlife.com/media/ghbn1m2h/sb_views_sunset-paddle-1-2100x1400-2902dde5-ce69-4ef8-94f3-f5aa5c4f5c91.jpg
+
+Page(s) source :
+  https://www.yoursunlife.com/sugarbeachmauritius/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — sugar-beach-mauritius/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 03d4504d.jpg  <- https://www.yoursunlife.com/media/0gfhtpcq/sb_views_south-pool-5-1400x2100-27bf83e8-c440-4dcc-a649-654e4001c77d.jpg
+02  8e7b90c1.jpg  <- https://www.yoursunlife.com/media/nethsiqp/sb_views_main-pool-3-1400x2100-9ddd5f6e-853c-444b-aef5-e91558eca515.jpg
+03  984a1f8e.jpg  <- https://www.yoursunlife.com/media/r1jfy4xg/sb_watersports_kayak-1-2100x1400-356cf329-81f4-425e-8ba9-2f04517dcef6.jpg   (SR)
+04  c44efba0.jpg  <- https://www.yoursunlife.com/media/qzpiiq3n/sb-crazy-croquet-1400x2100-29c81310-f078-40ab-9797-7db36da38a5d.jpg
+05  d46a2e9a.jpg  <- https://www.yoursunlife.com/media/w0zawd3w/sb_views_main-pool-4-2100x1400-2e37ccaa-deb7-4d31-8bca-92d234a79cc7.jpg   (SR)
+06  6d9b814e.jpg  <- https://www.yoursunlife.com/media/txtpysd3/sb_restaurants_bbb-1-1400x2100-027824c2-2b9a-4ffa-ac52-6212a79cf123.jpg
+07  927ff529.jpg  <- https://www.yoursunlife.com/media/ghbn1m2h/sb_views_sunset-paddle-1-2100x1400-2902dde5-ce69-4ef8-94f3-f5aa5c4f5c91.jpg   (SR)
+
+Page(s) source :
+  https://www.yoursunlife.com/sugarbeachmauritius/

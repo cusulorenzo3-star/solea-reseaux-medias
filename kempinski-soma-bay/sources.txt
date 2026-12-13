@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Kempinski Hotel Soma Bay (Soma Bay · Mer Rouge)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  2546987a.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/8/4/7/1/19301748-1-eng-GB/85ac8431757c-99492711_4K.jpg
+plan 1    3c9d4d4c.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/3/2/6/19376230-1-eng-GB/c5236fc7e64e-90977960_4K.jpg
+plan 2    8902fa09.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/3/3/9/5/19425933-1-eng-GB/9fa2313211e9-90669832_4K.jpg
+plan 3    56339cc8.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/0/2/7/817200-1-eng-GB/7060939580fa-74536898_4K.jpg
+plan 4    1492f52e.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/1/0/6/1626011-1-eng-GB/196891308393-75392462_4K.jpg
+plan 5    879c7cfb.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/0/7/0/19290700-1-eng-GB/c3426758668b-99310489_4K.jpg
+plan 6    a545646d.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/5/2/0/4/1014025-1-eng-GB/d8b9667f9f7b-74676460_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/hotel-soma-bay/overview
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — kempinski-soma-bay/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 2546987a.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/8/4/7/1/19301748-1-eng-GB/85ac8431757c-99492711_4K.jpg
+02  3c9d4d4c.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/3/2/6/19376230-1-eng-GB/c5236fc7e64e-90977960_4K.jpg
+03  8902fa09.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/3/3/9/5/19425933-1-eng-GB/9fa2313211e9-90669832_4K.jpg
+04  56339cc8.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/0/2/7/817200-1-eng-GB/7060939580fa-74536898_4K.jpg
+05  1492f52e.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/1/1/0/6/1626011-1-eng-GB/196891308393-75392462_4K.jpg
+06  879c7cfb.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/0/0/7/0/19290700-1-eng-GB/c3426758668b-99310489_4K.jpg
+07  a545646d.jpg  <- https://storage.kempinski.com/ki-cms-prod/images/5/2/0/4/1014025-1-eng-GB/d8b9667f9f7b-74676460_4K.jpg
+
+Page(s) source :
+  https://www.kempinski.com/en/hotel-soma-bay/overview
