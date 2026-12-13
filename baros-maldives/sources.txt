@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Baros Maldives (Atoll de Malé Nord · Maldives)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  978be69c.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/gallery--2--8.jpg
+plan 1    ffd002c9.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/gallery--2--4.jpg
+plan 2    f214a6e0.jpg  <- https://www.baros.com/_astro/BAR%20OCT%202026%20Welcome_110_Z2hdomS.jpg
+plan 3    697ad0fa.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/dining-cayenne-hero.jpg
+plan 4    fdc5cdbd.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/Baros%20Maldives%2027-4349-rsz2.jpg
+plan 5    0c6be9ce.jpg  <- https://www.baros.com/_astro/Baros_BVP_Drone_Z1iO5MC.jpg
+plan 6    e9550910.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/our-story--5--3.jpg
+
+Page(s) source :
+  https://www.baros.com/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — baros-maldives/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 978be69c.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/gallery--2--8.jpg   (SR)
+02  ffd002c9.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/gallery--2--4.jpg   (SR)
+03  f214a6e0.jpg  <- https://www.baros.com/_astro/BAR%20OCT%202026%20Welcome_110_Z2hdomS.jpg   (SR)
+04  697ad0fa.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/dining-cayenne-hero.jpg   (SR)
+05  fdc5cdbd.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/Baros%20Maldives%2027-4349-rsz2.jpg
+06  0c6be9ce.jpg  <- https://www.baros.com/_astro/Baros_BVP_Drone_Z1iO5MC.jpg   (SR)
+07  e9550910.jpg  <- https://baros-2026-media.sgp1.cdn.digitaloceanspaces.com/media/our-story--5--3.jpg   (SR)
+
+Page(s) source :
+  https://www.baros.com/

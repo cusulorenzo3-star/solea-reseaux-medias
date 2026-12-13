@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Baros Maldives
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Maldives… Une petite île cerclée de corail 🐠 »
+    source : https://www.baros.com/about/ : « small coral island with a reef fringing its edge and lush tropical trees at its centre » ; photo officielle (978be69c)
+Légende plan 1 : « Sable blanc, eau turquoise »
+    source : photo officielle (ffd002c9), aucune promesse
+Légende plan 2 : « Hamac face au lagon »
+    source : photo officielle (f214a6e0), aucune promesse
+Légende plan 3 : « Une table sur le lagon »
+    source : photo officielle du restaurant Cayenne (dining-cayenne-hero, 697ad0fa), aucun repas promis
+Légende plan 4 : « Voile sur le bleu »
+    source : photo officielle du site (fdc5cdbd), aucune activité promise comme incluse
+Légende plan 5 : « Cocotiers vus du ciel »
+    source : https://www.baros.com/about/ : « lush tropical trees at its centre » ; photo officielle (0c6be9ce)
+Légende plan 6 : « Un soir couleur d'or »
+    source : ambiance, aucune promesse (photo officielle e9550910) ; sortie en dhoni non promise
+Carte de fin, nom : « Baros Maldives »
+    source : https://www.baros.com/ ; 5 étoiles : Trip.com, Expedia
+Carte de fin, lieu : « Atoll de Malé Nord · Maldives »
+    source : https://www.baros.com/about/ : « 25 minutes away by speedboat from Malé » ; atoll de Malé Nord (Kaafu)
+Carte de fin : « Infos et prix : Commente BAROS »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia 9,8 (239 avis) ; Traveloka 9,8 ; Trip.com 4,8/5. Photos : site officiel baros.com. Aucun plan de chambre, spa, bar ni verre ; plongée et sortie en dhoni non citées (payantes) ; enfants dès 8 ans (non cité).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE AUX MALDIVES 💎 », sous-titre « Une petite île cerclée de corail » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.baros.com/about/ : « 25 minutes away by speedboat from Malé » ; atoll de Malé Nord (Kaafu)
+Sous-titre — https://www.baros.com/about/ : « small coral island with a reef fringing its edge »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia 9,8 (239 avis) ; Traveloka 9,8 ; Trip.com 4,8/5. Photos : site officiel baros.com. Aucun plan de chambre, spa, bar ni verre ; plongée et sortie en dhoni non citées (payantes) ; enfants dès 8 ans (non cité).
+Aucun verre d'alcool mis en avant.

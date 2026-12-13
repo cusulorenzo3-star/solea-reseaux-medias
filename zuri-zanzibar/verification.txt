@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Zuri Zanzibar
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Zanzibar… La plage est là, juste en bas 🌴 »
+    source : https://zurizanzibar.com/ : « an exceptional white-sand beach » ; photo de l'hôtel (a63501aa, l'escalier descend sur le sable)
+Légende plan 1 : « Le sable blanc de Kendwa »
+    source : https://zurizanzibar.com/ : « in Kendwa, on Zanzibar's north-west coast » ; « an exceptional white-sand beach »
+Légende plan 2 : « Une piscine sous les palmes »
+    source : https://zurizanzibar.com/ : « Beach & pool snacks » ; photo de l'hôtel (2c40a3e0)
+Légende plan 3 : « Paillotes face à l'océan »
+    source : photo de l'hôtel (438ba1ce), aucune promesse
+Légende plan 4 : « 12 hectares de jardins »
+    source : https://zurizanzibar.com/ : « Set within a tropical garden of 12 hectares in Kendwa »
+Légende plan 5 : « La balançoire du baobab »
+    source : photo de l'hôtel (88b645b9), aucune promesse
+Légende plan 6 : « Entre cocotiers et lagon »
+    source : photo aérienne de l'hôtel (f48e31d3), aucune promesse
+Carte de fin, nom : « Zuri Zanzibar »
+    source : https://zurizanzibar.com/ : « Zuri Zanzibar Hotel & Resort » ; 5 étoiles : Expedia, Hotels.com
+Carte de fin, lieu : « Kendwa · Zanzibar »
+    source : https://zurizanzibar.com/ : « in Kendwa, on Zanzibar's north-west coast »
+Carte de fin : « Infos et prix : Commente ZURI »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia et Hotels.com 9,4 (137 avis). Photos : galerie de l'hôtel sur Hotels.com (haute définition). Aucun plan de chambre ; spa, boutre et plongée non cités (payants) ; photos avec logo incrusté évitées.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À ZANZIBAR 💎 », sous-titre « La plage est juste en bas » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://zurizanzibar.com/ : « in Kendwa, on Zanzibar's north-west coast »
+Sous-titre — https://zurizanzibar.com/ : « an exceptional white-sand beach » ; photo de l'hôtel (a63501aa)
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia et Hotels.com 9,4 (137 avis). Photos : galerie de l'hôtel sur Hotels.com (haute définition). Aucun plan de chambre ; spa, boutre et plongée non cités (payants) ; photos avec logo incrusté évitées.
+Aucun verre d'alcool mis en avant.

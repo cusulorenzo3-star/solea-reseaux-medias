@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Regnum Carya
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Turquie… Un parc aquatique dans l'hôtel 🎢 »
+    source : https://www.regnumhotels.com/en/aqualantis/ : « Regnum Aqualantis offers more than just classic slides with its ancient city theme » ; « Wave Pool », « Skyrush Tower », « Lazy River » ; photo officielle (regnum_aquapark_aqualantis-6, 343cde56)
+Légende plan 1 : « Une piscine XXL »
+    source : photo officielle de la piscine (regnumcarya_post72, 04b07dd3)
+Légende plan 2 : « Sable, vagues et parasols »
+    source : photo officielle de la plage (regnumcarya_11, 067a53ac)
+Légende plan 3 : « Les vacances en famille »
+    source : photo officielle (regnumcarya_post73, 1c192a73), aucune promesse
+Légende plan 4 : « Ponton sur la Méditerranée »
+    source : photo officielle (regnumcarya_post103, 90ff8a8a) ; les pavillons du ponton (loués) ne sont pas promis
+Légende plan 5 : « Sous le grand soleil »
+    source : photo officielle (regnumcarya_post40, 7609231c), aucune promesse
+Légende plan 6 : « Palmiers et bord de mer »
+    source : photo officielle (regnumcarya_post90, 887eb941), aucune promesse
+Carte de fin, nom : « Regnum Carya »
+    source : https://www.regnumhotels.com/en/ : « Regnum Carya » ; 5 étoiles : Expedia (5.0 star property)
+Carte de fin, lieu : « Belek · Turquie »
+    source : https://www.regnumhotels.com/en/ : « Regnum Belek, Antalya » ; « Belek Turizm Merkezi »
+Carte de fin : « Infos et prix : Commente CARYA »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia et Hotels.com 9,4 ; Trip.com 9,2 ; Kayak 8,8 (640 avis). Photos : site officiel regnumhotels.com, seulement les fichiers « regnumcarya » et « aqualantis » (The Crown, déjà utilisé, écarté : 68c305af, 7bbfb2fc, 7a24062b). Villas avec piscine privée, golf, spa et bars écartés.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN TURQUIE 💎 », sous-titre « Un parc aquatique dans l'hôtel » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.regnumhotels.com/en/ : « Regnum Belek, Antalya » ; « Belek Turizm Merkezi »
+Sous-titre — https://www.regnumhotels.com/en/aqualantis/ : « Wave Pool », « Skyrush Tower », « Lazy River », « Kids Splash Pool »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia et Hotels.com 9,4 ; Trip.com 9,2 ; Kayak 8,8 (640 avis). Photos : site officiel regnumhotels.com, seulement les fichiers « regnumcarya » et « aqualantis » (The Crown, déjà utilisé, écarté : 68c305af, 7bbfb2fc, 7a24062b). Villas avec piscine privée, golf, spa et bars écartés.
+Aucun verre d'alcool mis en avant.

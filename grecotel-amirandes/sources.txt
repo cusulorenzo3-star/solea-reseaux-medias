@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Grecotel Amirandes (Gouves · Crète)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  bfe2a51c.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/08/14-grecotel-amirandes-luxury-vacation-in-crete.jpg
+plan 1    c31547a9.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/08/13-amirandes-luxury-accommodation-with-sea-view.jpg
+plan 2    73a2ed16.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/10/12-amirandes-resort-grecotel-luxury-holidays.jpg
+plan 3    133038de.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2024/07/02-amirandes-grecotel-crete-lagoon.jpg
+plan 4    e9fd473e.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/08/04-grecotel-amirandes-resort-holidays-in-crete.jpg
+plan 5    5440d3ab.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/10/05-amirandes-grecotel-luxury-holidays-1.jpg
+plan 6    33e08c48.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2024/07/01-amirandes-grecotel-crete-pool-entrance.jpg
+
+Page(s) source :
+  https://www.grecotel.com/amirandes/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — grecotel-amirandes/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b bfe2a51c.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/08/14-grecotel-amirandes-luxury-vacation-in-crete.jpg   (SR)
+02  c31547a9.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/08/13-amirandes-luxury-accommodation-with-sea-view.jpg   (SR)
+03  73a2ed16.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/10/12-amirandes-resort-grecotel-luxury-holidays.jpg   (SR)
+04  133038de.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2024/07/02-amirandes-grecotel-crete-lagoon.jpg
+05  e9fd473e.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2025/08/04-grecotel-amirandes-resort-holidays-in-crete.jpg   (SR)
+06  cec6e36b.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2024/07/04-amirandes-crete-resort-lagoon-grecotel.jpg
+07  504e8e5f.jpg  <- https://www.grecotel.com/amirandes/wp-content/uploads/sites/12/2026/06/01-amirandes-crete-a-grecotel-resort-to-live.jpg   (SR)
+
+Page(s) source :
+  https://www.grecotel.com/amirandes/

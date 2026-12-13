@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Lopesan Villa del Conde (Meloneras · Gran Canaria)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  d0a38818.jpg  <- https://www.lopesan.com/documents/49789/881792/ENVIRONMENT+%2819%29.jpg
+plan 1    188dd2ae.jpg  <- https://www.lopesan.com/documents/49789/881792/AZOTEA+BAR+%282%29.jpg
+plan 2    632c5d6d.jpg  <- https://www.lopesan.com/documents/49789/881792/ENVIRONMENT+%287%29.jpg
+plan 3    a82b33b4.jpg  <- https://www.lopesan.com/documents/49789/881792/ARCHITECTURE+%2822%29.jpg
+plan 4    3d4e6fd6.jpg  <- https://www.lopesan.com/documents/49789/881792/ARCHITECTURE+%2810%29.jpg
+plan 5    2abc84d2.jpg  <- https://www.lopesan.com/documents/49789/881792/JUS+%288%29.jpg
+plan 6    de142330.jpg  <- https://www.lopesan.com/documents/49789/881792/ALPENDRE+POOL+BAR+%284%29.jpg
+
+Page(s) source :
+  https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — lopesan-villa-del-conde/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b d0a38818.jpg  <- https://www.lopesan.com/documents/49789/881792/ENVIRONMENT+%2819%29.jpg
+02  188dd2ae.jpg  <- https://www.lopesan.com/documents/49789/881792/AZOTEA+BAR+%282%29.jpg
+03  632c5d6d.jpg  <- https://www.lopesan.com/documents/49789/881792/ENVIRONMENT+%287%29.jpg   (SR)
+04  a82b33b4.jpg  <- https://www.lopesan.com/documents/49789/881792/ARCHITECTURE+%2822%29.jpg
+05  3d4e6fd6.jpg  <- https://www.lopesan.com/documents/49789/881792/ARCHITECTURE+%2810%29.jpg
+06  2abc84d2.jpg  <- https://www.lopesan.com/documents/49789/881792/JUS+%288%29.jpg
+07  de142330.jpg  <- https://www.lopesan.com/documents/49789/881792/ALPENDRE+POOL+BAR+%284%29.jpg   (SR)
+
+Page(s) source :
+  https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/

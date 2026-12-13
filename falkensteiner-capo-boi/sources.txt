@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Falkensteiner Resort Capo Boi (Villasimius · Sardaigne)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  f8e459d8.jpg  <- https://image-tc.galaxy.tf/wijpeg-3atpihgkmkb2ujzjt17t3wrql/falkensteiner-hotel-capo-boi-header.jpg
+plan 1    0c2380bf.jpg  <- https://image-tc.galaxy.tf/wijpeg-3r3qxh5gzkgsnxyxhetmm0lba/falkensteiner-hotel-capo-boi-exterior-2.jpg
+plan 2    01296b04.jpg  <- https://image-tc.galaxy.tf/wijpeg-cx9vqbbkqqbzznu216dn1zql5/falkensteiner-resort-capo-boi-strand.jpg
+plan 3    3c0f5b61.jpg  <- https://image-tc.galaxy.tf/wijpeg-7v5mr9paibc41bm7vzw5ybeb5/falkensteiner-capo-boi-header.jpg
+plan 4    cae6c0ea.jpg  <- https://image-tc.galaxy.tf/wijpeg-bck77nr4rdiw8lcyfmfuizja5/1906bb-fhr-capoboi-exterior-97-neu-ret.jpg
+plan 5    923a478d.jpg  <- https://image-tc.galaxy.tf/wijpeg-ex65kk8x7e7ed3y3l5z86pjf8/falkensteiner-hotel-capo-boi-pool.jpg
+plan 6    968ed217.jpg  <- https://image-tc.galaxy.tf/wijpeg-d83bztyczmfgsvnbt9la98f1g/falkensteiner-hotel-capo-boi-attractions-24.jpg
+
+Page(s) source :
+  https://www.falkensteiner.com/en/resort-capo-boi
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — falkensteiner-capo-boi/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b f8e459d8.jpg  <- https://image-tc.galaxy.tf/wijpeg-3atpihgkmkb2ujzjt17t3wrql/falkensteiner-hotel-capo-boi-header.jpg   (SR)
+02  0c2380bf.jpg  <- https://image-tc.galaxy.tf/wijpeg-3r3qxh5gzkgsnxyxhetmm0lba/falkensteiner-hotel-capo-boi-exterior-2.jpg   (SR)
+03  01296b04.jpg  <- https://image-tc.galaxy.tf/wijpeg-cx9vqbbkqqbzznu216dn1zql5/falkensteiner-resort-capo-boi-strand.jpg   (SR)
+04  3c0f5b61.jpg  <- https://image-tc.galaxy.tf/wijpeg-7v5mr9paibc41bm7vzw5ybeb5/falkensteiner-capo-boi-header.jpg   (SR)
+05  cae6c0ea.jpg  <- https://image-tc.galaxy.tf/wijpeg-bck77nr4rdiw8lcyfmfuizja5/1906bb-fhr-capoboi-exterior-97-neu-ret.jpg   (SR)
+06  923a478d.jpg  <- https://image-tc.galaxy.tf/wijpeg-ex65kk8x7e7ed3y3l5z86pjf8/falkensteiner-hotel-capo-boi-pool.jpg   (SR)
+07  968ed217.jpg  <- https://image-tc.galaxy.tf/wijpeg-d83bztyczmfgsvnbt9la98f1g/falkensteiner-hotel-capo-boi-attractions-24.jpg   (SR)
+
+Page(s) source :
+  https://www.falkensteiner.com/en/resort-capo-boi

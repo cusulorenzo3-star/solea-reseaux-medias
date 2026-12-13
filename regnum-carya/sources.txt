@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Regnum Carya (Belek · Turquie)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  343cde56.jpg  <- https://www.regnumhotels.com/media/osqg5ltt/regnum_aquapark_aqualantis-6-banner.jpg
+plan 1    04b07dd3.jpg  <- https://www.regnumhotels.com/media/5ked4hu1/regnumcarya_post72.jpg
+plan 2    067a53ac.jpg  <- https://www.regnumhotels.com/media/g5hknp33/regnumcarya_11.jpg
+plan 3    1c192a73.jpg  <- https://www.regnumhotels.com/media/pf0ogngd/regnumcarya_post73.jpg
+plan 4    90ff8a8a.jpg  <- https://www.regnumhotels.com/media/c5vhvvji/regnumcarya_post103.jpg
+plan 5    7609231c.jpg  <- https://www.regnumhotels.com/media/gujfibbp/regnumcarya_post40.jpg
+plan 6    887eb941.jpg  <- https://www.regnumhotels.com/media/iwyihhml/regnumcarya_post90.jpg
+
+Page(s) source :
+  https://www.regnumhotels.com/en/hotels/regnum-carya/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — regnum-carya/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 343cde56.jpg  <- https://www.regnumhotels.com/media/osqg5ltt/regnum_aquapark_aqualantis-6-banner.jpg   (SR)
+02  04b07dd3.jpg  <- https://www.regnumhotels.com/media/5ked4hu1/regnumcarya_post72.jpg   (SR)
+03  067a53ac.jpg  <- https://www.regnumhotels.com/media/g5hknp33/regnumcarya_11.jpg   (SR)
+04  1c192a73.jpg  <- https://www.regnumhotels.com/media/pf0ogngd/regnumcarya_post73.jpg   (SR)
+05  90ff8a8a.jpg  <- https://www.regnumhotels.com/media/c5vhvvji/regnumcarya_post103.jpg   (SR)
+06  7609231c.jpg  <- https://www.regnumhotels.com/media/gujfibbp/regnumcarya_post40.jpg   (SR)
+07  887eb941.jpg  <- https://www.regnumhotels.com/media/iwyihhml/regnumcarya_post90.jpg   (SR)
+
+Page(s) source :
+  https://www.regnumhotels.com/en/hotels/regnum-carya/

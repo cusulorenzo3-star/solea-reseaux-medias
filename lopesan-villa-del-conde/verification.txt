@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Lopesan Villa del Conde
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Gran Canaria… Un village canarien face à l'océan 🌴 »
+    source : https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : « It's built to look like a Canarian village, with stone streets, courtyards and a church » ; « the best views of the Atlantic » ; photo aérienne officielle (ENVIRONMENT 19, d0a38818)
+Légende plan 1 : « Piscine face à l'Atlantique »
+    source : https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : « Main swimming pool next to bars and amenities and other more secluded bathing options » ; photo officielle (188dd2ae, l'océan derrière la piscine)
+Légende plan 2 : « Sa place et son clocher »
+    source : https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : « a charming square welcomes you upon arrival, with its church and bell tower »
+Légende plan 3 : « Nager entre les palmiers »
+    source : photo officielle (a82b33b4), aucune promesse
+Légende plan 4 : « Des façades colorées »
+    source : photo officielle (3d4e6fd6), aucune promesse
+Légende plan 5 : « Grand soleil et palmiers »
+    source : photo officielle (2abc84d2), aucune promesse
+Légende plan 6 : « Se poser au bord de l'eau »
+    source : photo officielle de la piscine (de142330), aucune promesse
+Carte de fin, nom : « Lopesan Villa del Conde »
+    source : https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : « Lopesan Villa del Conde » ; 5 étoiles : Expedia et easyJet holidays (« five-star »)
+Carte de fin, lieu : « Meloneras · Gran Canaria »
+    source : https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : Meloneras, Gran Canaria (adresse du site et de la page)
+Carte de fin : « Infos et prix : Commente CONDE »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia 9,2. Photos : médiathèque officielle lopesan.com. Aucun plan de chambre ; thalasso et piscine intérieure (payantes) ni montrées ni citées ; plage non promise (l'hôtel est sur la promenade, pas sur le sable).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À GRAN CANARIA 💎 », sous-titre « Un village canarien face à l'océan » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : Meloneras, Gran Canaria (adresse du site et de la page)
+Sous-titre — https://www.lopesan.com/en/hotels/spain/gran-canaria/meloneras/villa-del-conde/ : « built to look like a Canarian village » ; « the best views of the Atlantic »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia 9,2. Photos : médiathèque officielle lopesan.com. Aucun plan de chambre ; thalasso et piscine intérieure (payantes) ni montrées ni citées ; plage non promise (l'hôtel est sur la promenade, pas sur le sable).
+Aucun verre d'alcool mis en avant.

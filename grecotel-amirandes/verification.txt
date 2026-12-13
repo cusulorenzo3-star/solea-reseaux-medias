@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Grecotel Amirandes
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Crète… Un palais d'eau au bord de la mer 💙 »
+    source : https://www.amirandes.com : « echoes of Minoan splendor and Venetian grace » ; « sits along a private beach » ; https://www.grecotel.com/amirandes/beach-pools/ : « 2.000m² palm-fringed lagoons » ; photo officielle (bfe2a51c)
+Légende plan 1 : « Plage privée de l'hôtel »
+    source : https://www.amirandes.com : « sits along a private beach » ; photo officielle (c31547a9)
+Légende plan 2 : « 960 m² d'eau de mer »
+    source : https://www.grecotel.com/amirandes/beach-pools/ : « Olympic-size Seawater Pool 960 m² » ; photo officielle (73a2ed16)
+Légende plan 3 : « Lagons et palmiers »
+    source : https://www.grecotel.com/amirandes/beach-pools/ : « 2.000m² palm-fringed lagoons »
+Légende plan 4 : « Face à la mer de Crète »
+    source : photo officielle (e9fd473e) ; Gouves, côte nord de la Crète
+Légende plan 5 : « Juste l'horizon »
+    source : photo officielle (5440d3ab), aucune promesse
+Légende plan 6 : « Magique à la nuit tombée »
+    source : ambiance, aucune promesse (photo officielle 33e08c48)
+Carte de fin, nom : « Grecotel Amirandes »
+    source : https://www.grecotel.com/amirandes/ ; 5 étoiles : Kayak, Hotels.com, easyJet holidays
+Carte de fin, lieu : « Gouves · Crète »
+    source : Gouves, Héraklion, Crète (Tripadvisor, Kayak, easyJet holidays)
+Carte de fin : « Infos et prix : Commente AMIRANDES »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Hotels.com 9,4 ; Kayak 8,9 (368 avis) ; easyJet holidays 4,7/5 (2 128 avis). Photos : site officiel grecotel.com. Aucun plan de chambre ; villas avec piscine privée, spa et verres écartés. Ouverture saisonnière (non citée, aucune date dans les textes).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN CRÈTE 💎 », sous-titre « Un palais d'eau au bord de la mer » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu Gouves, Héraklion, Crète (Tripadvisor, Kayak, easyJet holidays)
+Sous-titre — https://www.grecotel.com/amirandes/beach-pools/ : « Olympic-size Seawater Pool 960 m² », « 2.000m² palm-fringed lagoons » ; https://www.amirandes.com : « sits along a private beach »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Hotels.com 9,4 ; Kayak 8,9 (368 avis) ; easyJet holidays 4,7/5 (2 128 avis). Photos : site officiel grecotel.com. Aucun plan de chambre ; villas avec piscine privée, spa et verres écartés. Ouverture saisonnière (non citée, aucune date dans les textes).
+Aucun verre d'alcool mis en avant.

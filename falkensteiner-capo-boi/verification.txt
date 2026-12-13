@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Falkensteiner Resort Capo Boi
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Sardaigne… Une plage réservée à l'hôtel 🏖️ »
+    source : https://www.falkensteiner.com/en/resort-capo-boi : « An exclusive-use beach » ; « with an exclusive sandy beach of fine sand » ; photo aérienne officielle (f8e459d8)
+Légende plan 1 : « Piscine au pied des collines »
+    source : photo officielle (0c2380bf), aucune promesse
+Légende plan 2 : « Entre piscine et mer »
+    source : photo officielle (01296b04), aucune promesse
+Légende plan 3 : « En famille sur le sable »
+    source : photo officielle (3c0f5b61), aucune promesse
+Légende plan 4 : « Une aire marine protégée »
+    source : https://www.falkensteiner.com/en/resort-capo-boi : « located within the Capo Carbonara Marine Protected Area »
+Légende plan 5 : « Transats face au large »
+    source : photo officielle (923a478d), aucune promesse
+Légende plan 6 : « Balade en fin de journée »
+    source : photo officielle (968ed217), aucune promesse
+Carte de fin, nom : « Falkensteiner Resort Capo Boi »
+    source : https://www.falkensteiner.com/en/resort-capo-boi : « 5-star mediterranean hotel directly on the beach in Sardinia »
+Carte de fin, lieu : « Villasimius · Sardaigne »
+    source : https://www.falkensteiner.com/en/resort-capo-boi : « Strada Provinciale 17 IT-09049 Villasimius »
+Carte de fin : « Infos et prix : Commente CAPOBOI »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Kayak 8,9 (789 avis) ; Trip.com 8,2 (67 avis). Photos : site officiel falkensteiner.com. Aucun plan de chambre ; suites avec piscine privée écartées (2ab364c9, 86a0577b) ; spa non cité.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE EN SARDAIGNE 💎 », sous-titre « Une plage réservée à l'hôtel » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.falkensteiner.com/en/resort-capo-boi : « Strada Provinciale 17 IT-09049 Villasimius »
+Sous-titre — https://www.falkensteiner.com/en/resort-capo-boi : « An exclusive-use beach » ; « exclusive sandy beach of fine sand »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Kayak 8,9 (789 avis) ; Trip.com 8,2 (67 avis). Photos : site officiel falkensteiner.com. Aucun plan de chambre ; suites avec piscine privée écartées (2ab364c9, 86a0577b) ; spa non cité.
+Aucun verre d'alcool mis en avant.
