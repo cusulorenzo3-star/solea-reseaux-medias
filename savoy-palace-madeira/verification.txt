@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Savoy Palace
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Madère… Un palace et sa piscine géante ✨ »
+    source : https://www.savoysignature.com/savoypalacehotel/en/ : « Savoy Palace is a superior 5-star hotel located on Madeira Island » ; https://www.savoysignature.com/savoypalacehotel/en/facilities/ : « our incredible giant pool » ; photo officielle (d6f0a54b)
+Légende plan 1 : « Un pont au-dessus de l'eau »
+    source : photo officielle de la piscine (53fdb52b), aucune promesse
+Légende plan 2 : « Une table au jardin »
+    source : photo officielle (65d43040), aucun repas promis
+Légende plan 3 : « Un escalier en dentelle »
+    source : photo officielle (cd762fe2), aucune promesse
+Légende plan 4 : « Un hall flamboyant »
+    source : photo officielle du hall (39f5500a), aucune promesse
+Légende plan 5 : « L'île aux falaises vertes »
+    source : photo officielle de la côte de Madère (banner tours, 23403f9f) ; aucune excursion promise
+Légende plan 6 : « Piscine sur le toit »
+    source : https://www.savoysignature.com/savoypalacehotel/en/facilities/ : « adults-only rooftop with its memorable infinity pool » ; https://www.savoysignature.com/savoypalacehotel/en/faqs/ : piscines en accès libre « the main pool and the children's pool (…), the Galáxia Skypool, located on the 17th floor » (réservée aux adultes : écrit dans le texte)
+Carte de fin, nom : « Savoy Palace »
+    source : https://www.savoysignature.com/savoypalacehotel/en/ : « Savoy Palace | 5-star hotel in Funchal, Madeira »
+Carte de fin, lieu : « Funchal · Madère »
+    source : https://www.savoysignature.com/savoypalacehotel/en/ : « 5-star hotel in Funchal, Madeira »
+Carte de fin : « Infos et prix : Commente SAVOY »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Booking.com 9,5 ; Expedia 9,4 ; Trip.com 8,3 (132 avis). Photos : site officiel savoysignature.com, sans celles des autres hôtels du groupe (64124b30, b89d11f4, 4d6c345a, 71f7327c écartées). Aucun plan de chambre, spa, cocktail ni verre de vin.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À MADÈRE 💎 », sous-titre « Un palace et sa piscine géante » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.savoysignature.com/savoypalacehotel/en/ : « 5-star hotel in Funchal, Madeira »
+Sous-titre — https://www.savoysignature.com/savoypalacehotel/en/facilities/ : « our incredible giant pool »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Booking.com 9,5 ; Expedia 9,4 ; Trip.com 8,3 (132 avis). Photos : site officiel savoysignature.com, sans celles des autres hôtels du groupe (64124b30, b89d11f4, 4d6c345a, 71f7327c écartées). Aucun plan de chambre, spa, cocktail ni verre de vin.
+Aucun verre d'alcool mis en avant.

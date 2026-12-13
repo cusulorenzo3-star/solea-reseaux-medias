@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — La Badira (Hammamet · Tunisie)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  de89f5d5.jpg  <- https://www.labadira.com/wp-content/uploads/2020/06/slider1.jpg
+plan 1    f40e836d.jpg  <- https://www.labadira.com/wp-content/uploads/2022/04/grandeplage-1.webp
+plan 2    a5200320.jpg  <- https://www.labadira.com/wp-content/uploads/2025/08/DSC_2940.webp
+plan 3    a1ba63eb.jpg  <- https://www.labadira.com/wp-content/uploads/2025/08/DSC_3346-1.webp
+plan 4    73a4675e.jpg  <- https://www.labadira.com/wp-content/uploads/2025/08/DSC_3368-1.webp
+plan 5    470d9027.jpg  <- https://www.labadira.com/wp-content/uploads/2020/06/slider4.webp
+plan 6    cc8041d2.jpg  <- https://www.labadira.com/wp-content/uploads/2020/06/slider3.webp
+
+Page(s) source :
+  https://www.labadira.com/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — la-badira/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b de89f5d5.jpg  <- https://www.labadira.com/wp-content/uploads/2020/06/slider1.jpg   (SR)
+02  f40e836d.jpg  <- https://www.labadira.com/wp-content/uploads/2022/04/grandeplage-1.webp   (SR)
+03  a5200320.jpg  <- https://www.labadira.com/wp-content/uploads/2025/08/DSC_2940.webp   (SR)
+04  a1ba63eb.jpg  <- https://www.labadira.com/wp-content/uploads/2025/08/DSC_3346-1.webp   (SR)
+05  73a4675e.jpg  <- https://www.labadira.com/wp-content/uploads/2025/08/DSC_3368-1.webp   (SR)
+06  470d9027.jpg  <- https://www.labadira.com/wp-content/uploads/2020/06/slider4.webp   (SR)
+07  cc8041d2.jpg  <- https://www.labadira.com/wp-content/uploads/2020/06/slider3.webp   (SR)
+
+Page(s) source :
+  https://www.labadira.com/

@@ -1,0 +1,37 @@
+VÉRIFICATION DES TEXTES — Steigenberger ALDAU Beach
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Hurghada… 5 000 m² de piscines au milieu des palmiers ☀️ »
+    source : https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « Enjoy the 5,000-square-meter pool landscape outdoors » ; photo officielle (68a68260)
+Légende plan 1 : « La rivière pour flotter »
+    source : https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « 5,000 sq. (…) pool area with current channel » ; photo officielle (Landscape_and_lazy_river, b5b0260a)
+Légende plan 2 : « Se baigner au soleil »
+    source : photo officielle de la piscine (9f841bd5), aucune promesse
+Légende plan 3 : « Au bord de la mer Rouge »
+    source : https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « on the shores of the Red Sea » ; photo officielle (31be8a99)
+Légende plan 4 : « Le grand bleu, vraiment »
+    source : photo officielle (exterior_SABH_Lazy_River, 7c94ca99), aucune promesse
+Légende plan 5 : « Un hall spectaculaire »
+    source : photo officielle du hall (b3ab3bab), aucune promesse
+Légende plan 6 : « Quand le soleil se couche »
+    source : ambiance, aucune promesse (photo officielle 1c66ef4f)
+Carte de fin, nom : « Steigenberger ALDAU Beach »
+    source : https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « exclusive 5-star deluxe beach hotel »
+Carte de fin, lieu : « Hurghada · Mer Rouge »
+    source : https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « The Steigenberger ALDAU Beach Hotel in Hurghada »
+Carte de fin : « Infos et prix : Commente ALDAU »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia et Hotels.com 9,4 ; Trip.com 9,6 (131 avis). Photos : site officiel hrewards.com. Aqua Magic (79190eda) écarté : c'est un autre hôtel. Aucun plan de chambre ; spa, golf, plongée, planche à voile et bars non cités (payants).
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À HURGHADA 💎 », sous-titre « 5 000 m² de piscines sous les palmiers » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « The Steigenberger ALDAU Beach Hotel in Hurghada »
+Sous-titre — https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada : « 5,000-square-meter pool landscape »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia et Hotels.com 9,4 ; Trip.com 9,6 (131 avis). Photos : site officiel hrewards.com. Aqua Magic (79190eda) écarté : c'est un autre hôtel. Aucun plan de chambre ; spa, golf, plongée, planche à voile et bars non cités (payants).
+Aucun verre d'alcool mis en avant.

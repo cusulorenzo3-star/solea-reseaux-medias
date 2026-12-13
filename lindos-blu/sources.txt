@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Lindos Blu Luxury Hotel (Vlicha · Lindos · Rhodes)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  204855e3.jpg  <- https://cms5.nelios.com/uploads/Main_Swimming_Pool_2_cb1659df5b.jpg
+plan 1    674f1573.jpg  <- https://cms5.nelios.com/uploads/General_View_63abd755da.jpg
+plan 2    922e03a3.jpg  <- https://cms5.nelios.com/uploads/High_Res_10_13575203f4.jpg
+plan 3    4af62ea4.jpg  <- https://cms5.nelios.com/uploads/High_Res_6_6d6183c223.jpg
+plan 4    571c02fb.jpg  <- https://cms5.nelios.com/uploads/High_Res_33_06aabe165e.jpg
+plan 5    f1024d48.jpg  <- https://cms5.nelios.com/uploads/High_Res_2_89f14e1218.jpg
+plan 6    967ed71a.jpg  <- https://cms5.nelios.com/uploads/High_Res_39_a9104ef17c.jpg
+
+Page(s) source :
+  https://www.blucollection.gr/hotels/lindos-blu
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — lindos-blu/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 204855e3.jpg  <- https://cms5.nelios.com/uploads/Main_Swimming_Pool_2_cb1659df5b.jpg   (SR)
+02  571c02fb.jpg  <- https://cms5.nelios.com/uploads/High_Res_33_06aabe165e.jpg
+03  674f1573.jpg  <- https://cms5.nelios.com/uploads/General_View_63abd755da.jpg   (SR)
+04  922e03a3.jpg  <- https://cms5.nelios.com/uploads/High_Res_10_13575203f4.jpg
+05  4af62ea4.jpg  <- https://cms5.nelios.com/uploads/High_Res_6_6d6183c223.jpg
+06  967ed71a.jpg  <- https://cms5.nelios.com/uploads/High_Res_39_a9104ef17c.jpg
+07  bd047fe1.jpg  <- https://cms5.nelios.com/uploads/High_Res_11_5ccf717402.jpg
+
+Page(s) source :
+  https://www.blucollection.gr/hotels/lindos-blu

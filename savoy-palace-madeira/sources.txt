@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Savoy Palace (Funchal · Madère)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  d6f0a54b.jpg  <- https://www.savoysignature.com/media/4497/6-swimming-pool.jpg
+plan 1    53fdb52b.jpg  <- https://www.savoysignature.com/media/11450/banner.jpg
+plan 2    65d43040.jpg  <- https://www.savoysignature.com/media/3283/2.jpg
+plan 3    cd762fe2.jpg  <- https://www.savoysignature.com/media/2673/5-hotel-main-staircases.jpg
+plan 4    39f5500a.jpg  <- https://www.savoysignature.com/media/9330/rececao-galeria.jpg
+plan 5    23403f9f.jpg  <- https://www.savoysignature.com/media/6642/banner2_tours.jpg
+plan 6    7c174684.jpg  <- https://www.savoysignature.com/media/4782/hs407467.jpg
+
+Page(s) source :
+  https://www.savoysignature.com/savoypalacehotel/en/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — savoy-palace-madeira/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b d6f0a54b.jpg  <- https://www.savoysignature.com/media/4497/6-swimming-pool.jpg
+02  53fdb52b.jpg  <- https://www.savoysignature.com/media/11450/banner.jpg   (SR)
+03  65d43040.jpg  <- https://www.savoysignature.com/media/3283/2.jpg
+04  cd762fe2.jpg  <- https://www.savoysignature.com/media/2673/5-hotel-main-staircases.jpg
+05  39f5500a.jpg  <- https://www.savoysignature.com/media/9330/rececao-galeria.jpg   (SR)
+06  23403f9f.jpg  <- https://www.savoysignature.com/media/6642/banner2_tours.jpg   (SR)
+07  7c174684.jpg  <- https://www.savoysignature.com/media/4782/hs407467.jpg
+
+Page(s) source :
+  https://www.savoysignature.com/savoypalacehotel/en/

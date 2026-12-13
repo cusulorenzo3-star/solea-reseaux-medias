@@ -1,0 +1,39 @@
+VÉRIFICATION DES TEXTES — La Badira
+
+Offre (Lorenzo) : aucune (Reel d'envie, hôtel choisi pour la semaine du 14 au 20/12/2026)
+Aucun prix dans la vidéo.
+
+Accroche : « Hammamet… Les piscines au bord de la mer 🤍 »
+    source : https://www.labadira.com/gastronomie/ : « un panorama d'exception sur la baie d'Hammamet ainsi que sur les deux piscines attenantes » ; « la piscine à débordement » ; photo officielle (de89f5d5)
+Légende plan 1 : « Face à la Méditerranée »
+    source : https://www.labadira.com/ : « avec vue sur la Méditerranée » ; photo officielle de la plage (f40e836d)
+Légende plan 2 : « Palmiers et parasols blancs »
+    source : photo officielle (a5200320), aucune promesse
+Légende plan 3 : « Les pieds dans le sable »
+    source : https://www.labadira.com/gastronomie/ : « allongé sur votre transat sur la plage » ; photo officielle (a1ba63eb)
+Légende plan 4 : « La plage de Hammamet »
+    source : https://www.labadira.com/gastronomie/ : « sur la plage » ; « la baie de Hammamet » ; photo officielle (73a4675e)
+Légende plan 5 : « L'heure bleue »
+    source : ambiance, aucune promesse (photo officielle 470d9027)
+Légende plan 6 : « Spectaculaire le soir »
+    source : ambiance, aucune promesse (photo officielle cc8041d2)
+Carte de fin, nom : « La Badira »
+    source : https://www.labadira.com/ ; 5 étoiles : Expedia, Hotels.com, easyJet holidays
+Carte de fin, lieu : « Hammamet · Tunisie »
+    source : https://www.labadira.com/ : Hammamet, Tunisie
+Carte de fin : « Hôtel réservé aux adultes »
+    source : https://www.labadira.com/ : « la badira est exclusivement réservé aux adultes de plus de 16 ans »
+Carte de fin : « Infos et prix : Commente BADIRA »
+    source : mot choisi pour la semaine du 14 au 20/12/2026 (aucune promesse)
+
+Avis relevés le 13/12/2026 : Expedia 9,4 ; Priceline 9 (375 avis). Photos : galerie officielle labadira.com. Aucun plan de chambre ; spa et piscine du spa non montrés ni cités (payants). Hôtel réservé aux plus de 16 ans : écrit sur la carte de fin et dans le texte.
+
+CARROUSEL TIKTOK (semaine du 14/12/2026)
+Couverture 01b.jpg seulement : titre « PÉPITE À HAMMAMET 💎 », sous-titre « Les piscines au bord de la mer » (textes de Solea Travel : le sous-titre reprend l'accroche du Reel de l'hôtel), « GLISSE ▶ ». Aucun logo : sur TikTok, jamais de logo (décision de Lorenzo du 2/12). Photos 02 à 07 : aucun texte.
+Titre — lieu https://www.labadira.com/ : Hammamet, Tunisie
+Sous-titre — https://www.labadira.com/gastronomie/ : « la baie d'Hammamet ainsi que (…) les deux piscines attenantes »
+« PÉPITE », « ALERTE PÉPITE », « COUP DE CŒUR » : appréciation de Solea Travel, pas une caractéristique de l'hôtel.
+« GLISSE ▶ » : invitation à faire défiler, aucune promesse. Aucun prix, aucune date.
+Bon hôtel : les 7 photos viennent des pages listées dans sources.txt (section CARROUSEL TIKTOK), aucune photo d'un autre lieu, rien de généré.
+Photos : Photos du Reel de l'hôtel et de la même galerie (même vérification). Avis relevés le 13/12/2026 : Expedia 9,4 ; Priceline 9 (375 avis). Photos : galerie officielle labadira.com. Aucun plan de chambre ; spa et piscine du spa non montrés ni cités (payants). Hôtel réservé aux plus de 16 ans : écrit sur la carte de fin et dans le texte.
+Aucun verre d'alcool mis en avant.

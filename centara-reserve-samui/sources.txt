@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Centara Reserve Samui (Chaweng · Koh Samui)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  f0448eb1.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-09/crs-overview_main-pool-Crop.jpg
+plan 1    22ee3941.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-09/crs-salt-society-sun-lounge-area-02_0.jpg
+plan 2    44eff79f.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2022-01/Hammock%20Area%2002.jpg
+plan 3    7c064d00.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-09/crs-salt-society-outdoor-terrace.jpg
+plan 4    19006c6d.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-04/CRS_crs-lobby.jpg
+plan 5    163f546b.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2022-01/Green%20Lawn_Seating%20Area.jpg
+plan 6    1c224c90.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-08/Entrance-Twilight_3%20August_.jpg
+
+Page(s) source :
+  https://www.centarahotelsresorts.com/centarareserve/crs
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — centara-reserve-samui/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b f0448eb1.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-09/crs-overview_main-pool-Crop.jpg
+02  92bad1d0.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-07/CRS.jpg   (SR)
+03  22ee3941.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-09/crs-salt-society-sun-lounge-area-02_0.jpg
+04  44eff79f.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2022-01/Hammock%20Area%2002.jpg   (SR)
+05  19006c6d.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-04/CRS_crs-lobby.jpg
+06  163f546b.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2022-01/Green%20Lawn_Seating%20Area.jpg   (SR)
+07  1c224c90.jpg  <- https://www.centarahotelsresorts.com/centarareserve/sites/centara-centarareserve/files/2021-08/Entrance-Twilight_3%20August_.jpg   (SR)
+
+Page(s) source :
+  https://www.centarahotelsresorts.com/centarareserve/crs

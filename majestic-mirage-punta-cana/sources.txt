@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Majestic Mirage Punta Cana (Bávaro · Punta Cana)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  c29cb8cb.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/ab1fc463.jpg
+plan 1    01d591d3.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/4e69443f.jpg
+plan 2    f40d1646.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/6df32e52.jpg
+plan 3    5f6cd0b1.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/2686667c.jpg
+plan 4    df86cae7.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/4392e5ae.jpg
+plan 5    08e7011f.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/287a1511.jpg
+plan 6    d36131dc.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/e6be0291.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho565385/
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — majestic-mirage-punta-cana/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b c29cb8cb.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/ab1fc463.jpg
+02  01d591d3.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/4e69443f.jpg
+03  f40d1646.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/6df32e52.jpg
+04  df86cae7.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/4392e5ae.jpg
+05  5f6cd0b1.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/2686667c.jpg
+06  08e7011f.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/287a1511.jpg
+07  d36131dc.jpg  <- https://images.trvl-media.com/lodging/14000000/13190000/13180800/13180717/e6be0291.jpg
+
+Page(s) source :
+  https://uk.hotels.com/ho565385/

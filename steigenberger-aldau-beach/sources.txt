@@ -1,0 +1,28 @@
+SOURCES DES PHOTOS — Steigenberger ALDAU Beach (Hurghada · Mer Rouge)
+
+Photos du bon hôtel uniquement, sans filigrane ; couleurs et luminosité ravivées, rien d'ajouté.
+
+accroche  68a68260.jpg  <- https://assets.hrewards.com/assets/560_SHR_Hurghada_Al_Dau_Beach_exterior_day_0_D8_A5277new_ec8bddc20b.png
+plan 1    b5b0260a.jpg  <- https://assets.hrewards.com/assets/560_SHR_ALDAU_Beach_Exterior_Landscape_and_lazy_river_1ad54881fc.jpg
+plan 2    9f841bd5.jpg  <- https://assets.hrewards.com/assets/560_shr_hurghada_aldaubeach_exterior_pool_stgbr1905_1_d1c16ffb15.jpg
+plan 3    31be8a99.jpg  <- https://assets.hrewards.com/assets/hurghada_shr_beach_hotel_ahh_507_s_0334_1_8e194f8d5b.jpg
+plan 4    7c94ca99.jpg  <- https://assets.hrewards.com/assets/SHR_Hurghada_Beach_Hotel_exterior_SABH_Lazy_River_348ab8f33c.jpg
+plan 5    b3ab3bab.jpg  <- https://assets.hrewards.com/assets/SHR_Hurghada_Beach_Hotel_public_SABH_Lobby_4218c0be0a.jpg
+plan 6    1c66ef4f.jpg  <- https://assets.hrewards.com/assets/560_SHR_ALDAU_Beach_Pool_Landscape_d3a10fe730.png
+
+Page(s) source :
+  https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada
+
+CARROUSEL TIKTOK (semaine du 14/12/2026) — steigenberger-aldau-beach/tiktok/01b.jpg (couverture) puis 02.jpg à 07.jpg (1080×1920)
+Photos du bon hôtel uniquement, sans filigrane, recadrées en vertical ; couleurs et luminosité ravivées (ciel et eau plus saturés), rien d'ajouté ni de généré sur l'hôtel. « SR » = super-résolution locale x2 (Real-ESRGAN) parce que la photo était trop petite pour 1920 px de haut.
+
+01b 68a68260.jpg  <- https://assets.hrewards.com/assets/560_SHR_Hurghada_Al_Dau_Beach_exterior_day_0_D8_A5277new_ec8bddc20b.png
+02  9f841bd5.jpg  <- https://assets.hrewards.com/assets/560_shr_hurghada_aldaubeach_exterior_pool_stgbr1905_1_d1c16ffb15.jpg   (SR)
+03  b5b0260a.jpg  <- https://assets.hrewards.com/assets/560_SHR_ALDAU_Beach_Exterior_Landscape_and_lazy_river_1ad54881fc.jpg
+04  7c94ca99.jpg  <- https://assets.hrewards.com/assets/SHR_Hurghada_Beach_Hotel_exterior_SABH_Lazy_River_348ab8f33c.jpg   (SR)
+05  31be8a99.jpg  <- https://assets.hrewards.com/assets/hurghada_shr_beach_hotel_ahh_507_s_0334_1_8e194f8d5b.jpg   (SR)
+06  b3ab3bab.jpg  <- https://assets.hrewards.com/assets/SHR_Hurghada_Beach_Hotel_public_SABH_Lobby_4218c0be0a.jpg   (SR)
+07  1c66ef4f.jpg  <- https://assets.hrewards.com/assets/560_SHR_ALDAU_Beach_Pool_Landscape_d3a10fe730.png
+
+Page(s) source :
+  https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada
